@@ -1,0 +1,12 @@
+[out:json][timeout:120];
+(
+  way["leisure"~"^(park|playground|garden)$"](35.4255,139.505,35.4535,139.539);
+  relation["leisure"="park"](35.4255,139.505,35.4535,139.539);
+  way["landuse"~"^(forest|grass|meadow|recreation_ground|village_green)$"](35.4255,139.505,35.4535,139.539);
+  way["natural"~"^(wood|scrub)$"](35.4255,139.505,35.4535,139.539);
+  relation["natural"="wood"](35.4255,139.505,35.4535,139.539);
+  relation["landuse"="forest"](35.4255,139.505,35.4535,139.539);
+  node["natural"="tree"](35.4255,139.505,35.4535,139.539);
+  way["natural"="tree_row"](35.4255,139.505,35.4535,139.539);
+);
+out geom tags;

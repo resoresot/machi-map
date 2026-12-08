@@ -1,0 +1,35 @@
+{
+ "id": "oyatsu",
+ "regionId": "ryokuentoshi",
+ "kicker": "おやつの時間に",
+ "title": "おやつを買いに",
+ "summary": "ケーキ、焼き菓子、パン、ソフトクリーム。緑園都市駅のまわりと、となりの南万騎が原駅のあたりで、おやつを買えるお店を集めました。営業日はお出かけ前に公式情報で確かめてください。",
+ "spotIds": [
+  "north-plain-farm-ryokuen",
+  "augusta-milk-farm",
+  "keys-cafe-ryokuentoshi",
+  "le-jardin-du-vert",
+  "hearth-brown-minamimakigahara",
+  "patisserie-la-verdure",
+  "sousaku-wagashi-koyama",
+  "piglet5-cookie"
+ ],
+ "spotNotes": {
+  "north-plain-farm-ryokuen": "北海道の牧場の牛乳ソフトクリーム",
+  "augusta-milk-farm": "相澤良牧場直営のソフトクリーム＆ジェラート",
+  "keys-cafe-ryokuentoshi": "駅前ビル1階の立ち寄りやすいカフェ",
+  "le-jardin-du-vert": "ベルデュールが2007年に開いた人気パン店",
+  "hearth-brown-minamimakigahara": "南万騎が原駅すぐのベーカリー",
+  "patisserie-la-verdure": "ケーキ・焼き菓子・ショコラ・ジェラート",
+  "sousaku-wagashi-koyama": "季節の和菓子が手土産にも人気",
+  "piglet5-cookie": "子どもと食べやすい手づくりクッキー"
+ },
+ "assetId": "ui.feature.oyatsu.v1",
+ "evidenceIds": [
+  "patisserie-la-verdure-e1",
+  "north-plain-farm-ryokuen-e1"
+ ],
+ "checkedAt": "2026-12-01",
+ "publishState": "published",
+ "version": 2
+}

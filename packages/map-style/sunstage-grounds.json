@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sunstage-estate-boundary",
+      "properties": {
+        "kind": "estate-boundary",
+        "name": "サン・ステージ緑園都市 東西街区",
+        "approximate": false,
+        "sourceUrls": [
+          "https://www.openstreetmap.org/way/292511778",
+          "https://maps.gsi.go.jp/#18/35.44102/139.52505/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+        ],
+        "placementEvidence": "OSMの住宅地外周を地理院地図の空中写真と突合。東西の街区と間の鉄道敷を含む。地図上の住宅装飾の配置除外に使用。",
+        "osmWay": 292511778
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.5235232, 35.443143], [139.5232389, 35.442494], [139.5230753, 35.441952], [139.522575, 35.4406158], [139.5229734, 35.4406125], [139.522976, 35.4402126], [139.5241991, 35.4402224], [139.5242246, 35.4398739], [139.5243252, 35.439533], [139.5244271, 35.4394816], [139.5263999, 35.4399252], [139.5263999, 35.4403228], [139.5263999, 35.4403339], [139.5269538, 35.4403328], [139.5269484, 35.4431113], [139.5269014, 35.4431506], [139.5252412, 35.4431484], [139.5251661, 35.4430971], [139.5249998, 35.4427037], [139.5241522, 35.4426961], [139.5241522, 35.4429038], [139.5241522, 35.4431484], [139.5235232, 35.443143]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-entrance-fountain",
+      "properties": {
+        "kind": "fountain",
+        "name": "東の街入口の噴水",
+        "approximate": false,
+        "sourceUrls": [
+          "https://www.openstreetmap.org/way/810204683",
+          "https://www.sotetsu-re.co.jp/branch/ryokuentoshi/topics/view/590",
+          "https://suumo.jp/article/oyakudachi/oyaku/sumai_nyumon/lifestyle/to_1001856564/",
+          "https://blog.sotetsu-re.co.jp/leisure/yokohama-ryokuentoshi-sunstageryokuentoshi-w804-20260527/",
+          "https://maps.gsi.go.jp/#18/35.44102/139.52505/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+        ],
+        "placementEvidence": "相鉄とSUUMOの現地写真にある、灰色の石縁と黒い二段の水盤。円形の外径約7mはOSMの輪郭と国土地理院の空中写真を突合した地図上の目安。",
+        "osmWay": 810204683
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.5244841, 35.4397272], [139.5244964, 35.4397316], [139.5245062, 35.4397392], [139.5245118, 35.4397481], [139.5245138, 35.4397579], [139.5245119, 35.4397678], [139.5245063, 35.4397767], [139.5244976, 35.4397838], [139.5244867, 35.4397883], [139.5244746, 35.4397898], [139.5244625, 35.4397882], [139.5244516, 35.4397836], [139.524443, 35.4397764], [139.5244372, 35.4397665], [139.5244359, 35.4397556], [139.5244392, 35.439745], [139.5244468, 35.4397359], [139.5244577, 35.4397294], [139.5244706, 35.4397264], [139.5244841, 35.4397272]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-hyotan-pond",
+      "properties": {
+        "kind": "pond",
+        "name": "ひょうたん池",
+        "approximate": false,
+        "sourceUrls": [
+          "https://www.openstreetmap.org/way/810204685",
+          "https://blog.sotetsu-re.co.jp/leisure/yokohama-ryokuentoshi-sunstageryokuentoshi-w804-20260527/",
+          "https://maps.gsi.go.jp/#18/35.44102/139.52505/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+        ],
+        "placementEvidence": "相鉄の取材で名称・水景を確認。東の街の中央にあるOSMの池の輪郭を空中写真と突合。",
+        "osmWay": 810204685
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.5256158, 35.4413228], [139.5255809, 35.4413092], [139.5255177, 35.4413092], [139.5254911, 35.4413268], [139.5254412, 35.4413011], [139.5254312, 35.4413173], [139.5253696, 35.4412929], [139.5253696, 35.4412753], [139.5253364, 35.4412658], [139.5253347, 35.4412455], [139.5252964, 35.4412374], [139.5253214, 35.4412076], [139.5253929, 35.4411845], [139.5254678, 35.441175], [139.5255177, 35.4411655], [139.525561, 35.4411859], [139.5255826, 35.441232], [139.5256225, 35.4412658], [139.5256974, 35.441274], [139.5257639, 35.4412794], [139.5258088, 35.4413282], [139.5258537, 35.4413892], [139.5258005, 35.4414163], [139.5256907, 35.4413892], [139.5256258, 35.4413512], [139.5256158, 35.4413228]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-west-train-playground",
+      "properties": {
+        "kind": "train-playground",
+        "name": "西の街の汽車遊具",
+        "approximate": true,
+        "sourceUrls": [
+          "https://blog.sotetsu-re.co.jp/leisure/ryokuentoshi-sunstageryokuentoshinishinomachi-w026-20211005/",
+          "https://ssw-yokohama.com/wp-content/uploads/2024/02/56dda1f5e193bf191eb119fb52560a4a.pdf",
+          "https://maps.gsi.go.jp/#18/35.44142/139.52323/&base=nendophoto2007&ls=nendophoto2007&disp=1"
+        ],
+        "placementEvidence": "相鉄の記事で遊具を確認。管理組合の敷地図と2007年・2019年の空中写真を照合し、現地からの線路側という情報に基づいて、バナナ公園の南西・2番館北側の園地に配置。遊具の実測位置は未確認。",
+        "approximateRadiusM": 20
+      },
+      "geometry": {"type": "Point", "coordinates": [139.52323, 35.44142]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-swing",
+      "properties": {
+        "kind": "swing",
+        "name": "ブランコ公園（東の街）",
+        "approximate": true,
+        "sourceUrls": [
+          "https://www.homes.co.jp/archive/b-352482/u-1850373/",
+          "https://maps.gsi.go.jp/#18/35.44233/139.52513/&base=nendophoto2007&ls=nendophoto2007&disp=1",
+          "https://maps.gsi.go.jp/#18/35.44233/139.52513/&base=nendophoto2019&ls=nendophoto2019&disp=1"
+        ],
+        "placementEvidence": "LIFULL HOME'Sの東の街7番館掲載写真4枚目の呼称は「ブランコ公園」。写真にはブランコ、砂場、丸い揺れる遊具が写る。掲載の徒歩約80m、写真の住棟角と正方形の砂場を空中写真と照合し、9番館南側の園地を目安に配置。",
+        "approximateRadiusM": 20
+      },
+      "geometry": {"type": "Point", "coordinates": [139.525128, 35.44233]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-west-waterfall",
+      "properties": {
+        "kind": "waterfall",
+        "name": "西の街の滝前広場",
+        "approximate": true,
+        "sourceUrls": [
+          "https://www.sotetsu-re.co.jp/branch/ryokuentoshi/topics/view/590",
+          "https://www.mlit.go.jp/jutakukentiku/house/content/002028653.pdf#page=8",
+          "https://ssw-yokohama.com/wp-content/uploads/2024/02/56dda1f5e193bf191eb119fb52560a4a.pdf",
+          "https://maps.gsi.go.jp/#18/35.44102/139.52505/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+        ],
+        "placementEvidence": "相鉄と管理組合の現地写真で直線の壁泉と手前の円形花壇を確認。管理組合図と空中写真から管理棟の南東・1番館の北の広場に配置。壁の表示幅約9mは、写真の花壇との比率と空中写真の広場から見積もった概寸。",
+        "spanM": 9,
+        "approximateRadiusM": 12
+      },
+      "geometry": {"type": "Point", "coordinates": [139.523165, 35.440691]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-west-waterfall-flowerbed",
+      "properties": {
+        "kind": "entrance-planting",
+        "planting": "flowers",
+        "name": "西の街の滝前の花壇",
+        "approximate": true,
+        "sourceUrls": [
+          "https://www.mlit.go.jp/jutakukentiku/house/content/002028653.pdf#page=8",
+          "https://maps.gsi.go.jp/#19/35.44062/139.52311/&base=nendophoto2019&ls=nendophoto2019&disp=1"
+        ],
+        "placementEvidence": "現地写真で壁泉の手前に見える円形花壇を空中写真の円形植栽に合わせて概略配置。"
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.523083,35.440623],[139.523090,35.440608],[139.523107,35.440603],[139.523124,35.440608],[139.523131,35.440623],[139.523124,35.440638],[139.523107,35.440643],[139.523090,35.440638],[139.523083,35.440623]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-waterfall",
+      "properties": {
+        "kind": "waterfall",
+        "name": "東の街の癒しの滝広場",
+        "approximate": true,
+        "sourceUrls": [
+          "https://blog.sotetsu-re.co.jp/leisure/yokohama-ryokuentoshi-sunstageryokuentoshi-w804-20260527/",
+          "https://www.sotetsu-re.co.jp/branch/ryokuentoshi/topics/view/590",
+          "https://maps.gsi.go.jp/#18/35.44050/139.52517/&base=nendophoto2007&ls=nendophoto2007&disp=1",
+          "https://maps.gsi.go.jp/#18/35.44050/139.52517/&base=nendophoto2019&ls=nendophoto2019&disp=1"
+        ],
+        "placementEvidence": "相鉄の現地写真にある水色の屋根と曲面の壁泉を、コミュニティセンター東側の2007年度・2019年度空中写真と突合。2007年度画像で見える壁泉の弧の両端から幅を約8mと見積もった。",
+        "spanM": 8,
+        "approximateRadiusM": 8
+      },
+      "geometry": {"type": "Point", "coordinates": [139.525169, 35.440495]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-south-flowers-west",
+      "properties": {
+        "kind": "entrance-planting",
+        "planting": "flowers",
+        "name": "メインエントランスの西側植栽",
+        "approximate": true,
+        "sourceUrls": ["https://www.homes.co.jp/mansion/b-35012640000049/", "https://maps.gsi.go.jp/#18/35.43976/139.52447/&base=seamlessphoto&ls=seamlessphoto&disp=1", "https://www.openstreetmap.org/way/810204683"],
+        "placementEvidence": "エントランス写真の噴水をOSMに合わせ、その西側に見える弧状の植栽を空中写真の緑の範囲に概略配置。"
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.524317,35.439796],[139.524336,35.439833],[139.524369,35.439861],[139.524399,35.439869],[139.524403,35.439857],[139.524379,35.439848],[139.524352,35.439824],[139.524331,35.439793],[139.524317,35.439796]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-south-flowers-east",
+      "properties": {
+        "kind": "entrance-planting",
+        "planting": "flowers",
+        "name": "メインエントランスの東側植栽",
+        "approximate": true,
+        "sourceUrls": ["https://www.homes.co.jp/mansion/b-35012640000049/", "https://maps.gsi.go.jp/#18/35.43976/139.52447/&base=seamlessphoto&ls=seamlessphoto&disp=1", "https://www.openstreetmap.org/way/810204683"],
+        "placementEvidence": "エントランス写真の噴水をOSMに合わせ、その東側に見える弧状の植栽を空中写真の緑の範囲に概略配置。"
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.524555,35.439822],[139.52458,35.439809],[139.524605,35.439784],[139.524621,35.439748],[139.524608,35.439741],[139.524593,35.439776],[139.524571,35.439798],[139.524548,35.439812],[139.524555,35.439822]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-north-flowerbed",
+      "properties": {
+        "kind": "entrance-planting",
+        "planting": "flowers",
+        "name": "ヒルトップエントランスの花壇",
+        "approximate": true,
+        "sourceUrls": ["https://www.homes.co.jp/mansion/b-35012640000049/", "https://maps.gsi.go.jp/#18/35.44309/139.52523/&base=seamlessphoto&ls=seamlessphoto&disp=1", "https://www.openstreetmap.org/way/292511778"],
+        "placementEvidence": "ヒルトップエントランス写真の道路向かいの建物と敷地北西の出入口を空中写真で照合。写真で確認できる中央の楕円花壇を広場内に概略配置。"
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[[139.525201,35.443070],[139.525212,35.443082],[139.525229,35.443084],[139.525245,35.443077],[139.525247,35.443064],[139.525237,35.443054],[139.525218,35.443053],[139.525204,35.443059],[139.525201,35.443070]]]}
+    },
+    {
+      "type": "Feature",
+      "id": "sunstage-east-north-hedges",
+      "properties": {
+        "kind": "entrance-planting",
+        "planting": "hedge",
+        "name": "ヒルトップエントランスの生垣",
+        "approximate": true,
+        "sourceUrls": ["https://www.homes.co.jp/mansion/b-35012640000049/", "https://maps.gsi.go.jp/#18/35.44309/139.52523/&base=seamlessphoto&ls=seamlessphoto&disp=1", "https://www.openstreetmap.org/way/292511778"],
+        "placementEvidence": "ヒルトップエントランス写真の広場入口両脇に見える生垣を空中写真で確認できる緑の範囲に概略配置。通路の間隔を空けている。"
+      },
+      "geometry": {"type": "MultiPolygon", "coordinates": [
+        [[[139.525163,35.443079],[139.525180,35.443100],[139.525199,35.443108],[139.525205,35.443095],[139.525188,35.443087],[139.525174,35.443073],[139.525163,35.443079]]],
+        [[[139.525237,35.443113],[139.525257,35.443118],[139.525300,35.443116],[139.525300,35.443101],[139.525261,35.443103],[139.525241,35.443099],[139.525237,35.443113]]]
+      ]}
+    }
+  ]
+}

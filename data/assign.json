@@ -1,0 +1,201 @@
+{
+  "_comment": "編集判断: スポットごとの絵・位置精度・公開状態。位置の上書きは根拠(source)必須。",
+  "sprite": {
+    "anella-cafe-ryokuentoshi": "shop.anella.dog-cat-coffee.v2",
+    "ryokuentoshi-station": "landmark.station.train.v1",
+    "shiki-no-michi": "walk.path.v1",
+    "patisserie-la-verdure": "shop.verdure.facade-cake.v1",
+    "le-jardin-du-vert": "shop.duvert.roof-bread.v2",
+    "kodomo-shizen-koen": "park.kodomo.wide.v1",
+    "cafe-curry-hygge": "shop.cafe.v4",
+    "north-plain-farm-ryokuen": "shop.north-plain.soft-coffee.v1",
+    "sotetsu-rosen-ryokuentoshi": "shop.grocery.v4",
+    "hac-drug-ryokuentoshi": "shop.pharmacy.v4",
+    "familymart-ryokuentoshi-higashiguchi": "shop.convenience.family.v2",
+    "familymart-ryokuentoshi-nishiguchi": "shop.convenience.family.v2",
+    "kfc-ryokuentoshi": "shop.kfc.chicken.v2",
+    "keys-cafe-ryokuentoshi": "shop.cafe.v4",
+    "bamiyan-ryokuentoshi": "shop.food.men.v4",
+    "gusto-ryokuentoshi": "shop.food.yo.v4",
+    "mcdonalds-ryokuentoshi": "shop.snack.v4",
+    "gyomu-super-ryokuentoshi": "shop.grocery.v4",
+    "hottomotto-ryokuentoshi": "shop.food.bento.v1",
+    "ryokuentoshi-ekimae-post-office": "public.post.v4",
+    "piglet5-cookie": "shop.cookie.v1",
+    "piglet4-bakery": "shop.bakery.v4",
+    "hearth-brown-minamimakigahara": "shop.hearth.cafe.v1",
+    "shinbashi-community-house": "public.facility.v4",
+    "ryokuen-kouryu-center": "public.facility.v4",
+    "banana-koen": "park.banana.v1",
+    "ryokuen-higashi-koen": "park.ground.v1",
+    "ryokuen-sugodai-koen": "park.sugodai.tall.v1",
+    "shinbashi-tenjin-no-mori-koen": "park.tenjin.forest.v1",
+    "ryokuen-inaridani-koen": "park.inaridani.v2",
+    "ryokuen-higashitaya-koen": "park.higashitaya.v2",
+    "ryokuen-koyasudani-koen": "park.dome.v1",
+    "ryokuen-shinmeidani-koen": "park.hebi.v1",
+    "ryokuen-kitanoiri-koen": "park.kitanoiri.v1",
+    "ikoi-no-mahoroba": "walk.path.v1",
+    "sugi-pharmacy-shinbashicho": "shop.pharmacy.v4",
+    "ootoya-yokohama-ryokuentoshi": "shop.food.teishoku.v1",
+    "sake-to-itasoba-tomoshibi": "shop.food.soba.v1",
+    "teuchi-soba-miyaji": "shop.food.soba.v1",
+    "torisho-ryokuentoshi": "shop.food.yakitori.v1",
+    "watts-with-ryokuentoshi": "shop.zakka.v4",
+    "hamakaze-ryokuen-station": "public.facility.v4",
+    "totaru-tei": "shop.food.chuka.v1",
+    "mitocha-ryokuentoshi": "shop.curry.v1",
+    "ren-kongari-kobo": "shop.kongari.bread-coffee.v1",
+    "ren-omocha-bunko": "public.toys.v1",
+    "duemani": "shop.duemani.v1",
+    "restaurant-r": "shop.restaurant-r.v1",
+    "hearth-brown-ryokuentoshi": "shop.hearth.cafe.v1",
+    "lawson-izumi-ryokuen-2": "shop.convenience.lawson.v2",
+    "lawson-izumi-ryokuen-4": "shop.convenience.lawson.books.v2",
+    "lawson-izumi-shinbashicho": "shop.convenience.lawson.v2",
+    "lawson-yokohama-shinbashicho": "shop.convenience.lawson.v2",
+    "seven-eleven-izumi-shinbashicho": "shop.convenience.seven.v2",
+    "seven-eleven-ryokuen-1": "shop.convenience.seven.v2",
+    "seven-eleven-ryokuen-6": "shop.convenience.seven.v2"
+  },
+  "position": {
+    "patisserie-la-verdure": {
+      "value": [
+        139.525558,
+        35.443813
+      ],
+      "precision": "approx",
+      "source": "gsi-address-search:横浜市泉区緑園5-29-20 → 緑園五丁目29番地 (data/raw/gsi/geocode_20261201.txt)"
+    },
+    "keys-cafe-ryokuentoshi": {
+      "value": [
+        139.523041,
+        35.439415
+      ],
+      "precision": "approx",
+      "source": "gsi-address-search:横浜市泉区緑園4-1-10 → 緑園四丁目1番 (街区単位の目安)"
+    },
+    "ryokuen-kouryu-center": {
+      "value": [
+        139.526642,
+        35.439457
+      ],
+      "precision": "approx",
+      "source": "gsi-address-search:横浜市泉区緑園4-6-1 → 緑園四丁目6番 (街区単位の目安)"
+    },
+    "north-plain-farm-ryokuen": {
+      "sameAs": "sotetsu-rosen-ryokuentoshi",
+      "precision": "building",
+      "source": "相鉄ライフ緑園都市フロアガイド1F(同じ建物のそうてつローゼンのOSM位置 n1030340594)"
+    },
+    "watts-with-ryokuentoshi": {
+      "sameAs": "sotetsu-rosen-ryokuentoshi",
+      "precision": "building",
+      "source": "相鉄ライフ緑園都市フロアガイド2F(同じ建物のOSM位置 n1030340594)"
+    },
+    "ootoya-yokohama-ryokuentoshi": {
+      "sameAs": "bamiyan-ryokuentoshi",
+      "precision": "building",
+      "source": "緑園アーバンプラザ2F(同じ建物のバーミヤン OSM n7577910824)"
+    },
+    "totaru-tei": {
+      "value": [
+        139.525519,
+        35.443881
+      ],
+      "precision": "building",
+      "source": "n7574575759",
+      "sourceType": "osm",
+      "evidenceUrl": "https://www.openstreetmap.org/node/7574575759"
+    },
+    "ren-kongari-kobo": {
+      "value": [
+        139.524512,
+        35.449476
+      ],
+      "precision": "building",
+      "source": "osm:w810162036（サポートセンター連の建物中心）"
+    },
+    "ren-omocha-bunko": {
+      "value": [
+        139.524512,
+        35.449476
+      ],
+      "precision": "building",
+      "source": "osm:w810162036（サポートセンター連の建物中心）"
+    },
+    "restaurant-r": {
+      "value": [
+        139.525459,
+        35.443695
+      ],
+      "precision": "approx",
+      "source": "公式住所 横浜市泉区緑園5-29-4を根拠に、緑園大通り沿いの並びから店舗位置を推定",
+      "sourceType": "official",
+      "evidenceUrl": "https://rrrr-8888.jp/"
+    },
+    "cafe-curry-hygge": {
+      "value": [
+        139.525472,
+        35.443784
+      ],
+      "precision": "building",
+      "source": "n7574575762",
+      "sourceType": "osm",
+      "evidenceUrl": "https://www.openstreetmap.org/node/7574575762"
+    }
+  },
+  "draft": {
+    "hamakaze-ryokuen-station": "隔週の巡回で、場所としての常設スポットではない(イベント扱い=P1)。初版は非公開。"
+  },
+  "withdrawn": {
+    "watts-with-ryokuentoshi": "掲載対象外",
+    "hac-drug-sotetsu-life": "掲載対象外",
+    "hac-drug-ryokuentoshi": "掲載対象外",
+    "sotetsu-rosen-ryokuentoshi": "掲載対象外",
+    "ryokuentoshi-ekimae-post-office": "掲載対象外"
+  },
+  "landmarkAssets": [
+    "landmark.station.v1"
+  ],
+  "tagline": {
+    "bamiyan-ryokuentoshi": "中華ファミレス",
+    "cafe-curry-hygge": "スープカレー",
+    "familymart-ryokuentoshi-higashiguchi": "駅東口のコンビニ",
+    "familymart-ryokuentoshi-nishiguchi": "駅西口のコンビニ",
+    "gusto-ryokuentoshi": "ファミレス",
+    "gyomu-super-ryokuentoshi": "緑園大通り沿い",
+    "hac-drug-ryokuentoshi": "調剤もある薬局",
+    "hearth-brown-minamimakigahara": "南万騎が原駅のパン",
+    "hottomotto-ryokuentoshi": "持ち帰り弁当",
+    "ikoi-no-mahoroba": "川沿いの休憩広場",
+    "keys-cafe-ryokuentoshi": "駅前ビルのカフェ",
+    "kfc-ryokuentoshi": "フライドチキン",
+    "kodomo-shizen-koen": "大型遊具とりでの森",
+    "le-jardin-du-vert": "ベルデュールのパン",
+    "mcdonalds-ryokuentoshi": "ドライブスルーあり",
+    "north-plain-farm-ryokuen": "牛乳ソフトクリーム",
+    "ootoya-yokohama-ryokuentoshi": "定食のお店",
+    "patisserie-la-verdure": "ケーキと焼き菓子",
+    "ryokuen-higashi-koen": "平らな多目的広場",
+    "ryokuen-higashitaya-koen": "近所の街区公園",
+    "ryokuen-inaridani-koen": "近所の街区公園",
+    "ryokuen-kitanoiri-koen": "近所の街区公園",
+    "ryokuen-koyasudani-koen": "近所の街区公園",
+    "ryokuen-shinmeidani-koen": "近所の街区公園",
+    "ryokuen-kouryu-center": "地域の交流施設",
+    "ryokuen-sugodai-koen": "家の形の遊具",
+    "ryokuentoshi-ekimae-post-office": "駅前の郵便局",
+    "ryokuentoshi-station": "相鉄いずみ野線",
+    "sake-to-itasoba-tomoshibi": "shop.food.soba.v1",
+    "shiki-no-michi": "歩行者専用の遊歩道",
+    "shinbashi-community-house": "講座や集まりの場",
+    "shinbashi-tenjin-no-mori-koen": "林と遊具の公園",
+    "sotetsu-rosen-ryokuentoshi": "駅直結のスーパー",
+    "sugi-pharmacy-shinbashicho": "駐車場のある薬局",
+    "watts-with-ryokuentoshi": "100円ショップ",
+    "totaru-tei": "中華料理",
+    "mitocha-ryokuentoshi": "インド・ネパールカレー"
+  },
+  "_comment_tagline": "吹き出し用の短い言い切り(12字以内)。各スポットの shortNote/description と同じ根拠から書く。新しい事実を足さない。"
+}

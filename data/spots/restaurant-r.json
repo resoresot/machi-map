@@ -1,0 +1,215 @@
+{
+ "spot": {
+  "id": "restaurant-r",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "restaurant R",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "kana": "れすとらんあーる",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525459,
+    35.443695
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "公式住所 横浜市泉区緑園5-29-4を根拠に、緑園大通り沿いの並びから店舗位置を推定"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園5-29-4",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "phone": {
+   "value": "045-410-6945",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "officialUrl": {
+   "value": "https://rrrr-8888.jp/",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "hours": {
+   "value": {
+    "text": "ランチ 12:00〜15:00（L.O.14:00）、ディナー 18:00〜22:00（L.O.20:30）",
+    "closed": "火・水曜日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "shortNote": {
+   "value": "地元野菜と自家製パンの洋食店",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "tagline": {
+   "value": "創作西洋料理",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "description": {
+   "value": "前菜やパスタ、自家製パンが楽しめるワンプレートランチ。ゆっくりお昼を食べたい日に立ち寄れる、緑園5丁目の創作西洋料理店です。夜はコースのほか、一品料理も選べます。",
+   "state": "verified",
+   "evidenceIds": [
+    "restaurant-r-e1",
+    "restaurant-r-editorial-lunch"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "conditional",
+    "evidenceIds": [
+     "restaurant-r-e1"
+    ],
+    "checkedAt": "2026-12-02",
+    "note": "アットパーク緑園都市の駐車券提示で2時間分サービス（公式記載）"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.restaurant-r.v1",
+  "priority": 74,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-02",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "restaurant-r-e1",
+   "sourceType": "official",
+   "url": "https://rrrr-8888.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式サイトで住所・電話・営業時間・定休日・自家製パン販売・提携駐車場サービスを確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "restaurant-r-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:神奈川県横浜市泉区緑園5-29-4 → 緑園五丁目29番地 (街区単位の目安)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "restaurant-r-editorial-lunch",
+   "sourceType": "official",
+   "url": "https://rrrr-8888.jp/lunch.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式ランチメニューでワンプレートの前菜・パスタ・自家製パンを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

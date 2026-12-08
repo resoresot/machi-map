@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kashiwa-nursery",
+    "campusWay": 810162034,
+    "yard": [[139.524073, 35.449786], [139.524194, 35.449715], [139.524233, 35.449727], [139.524284, 35.449669], [139.524404, 35.449634], [139.524298, 35.449552], [139.524198, 35.449576], [139.524099, 35.449688], [139.524073, 35.449786]],
+    "artwork": null,
+    "sources": [
+      "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.html",
+      "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.images/0048_20250317.JPG",
+      "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.files/0052_20260424.pdf",
+      "https://maps.gsi.go.jp/#18/35.44970/139.52430/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+    ]
+  },
+  {
+    "id": "ryokuen-naeba-nursery",
+    "campusWay": 810204681,
+    "yard": [[139.526644, 35.440022], [139.526702, 35.440089], [139.526735, 35.440110], [139.526886, 35.440110], [139.526905, 35.440057], [139.526877, 35.440002], [139.526702, 35.439965], [139.526644, 35.440022]],
+    "artwork": {
+      "position": [139.526780, 35.440027],
+      "widthMetres": 8,
+      "widthBasis": "園庭写真と見取り図で遊具の範囲を見分け、航空写真の赤い屋根と隣接部から概算。",
+      "description": "本園の赤い屋根と吊り橋を備えた木製複合遊具。施設紹介の写真・平面図と航空写真から概略配置。"
+    },
+    "sources": [
+      "https://izumi-naeba.net/ryokuen/facility",
+      "https://maps.gsi.go.jp/#18/35.44009/139.52660/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+    ]
+  },
+  {
+    "id": "yokohama-rumbiny-nursery",
+    "campusWay": 823020310,
+    "yard": [[139.512876, 35.435155], [139.513022, 35.435157], [139.513253, 35.435085], [139.513114, 35.434954], [139.512996, 35.434971], [139.512901, 35.434851], [139.512819, 35.434810], [139.512790, 35.434850], [139.512822, 35.434967], [139.512876, 35.435155]],
+    "artwork": {
+      "position": [139.512865, 35.435006],
+      "widthMetres": 10,
+      "widthBasis": "園庭開放案内の写真で確認できる複合遊具の端から端までを航空写真と照合して概算。",
+      "description": "三つの黄色い屋根と青い筒・オレンジの滑り台を備えた複合遊具。2026年度の園庭開放案内と航空写真から概略配置。"
+    },
+    "sources": [
+      "https://www.yokohama-rumbiny.net/pdf/EnteiKaihou.pdf",
+      "https://maps.gsi.go.jp/#18/35.43500/139.51296/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+    ]
+  }
+]

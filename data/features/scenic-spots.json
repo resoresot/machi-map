@@ -1,0 +1,30 @@
+{
+ "id": "scenic-spots",
+ "regionId": "ryokuentoshi",
+ "kicker": "散歩の途中で",
+ "title": "絶景スポット",
+ "summary": "電車を見送る広場から、街を見渡す高台まで。緑園都市の4つの眺めと、足を止める場所を紹介します。",
+ "spotIds": [
+  "shiki-train-plaza",
+  "inaridani-tree-lined-street",
+  "shiki-north-entrance",
+  "ryokuen-higashitaya-koen"
+ ],
+ "spotNotes": {
+  "shiki-train-plaza": "三角広場で南の駅の方を向くと、駅に出入りする電車が見えます。",
+  "inaridani-tree-lined-street": "公園南の道の北側歩道から、西の遊水池側に続く並木を眺めます。",
+  "shiki-north-entrance": "緑園6丁目交差点側から少し入って南を向くと、木々の間を緑道が続きます。",
+  "ryokuen-higashitaya-koen": "広場の先の丸太階段を上り、高台から街を見渡します。"
+ },
+ "assetId": "ui.feature.walk.v1",
+ "evidenceIds": [
+  "shiki-train-plaza-e1",
+  "inaridani-tree-lined-street-e3",
+  "shiki-north-entrance-e1",
+  "shiki-north-entrance-e2",
+  "ryokuen-higashitaya-koen-e3"
+ ],
+ "checkedAt": "2026-12-05",
+ "publishState": "published",
+ "version": 1
+}

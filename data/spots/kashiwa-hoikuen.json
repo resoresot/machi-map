@@ -1,0 +1,145 @@
+{
+ "spot": {
+  "id": "kashiwa-hoikuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "柏保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "かしわほいくえん",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5242805,
+    35.4497351
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町59-1",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-361-8887",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.html",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "地域の親子向け園庭開放あり",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "南万騎が原駅側にある市立保育園です。地域の親子が参加できる園庭開放や交流保育のほか、絵本の貸し出しや育児相談もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "kashiwa-hoikuen-e1",
+    "kashiwa-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "kashiwa-hoikuen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園名・住所・電話・南万騎が原駅からの案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kashiwa-hoikuen-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/hoiku/katei_oyako/hoiku.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "柏保育園の子育てひろば（地域の親子向け園庭開放・交流保育）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kashiwa-hoikuen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/1420825095",
+   "sourceRecordId": "osm:n1420825095",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "柏保育園の位置（osm_20261201.json）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

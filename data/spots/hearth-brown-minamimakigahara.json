@@ -1,0 +1,265 @@
+{
+ "spot": {
+  "id": "hearth-brown-minamimakigahara",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ハースブラウン 南万騎が原店",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "はーすぶらうん",
+  "category": "bakery",
+  "tags": [
+   "cafe"
+  ],
+  "position": {
+   "value": [
+    139.5256055,
+    35.4514463
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n5125693100"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "南まきが原ライフ1階(番地は未確認)",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-461-9611",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://sotetsu-life.com/shop/mg105.html",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "7:00〜20:00",
+    "closed": "不定休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "南万騎が原駅のベーカリー",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "南万騎が原駅のパン",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "南万騎が原駅前、相鉄ライフ1階のベーカリーカフェです。パンの持ち帰りに加え、店内でパンとコーヒーを楽しめます。電車に乗る前の朝食にも。",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-minamimakigahara-e1",
+    "hearth-brown-minamimakigahara-e2",
+    "hearth-brown-minamimakigahara-e4",
+    "hearth-brown-minamimakigahara-editorial-e-cafe"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "conditional",
+    "evidenceIds": [
+     "hearth-brown-minamimakigahara-e4"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "相鉄ライフ南まきが原の館内共用トイレ（化粧室・多目的トイレ）。店内のトイレではありません"
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "hearth-brown-minamimakigahara-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "施設駐車場76台(1,000円以上で90分無料)"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.hearth.cafe.v1",
+  "priority": 40,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 7,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "hearth-brown-minamimakigahara-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/mg105/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "店舗の現存・営業時間・定休日 不定休(2026-12-01 再確認)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-minamimakigahara-e2",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/minamimakigahara/axs_minamimakigahara/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "南万騎が原駅直結・駐車場76台",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-minamimakigahara-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/5125693100",
+   "sourceRecordId": "osm:n5125693100",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置。駅から約1.4km(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-minamimakigahara-e4",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/minamimakigahara/floor_minamimakigahara/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "子連れ設備: 相鉄ライフ館内の設備(南まきが原)。公式フロアガイドの図(fm_mg1.jpg)に化粧室・多目的トイレの表示。店内のトイレではない",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-minamimakigahara-editorial-e-cafe",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/asahiku-ha-subrowm-w008-20200906/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産の店舗取材でイートイン、コーヒーを確認。相鉄ライフの店舗案内で1階、朝7時からの営業を照合。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "bread_cafe"
+ ]
+}

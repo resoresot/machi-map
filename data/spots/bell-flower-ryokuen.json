@@ -1,0 +1,194 @@
+{
+ "spot": {
+  "id": "bell-flower-ryokuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ベルフラワー緑園本店",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "べるふらわーりょくえんほんてん",
+  "category": "shop",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5234,
+    35.439111
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:n7574932825"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園1-1-16",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-813-8711",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://bellflower-yokohama.com/%e3%83%88%e3%83%83%e3%83%97%e3%83%9a%e3%83%bc%e3%82%b8/%e5%ba%97%e8%88%97",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "駅東口すぐの季節のお花屋さん",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "駅前の花屋さん",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園一丁目にあるお花屋さんです。毎日気軽に買える季節の切り花から記念日の花束までそろい、駅前のお買い物のついでに立ち寄れます。",
+   "state": "verified",
+   "evidenceIds": [
+    "bell-flower-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.florist.v2",
+  "priority": 44,
+  "minZoom": 15.8,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "bell-flower-ryokuen-e1",
+   "sourceType": "official",
+   "url": "https://bellflower-yokohama.com/%e3%83%88%e3%83%83%e3%83%97%e3%83%9a%e3%83%bc%e3%82%b8/%e5%ba%97%e8%88%97",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ベルフラワー公式店舗一覧: 緑園本店（横浜市泉区緑園1-1-16・045-813-8711）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "bell-flower-ryokuen-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7574932825",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM node 7574932825 Bell Flower",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

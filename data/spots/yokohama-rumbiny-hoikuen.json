@@ -1,0 +1,145 @@
+{
+ "spot": {
+  "id": "yokohama-rumbiny-hoikuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "横浜ルンビニー保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "よこはまるんびにーほいくえん",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.51325,
+    35.43575
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区新橋町1175-1",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-811-1312",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://www.yokohama-rumbiny.net/",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "地域の親子向け園庭開放あり",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "観音寺のそばにある認可保育園です。子どもたちは広い園庭やお寺の境内で季節の変化を感じながら過ごします。地域の親子向けの園庭開放もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "yokohama-rumbiny-hoikuen-e1",
+    "yokohama-rumbiny-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "yokohama-rumbiny-hoikuen-e1",
+   "sourceType": "official",
+   "url": "https://www.yokohama-rumbiny.net/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園名・住所・電話・園庭・地域の親子向け園庭開放の案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "yokohama-rumbiny-hoikuen-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kosodate_kyoiku/hoiku/hoikujo/ninka/yokohama-runbini.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "認可保育所の種別・住所・観音寺と園庭の案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "yokohama-rumbiny-hoikuen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/823020310",
+   "sourceRecordId": "osm:w823020310",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "園のアクセス案内と航空写真に照合した現園舎の外形中心（scenery_20261205.json）。旧住所のOSMノードは使用せず。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

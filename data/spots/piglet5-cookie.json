@@ -1,0 +1,261 @@
+{
+ "spot": {
+  "id": "piglet5-cookie",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "クッキー工房piglet",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "ぴぐれっと",
+  "category": "cake",
+  "tags": [
+   "shop"
+  ],
+  "position": {
+   "value": [
+    139.5259179,
+    35.4464638
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n10237818574"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園6-27-11 谷津ビル1F",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-443-9996",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.piglet.or.jp/company/",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "月〜金10:00〜17:00（事業所の営業時間）",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "店頭販売の終了時刻は要確認。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e5"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "shortNote": {
+   "value": "店内で作ったクッキーが買えるお店",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e4"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "手作りクッキー",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e4"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "description": {
+   "value": "緑園6丁目の工房で手作りしたクッキーやマドレーヌが並びます。散歩のおやつを一つ選ぶ日にも、焼き菓子を手土産にしたい日にも。社会福祉法人ぴぐれっとのお店です。",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet5-cookie-e1",
+    "piglet5-cookie-e4",
+    "piglet5-cookie-editorial-bakes"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.cookie.v1",
+  "priority": 60,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "piglet5-cookie-e1",
+   "sourceType": "official",
+   "url": "https://www.piglet.or.jp/company/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ぴぐれっと５の事業所の営業時間は月〜金10:00〜17:00。作業活動は焼き菓子の製造・販売。住所・電話を掲載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet5-cookie-e2",
+   "sourceType": "official",
+   "url": "https://www.piglet.or.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "法人のお知らせ2026-11-18付(法人の活動継続の根拠。店舗個別の更新ではない)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet5-cookie-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/10237818574",
+   "sourceRecordId": "osm:n10237818574",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM名 手作りクッキー工房piglet)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet5-cookie-e4",
+   "sourceType": "other",
+   "url": "https://www.ryokuen.gr.jp/external/shakyo/facility/piglet/5.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "緑園地区社会福祉協議会の開店時の紹介。障がいのある人の生活介護事業所で作ったクッキーを同じ店舗で販売。開店時の販売時間は10:00〜15:00と記載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet5-cookie-e5",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "現地確認",
+   "evidenceNote": "地元在住の運営者が実在を確認（2026-12-04）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet5-cookie-editorial-bakes",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/sweets/yokohama-ryokuentoshi-cookiekoubopiglet-20250805/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "店舗取材でクッキー、マドレーヌ、パウンドケーキと手土産用の詰め合わせを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "sweets"
+ ]
+}

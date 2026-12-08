@@ -1,0 +1,207 @@
+{
+ "spot": {
+  "id": "sousaku-wagashi-koyama",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "創作和菓子 こやま",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "そうさくわがし こやま",
+  "category": "cake",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525085,
+    35.443848
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "gsi:神奈川県横浜市泉区緑園6-1-18"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園6-1-18",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-812-0039",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://blog.sotetsu-re.co.jp/shopping/wa-sweets/yokohama-izumiku-sousakuwagashikoyama-w026-20210518/",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "緑園6丁目の老舗和菓子屋さん",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "老舗の創作和菓子",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園6丁目で三代続く和菓子店です。どら焼きや季節の和菓子を、おやつや手土産に。緑園の名がついた「緑園まんじゅう」もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "sousaku-wagashi-koyama-e1",
+    "sousaku-wagashi-koyama-editorial-e-sotetsu-wagashi"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.wagashi.v2",
+  "priority": 50,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "sousaku-wagashi-koyama-e1",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/wa-sweets/yokohama-izumiku-sousakuwagashikoyama-w026-20210518/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄線に乗ろう‼記事「創作和菓子 こやま」: 緑園6-1-18・045-812-0039・創業80年の老舗和菓子店",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sousaku-wagashi-koyama-e2",
+   "sourceType": "municipal",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B3%89%E5%8C%BA%E7%B7%91%E5%9C%926-1-18",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "国土地理院住所検索による番地代表座標",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sousaku-wagashi-koyama-editorial-e-sotetsu-wagashi",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/wa-sweets/yokohama-izumiku-sousakuwagashikoyama-w026-20210518/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産の取材で三代目、どら焼き、緑園まんじゅうを紹介。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

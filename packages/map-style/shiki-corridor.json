@@ -1,0 +1,184 @@
+{
+  "attribution": "© OpenStreetMap contributors (ODbL) / 国土地理院",
+  "sources": {
+    "resident": "依頼者の現地観察。樹種と配置関係の根拠。本数指定のあるケヤキ4本・メタセコイア3本を反映。幹位置と桜並木の本数は描画用の概略。",
+    "osmSunstage": "https://www.openstreetmap.org/way/166701047",
+    "osmSouthSteps": "https://www.openstreetmap.org/way/166701051",
+    "osmNorthSteps": "https://www.openstreetmap.org/way/166705843",
+    "osmSugodai": "https://www.openstreetmap.org/way/166705871",
+    "osmNorthEntrance": "https://www.openstreetmap.org/way/166705845",
+    "yokohama": "https://izumikurashi.city.yokohama.lg.jp/article/shikinomiti/",
+    "sotetsu": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+    "bridgePhoto": "https://rca-yokohama.org/wp-content/uploads/2025/05/ed0a8f0150213814541d970feab36374.pdf#page=13",
+    "bridgeDeck": "https://blog.fmyokohama.jp/machikado/2025/03/post-f88d.html",
+    "aboveRail": "https://commons.wikimedia.org/wiki/File:Shiki_no_michi_at_Rokuen_Izumi-ku_Yokohama_Japan1.jpg",
+    "aerial": "https://maps.gsi.go.jp/#18/35.44320/139.52342/&base=seamlessphoto&ls=seamlessphoto&disp=1",
+    "lookoutAerial": "https://maps.gsi.go.jp/#18/35.44198/139.52291/&base=ort&ls=ort&disp=1",
+    "lookoutPhotos": "https://ameblo.jp/top5/entry-12948279196.html",
+    "railway": "https://cdn.sotetsu.co.jp/archives/news_release/pdf/141212_01.pdf",
+    "sunstageWest": "https://ssw-yokohama.com/wp-content/uploads/2024/02/56dda1f5e193bf191eb119fb52560a4a.pdf",
+    "autumnTrees": "https://rewsite.blog.fc2.com/blog-entry-310.html"
+  },
+  "railPortal": {
+    "name": "万騎が原トンネル 南坑口",
+    "coordinate": [
+      139.5228886,
+      35.441875
+    ],
+    "trackEndpoints": [
+      [
+        139.5228651,
+        35.441882
+      ],
+      [
+        139.5229122,
+        35.441868
+      ]
+    ],
+    "centrelineAngle": 72,
+    "placement": "surveyed-osm-transition",
+    "sourceWays": [
+      145522638,
+      145522639,
+      145522648,
+      145522650
+    ],
+    "dimensionsFit": "概略。軌道の境界座標に、コンクリート坑口の形を模式化。"
+  },
+  "railLookout": {
+    "name": "電車広場（三角広場）",
+    "outline": [[-8, 5.8], [-5.1, 4], [-1.4, 3.2], [3.2, 3.5], [7.4, 5.3], [4, 16.5], [-4, 16.5]],
+    "apron": [[-6.4, 0], [6.4, 0], [7.4, 5.3], [3.2, 3.5], [-1.4, 3.2], [-5.1, 4], [-8, 5.8]],
+    "fence": [[-6.4, 0], [6.4, 0]],
+    "planter": [0.4, 11.1],
+    "entranceMedallion": [-0.1, 23],
+    "planterRadius": 1.7,
+    "entranceMedallionRadius": 2.25,
+    "sources": ["sotetsu", "bridgeDeck", "lookoutAerial", "lookoutPhotos"],
+    "dimensionsFit": "坑口中央を原点とし、線路と直交する方向にx、トンネル奥にyを取ったメートル座標。低い広場、円形花壇、数段上の北側入口と舗装模様、線路側の金網を写真と航空写真で照合して図化。影の中の外周と各部の高さは概略。"
+  },
+  "brickBridge": {
+    "name": "四季の径のレンガアーチ",
+    "coordinate": [
+      139.523417,
+      35.4431998
+    ],
+    "deckAngle": 0.13,
+    "span": 15,
+    "roadwayWidth": 5.1,
+    "roadApproach": 17,
+    "walkway": [
+      [
+        139.5233941,
+        35.4431416
+      ],
+      [
+        139.523417,
+        35.4431998
+      ],
+      [
+        139.5234398,
+        35.4432606
+      ]
+    ],
+    "placement": "surveyed-osm-path-alignment",
+    "sourceWays": [
+      166701051,
+      166701057,
+      166705841,
+      166705843,
+      236997703
+    ],
+    "dimensionsFit": "概略。両坑口はOSMの階段との接続点に合わせ、上の車道は両側へ連続させる。"
+  },
+  "crossings": {
+    "maple": [
+      139.5235463,
+      35.4435441
+    ],
+    "ginkgo": [
+      139.5238027,
+      35.4441517
+    ]
+  },
+  "treePlacement": {
+    "arch": "レンガアーチの上を通る車道から離し、南北の開口につながる階段の低い側の左右に各1本。",
+    "sugodai": "須郷台公園に沿う緑道の中心線に3本。写真では樹冠が重なるため、配置と本数は現地情報を優先。",
+    "sunstage-west-cherries": "現在の四季の径アイコンを基準に、サン・ステージ西の街の敷地縁に沿って南北へ並べる。",
+    "north-entrance": "北端の緑道両側の植栽帯。航空写真に重ねて位置を補正。幹が隠れる箇所は概略。",
+    "station-rows": "駅から坑口まで、線路側のヤマモモ・サンステージ側のイチョウを航空写真の植栽帯と照合。影に入る区間は列の位置と現地情報をもとにした概略。",
+    "access-maples": "北西と南東の植栽帯。航空写真と建物外周を重ね、民家の屋根から離した。",
+    "access-ginkgo": "交差の四隅の植栽帯。航空写真と建物外周を重ね、民家の屋根から離した。"
+  },
+  "aerialTrees": [
+    {"type": "Feature", "id": "shiki-canopy-01", "geometry": {"type": "Point", "coordinates": [139.5239725, 35.4445846]}, "properties": {"v": 0, "diameter": 8}},
+    {"type": "Feature", "id": "shiki-canopy-02", "geometry": {"type": "Point", "coordinates": [139.5238953, 35.4443504]}, "properties": {"v": 0, "diameter": 7}},
+    {"type": "Feature", "id": "shiki-canopy-03", "geometry": {"type": "Point", "coordinates": [139.5241345, 35.4452943]}, "properties": {"v": 0, "diameter": 13}},
+    {"type": "Feature", "id": "shiki-canopy-04", "geometry": {"type": "Point", "coordinates": [139.5242321, 35.4453214]}, "properties": {"v": 0, "diameter": 8}},
+    {"type": "Feature", "id": "shiki-canopy-05", "geometry": {"type": "Point", "coordinates": [139.5246195, 35.4463065]}, "properties": {"v": 0, "diameter": 10}},
+    {"type": "Feature", "id": "shiki-canopy-06", "geometry": {"type": "Point", "coordinates": [139.5244757, 35.4459656]}, "properties": {"v": 0, "diameter": 9}}
+  ],
+  "trees": {
+    "type": "FeatureCollection",
+    "features": [
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5222098, 35.4397815]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5222495, 35.43991]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5222859, 35.4400342]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5223321, 35.4401592]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5223718, 35.4402938]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.522415, 35.4404255]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5224555, 35.4405656]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5224973, 35.4406845]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5225399, 35.4408202]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5225869, 35.4409518]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5226358, 35.4410814]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5226846, 35.441211]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5227335, 35.4413407]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5227824, 35.4414703]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5228349, 35.4416]}, "properties": {"kind": "tree", "species": "yamamomo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.522301, 35.4398156]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5223482, 35.439938]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5223857, 35.4400682]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5224383, 35.4401793]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5224748, 35.4403086]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5225166, 35.4404817]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5225359, 35.4406014]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5226077, 35.4407208]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5226421, 35.4408549]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5226851, 35.4409869]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5227226, 35.4411041]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.522773, 35.4412413]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5228363, 35.4413602]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.52289, 35.4414878]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5229393, 35.4416198]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.522978, 35.441745]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "lookoutAerial", "lookoutPhotos"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.523018, 35.441806]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "station-rows", "sources": ["resident", "lookoutAerial", "lookoutPhotos"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5233417, 35.4431398]}, "properties": {"kind": "tree", "species": "zelkova", "group": "arch", "sources": ["resident", "aerial", "osmSouthSteps", "osmNorthSteps"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5234457, 35.4431109]}, "properties": {"kind": "tree", "species": "zelkova", "group": "arch", "sources": ["resident", "aerial", "osmSouthSteps", "osmNorthSteps"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.523391, 35.4433015]}, "properties": {"kind": "tree", "species": "zelkova", "group": "arch", "sources": ["resident", "aerial", "osmSouthSteps", "osmNorthSteps"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5234854, 35.4432884]}, "properties": {"kind": "tree", "species": "zelkova", "group": "arch", "sources": ["resident", "aerial", "osmSouthSteps", "osmNorthSteps"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5234801, 35.4435978]}, "properties": {"kind": "tree", "species": "maple", "group": "access-maples", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5235541, 35.4434929]}, "properties": {"kind": "tree", "species": "maple", "group": "access-maples", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5237365, 35.444096]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "access-ginkgo", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5237515, 35.4442175]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "access-ginkgo", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.523818, 35.4441152]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "access-ginkgo", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5238534, 35.4442193]}, "properties": {"kind": "tree", "species": "ginkgo", "group": "access-ginkgo", "sources": ["resident", "aerial"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5241127, 35.444962]}, "properties": {"kind": "tree", "species": "metasequoia", "group": "sugodai", "sources": ["resident", "sotetsu", "autumnTrees", "aerial", "osmSugodai"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5241634, 35.445086]}, "properties": {"kind": "tree", "species": "metasequoia", "group": "sugodai", "sources": ["resident", "sotetsu", "autumnTrees", "aerial", "osmSugodai"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.524212, 35.445205]}, "properties": {"kind": "tree", "species": "metasequoia", "group": "sugodai", "sources": ["resident", "sotetsu", "autumnTrees", "aerial", "osmSugodai"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5231324, 35.4421652]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.523155, 35.4422788]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.523185, 35.4423671]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5232311, 35.4425061]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5232183, 35.4426328]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5233384, 35.4427674]}, "properties": {"kind": "tree", "species": "yaezakura", "group": "sunstage-west-cherries", "sources": ["resident", "sunstageWest", "aerial", "osmSunstage"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5248737, 35.4469786]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5249896, 35.447031]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5249628, 35.4471674]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5250765, 35.4472391]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5250229, 35.447323]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.5251173, 35.4474235]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}},
+      {"type": "Feature", "geometry": {"type": "Point", "coordinates": [139.525084, 35.4475074]}, "properties": {"kind": "tree", "species": "sakura", "group": "north-entrance", "sources": ["resident", "aerial", "osmNorthEntrance", "yokohama"], "placement": "approximate"}}
+    ]
+  }
+}

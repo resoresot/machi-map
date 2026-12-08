@@ -1,0 +1,202 @@
+{
+ "spot": {
+  "id": "ryokuentoshi-station",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園都市駅",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんとしえき",
+  "category": "station",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5218816,
+    35.4394435
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n823269267"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://www.sotetsu.co.jp/train/stations/ryokuentoshi/",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "相鉄いずみ野線の駅・おむつ替え台あり",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "相鉄いずみ野線",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "東口からバスに乗り継げる相鉄いずみ野線の駅です。ホームと改札階を結ぶエレベーターや、ベビーシート・ベビーキープ付きのトイレがあり、ベビーカーでのお出かけにも使いやすい駅です。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-station-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuentoshi-station-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "ベビーシート・ベビーキープ対応トイレあり（改札内外の位置は駅構内図で確認）"
+   },
+   {
+    "key": "toilet",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuentoshi-station-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "バリアフリートイレ・オストメイト対応トイレあり"
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "na",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuentoshi-station-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "エレベーター・エスカレーターあり(駅設備表)。経路の詳細は構内図で確認"
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "landmark.station.train.v1",
+  "priority": 95,
+  "minZoom": 14.8,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "ryokuentoshi-station-e1",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/stations/ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄の駅構内図と設備表。東口側のバスのりば、ホームと改札を結ぶエレベーター、ベビーシート・ベビーキープを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuentoshi-station-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/823269267",
+   "sourceRecordId": "osm:n823269267",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "駅ノード位置(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "station"
+ ]
+}

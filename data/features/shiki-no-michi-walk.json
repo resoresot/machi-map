@@ -1,0 +1,34 @@
+{
+ "id": "shiki-no-michi-walk",
+ "regionId": "ryokuentoshi",
+ "kicker": "緑園都市らしさの まんなか",
+ "title": "四季の径をあるく",
+ "summary": "駅から北へのびる、車の入らない遊歩道「四季の径」。約1kmの道がこども自然公園の方へ続いています。道ぞいの立ち寄りスポットをまとめました。",
+ "spotIds": [
+  "ryokuentoshi-station",
+  "shiki-train-plaza",
+  "banana-koen",
+  "le-jardin-du-vert",
+  "ryokuen-sugodai-koen",
+  "shiki-north-entrance",
+  "kodomo-shizen-koen"
+ ],
+ "spotNotes": {
+  "ryokuentoshi-station": "スタートは緑園都市駅から。サン・ステージ沿いの並木道へ",
+  "shiki-train-plaza": "坂を上り切った先の三角広場。相鉄線を正面から眺められます",
+  "banana-koen": "サン・ステージ西の街のバナナ型複合遊具でひと遊び",
+  "le-jardin-du-vert": "四季の径の駅寄り区間の近くにある人気パン屋さん",
+  "ryokuen-sugodai-koen": "レンガアーチを抜けた先、おうち遊具と12星座タイルの公園",
+  "shiki-north-entrance": "春ゾーンの木立のトンネルを抜けた緑園6丁目の北の入口",
+  "kodomo-shizen-koen": "北の入口からさらに足を延ばせる大きな公園"
+ },
+ "assetId": "ui.feature.walk.v1",
+ "evidenceIds": [
+  "shiki-no-michi-e1",
+  "shiki-no-michi-e2",
+  "kodomo-shizen-koen-e2"
+ ],
+ "checkedAt": "2026-12-01",
+ "publishState": "published",
+ "version": 2
+}

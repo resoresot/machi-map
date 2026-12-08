@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "sourceUrls": [
+    "https://www.sotetsu.co.jp/news/train/info-train-2025-03-04/",
+    "https://www.sotetsu.co.jp/news/train/info-train-2026-02-20-02/",
+    "https://rca-yokohama.org/wp-content/uploads/2022/10/34c070df421014eaa632aef335ed36b0.pdf#page=7",
+    "https://maps.gsi.go.jp/#18/35.43944/139.52203/&base=seamlessphoto&ls=seamlessphoto&disp=1"
+  ],
+  "placementNote": "東口中央島の河津桜は相鉄発表、西口のクスノキは緑園都市コミュニティ協会資料に基づく。航空写真に重ねて中央島・西口の中心木と周囲で判読できる高木の位置を照合。周囲の木の図柄は概略。",
+  "eastIsland": {
+    "type": "Feature",
+    "properties": {},
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            139.5223479,
+            35.4394352
+          ],
+          [
+            139.522368,
+            35.4394603
+          ],
+          [
+            139.522419,
+            35.4394723
+          ],
+          [
+            139.5225343,
+            35.4394734
+          ],
+          [
+            139.5225638,
+            35.4394614
+          ],
+          [
+            139.5225786,
+            35.4394385
+          ],
+          [
+            139.5225772,
+            35.4394133
+          ],
+          [
+            139.5225437,
+            35.439398
+          ],
+          [
+            139.5223895,
+            35.4393947
+          ],
+          [
+            139.5223519,
+            35.439409
+          ],
+          [
+            139.5223479,
+            35.4394352
+          ]
+        ]
+      ]
+    }
+  },
+  "features": [
+    {"type": "Feature", "id": "station-west-camphor", "properties": {"v": 0, "species": "クスノキ", "diameter": 20}, "geometry": {"type": "Point", "coordinates": [139.5215285, 35.4393467]}},
+    {"type": "Feature", "id": "station-east-kawazu-1", "properties": {"v": 2, "species": "河津桜", "diameter": 8}, "geometry": {"type": "Point", "coordinates": [139.5223841, 35.4394385]}},
+    {"type": "Feature", "id": "station-east-kawazu-2", "properties": {"v": 2, "species": "河津桜", "diameter": 9}, "geometry": {"type": "Point", "coordinates": [139.5224592, 35.4394461]}},
+    {"type": "Feature", "id": "station-east-kawazu-3", "properties": {"v": 2, "species": "河津桜", "diameter": 8}, "geometry": {"type": "Point", "coordinates": [139.5225263, 35.4394406]}},
+    {"type": "Feature", "id": "station-east-perimeter-n1", "properties": {"v": 0, "diameter": 10}, "geometry": {"type": "Point", "coordinates": [139.5223251, 35.4396056]}},
+    {"type": "Feature", "id": "station-east-perimeter-n2", "properties": {"v": 0, "diameter": 8}, "geometry": {"type": "Point", "coordinates": [139.5226456, 35.4395991]}},
+    {"type": "Feature", "id": "station-east-perimeter-s1", "properties": {"v": 0, "diameter": 13}, "geometry": {"type": "Point", "coordinates": [139.5222218, 35.4393347]}},
+    {"type": "Feature", "id": "station-east-perimeter-s2", "properties": {"v": 0, "diameter": 12}, "geometry": {"type": "Point", "coordinates": [139.5224592, 35.4392953]}},
+    {"type": "Feature", "id": "station-east-perimeter-e1", "properties": {"v": 0, "diameter": 13}, "geometry": {"type": "Point", "coordinates": [139.522765, 35.4393631]}},
+    {"type": "Feature", "id": "station-west-perimeter-n1", "properties": {"v": 0, "diameter": 11}, "geometry": {"type": "Point", "coordinates": [139.5214695, 35.4396023]}}
+  ]
+}

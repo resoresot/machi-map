@@ -1,0 +1,15 @@
+[
+ {"id":"shop.cafe.v3","subject":"GIANT object: a huge white coffee cup with latte and three big glossy roasted coffee beans beside it. Building: small dark-green wooden cafe with a green-white awning."},
+ {"id":"shop.cake.v3","subject":"GIANT object: a huge strawberry shortcake slice with a big strawberry on top. Building: small pink patisserie with pink-white striped awning."},
+ {"id":"shop.bakery.v3","subject":"GIANT object: a huge golden croissant and a baguette crossed. Building: small mustard-yellow bakery with a brick chimney."},
+ {"id":"shop.food.yo.v3","subject":"GIANT object: a huge plate with a hamburger steak and a fork and knife. Building: small terracotta-red family restaurant."},
+ {"id":"shop.food.wa.v3","subject":"GIANT object: a huge bowl of white rice with chopsticks and an onigiri. Building: small Japanese restaurant with dark tiled roof and an indigo noren WITHOUT letters."},
+ {"id":"shop.food.men.v3","subject":"GIANT object: a huge steaming noodle bowl with chopsticks lifting noodles. Building: small orange-red noodle shop."},
+ {"id":"shop.snack.v3","subject":"GIANT object: a huge hamburger and french fries carton (no logo). Building: small cream takeout shop with a red awning."},
+ {"id":"shop.grocery.v3","subject":"GIANT object: a huge shopping basket overflowing with carrots, a cabbage, apples and a milk carton (no text). Building: small wide light-green supermarket."},
+ {"id":"shop.convenience.v3","subject":"GIANT object: a huge triangular onigiri rice ball with nori and a bottle of water (no label). Building: small white box store with a sky-blue band, no logo."},
+ {"id":"shop.pharmacy.v3","subject":"GIANT object: a huge mint-green medicine bottle and a big soft green plus-cross sign. Building: small white drugstore."},
+ {"id":"shop.zakka.v3","subject":"GIANT object: a huge gift box with a big pink ribbon bow. Building: small pale-lavender goods shop."},
+ {"id":"public.facility.v3","subject":"GIANT object: a huge open book with colorful pages and a small round clock without numbers. Building: small cream public building with a blue-grey roof."},
+ {"id":"public.post.v3","subject":"GIANT object: a huge red cylindrical Japanese-style post box (no letters) and a white envelope. Building: small cream post office."}
+]

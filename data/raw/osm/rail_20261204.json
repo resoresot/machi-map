@@ -1,0 +1,1655 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T13:24:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 7574575685,
+  "lat": 35.4449784,
+  "lon": 139.5255359,
+  "tags": {
+    "addr:block_number": "26",
+    "addr:city": "横浜市",
+    "addr:housenumber": "12",
+    "addr:neighbourhood": "6",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "fast_food",
+    "branch": "緑園都市店",
+    "brand": "ほっともっと",
+    "brand:en": "Hotto Motto",
+    "brand:ja": "ほっともっと",
+    "brand:wikidata": "Q10850949",
+    "brand:wikipedia": "ja:ほっともっと",
+    "cuisine": "japanese",
+    "name": "ほっともっと",
+    "name:en": "Hotto Motto",
+    "name:ja": "ほっともっと",
+    "takeaway": "yes",
+    "website": "https://shop.hottomotto.com/map/79286",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575686,
+  "lat": 35.4444854,
+  "lon": 139.5258790,
+  "tags": {
+    "addr:block_number": "30",
+    "addr:city": "横浜市",
+    "addr:neighbourhood": "5",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園都市店",
+    "brand": "セカンドストリート",
+    "brand:en": "2nd STREET",
+    "brand:ja": "セカンドストリート",
+    "brand:wikidata": "Q11314186",
+    "brand:wikipedia": "ja:セカンドストリート",
+    "name": "セカンドストリート",
+    "name:en": "2nd STREET",
+    "name:ja": "セカンドストリート",
+    "shop": "second_hand",
+    "website": "https://www.2ndstreet.jp/shop/details?shopsId=31282",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575705,
+  "lat": 35.4446932,
+  "lon": 139.5254793,
+  "tags": {
+    "branch": "緑園店",
+    "name": "パナステージ エース",
+    "shop": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575717,
+  "lat": 35.4443682,
+  "lon": 139.5256930,
+  "tags": {
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "name": "大久保歯科医院",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575718,
+  "lat": 35.4443435,
+  "lon": 139.5256798,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "さくら薬局",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575719,
+  "lat": 35.4443162,
+  "lon": 139.5256721,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "internal;cardiology;allergy",
+    "name": "緑園内科循環器科クリニック",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575728,
+  "lat": 35.4440284,
+  "lon": 139.5250587,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "16",
+    "addr:neighbourhood": "6",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園6丁目",
+    "brand": "7-ELEVEN",
+    "brand:en": "7-ELEVEN",
+    "brand:ja": "セブン-イレブン",
+    "brand:wikidata": "Q259340",
+    "name": "セブン-イレブン",
+    "name:en": "7-Eleven",
+    "name:ja": "セブン-イレブン",
+    "name:ja-Hira": "せぶんいれぶん",
+    "name:ja-Latn": "Sebun Irebun",
+    "official_name:en": "Seven-Eleven",
+    "shop": "convenience",
+    "website": "https://www.sej.co.jp/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575759,
+  "lat": 35.4438813,
+  "lon": 139.5255193,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "と～たる亭",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575762,
+  "lat": 35.4437837,
+  "lon": 139.5254719,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "curry",
+    "name": "カフェ&カレー　ヒュッゲ",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575773,
+  "lat": 35.4433360,
+  "lon": 139.5253119,
+  "tags": {
+    "name": "TRIP",
+    "shop": "hairdresser",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868255,
+  "lat": 35.4438499,
+  "lon": 139.5251732,
+  "tags": {
+    "amenity": "post_box",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868260,
+  "lat": 35.4439223,
+  "lon": 139.5249662,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle;soba;udon",
+    "name": "手打そば うどん　宮路",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868268,
+  "lat": 35.4435512,
+  "lon": 139.5249772,
+  "tags": {
+    "name": "ツルヤ薬局",
+    "shop": "chemist",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868282,
+  "lat": 35.4432966,
+  "lon": 139.5247716,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "緑園六丁目",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "name": "ル・ジャルダン・デュ・ベール",
+    "phone": "81-45-306-7272",
+    "shop": "bakery",
+    "website": "https://hitosara.com/contents/sotetsu_meiten/st_00005/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910816,
+  "lat": 35.4433619,
+  "lon": 139.5245021,
+  "tags": {
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "internal;allergy;respiratory;pediatrics",
+    "name": "会田クリニック",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12499268895,
+  "lat": 35.4441220,
+  "lon": 139.5253690,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "authentication:app": "yes",
+    "brand": "Docomo Bike Share",
+    "brand:ja": "ドコモ・バイクシェア",
+    "brand:website": "https://docomo-cycle.jp/",
+    "brand:wikidata": "Q55533296",
+    "capacity": "1",
+    "fee": "yes",
+    "gbfs:name": "【I-029】緑園学園入口",
+    "gbfs:station_id": "3719",
+    "gbfs:system_id": "docomo-cycle",
+    "name": "緑園学園入口",
+    "name:ja": "緑園学園入口",
+    "ref": "I-029",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13722830950,
+  "lat": 35.4441220,
+  "lon": 139.5253690,
+  "tags": {
+    "addr:province": "神奈川県",
+    "amenity": "bicycle_rental",
+    "authentication:app": "yes",
+    "brand": "HELLO CYCLING",
+    "brand:ja": "ハローサイクリング",
+    "brand:wikidata": "Q91231927",
+    "capacity": "4",
+    "contact:website": "https://www.hellocycling.jp",
+    "fee": "yes",
+    "gbfs:station_id": "20272",
+    "gbfs:system_id": "hellocycling",
+    "name": "I-029.緑園学園入口",
+    "name:ja": "I-029.緑園学園入口",
+    "network": "HELLO CYCLING",
+    "network:ja": "ハローサイクリング",
+    "network:wikidata": "Q91231927"
+  }
+},
+{
+  "type": "way",
+  "id": 145421934,
+  "bounds": {
+    "minlat": 35.4515985,
+    "minlon": 139.5253507,
+    "maxlat": 35.4554685,
+    "maxlon": 139.5264421
+  },
+  "nodes": [
+    1588386370,
+    1588386368,
+    1588386365,
+    1589333342,
+    1589333338,
+    1589333334,
+    1589333328,
+    1589333323,
+    1589333319,
+    7024585970,
+    10001135324,
+    10001135325,
+    1589333297
+  ],
+  "geometry": [
+    { "lat": 35.4554685, "lon": 139.5253507 },
+    { "lat": 35.4549804, "lon": 139.5255768 },
+    { "lat": 35.4547585, "lon": 139.5256820 },
+    { "lat": 35.4544318, "lon": 139.5258355 },
+    { "lat": 35.4540699, "lon": 139.5259935 },
+    { "lat": 35.4537144, "lon": 139.5261317 },
+    { "lat": 35.4533678, "lon": 139.5262381 },
+    { "lat": 35.4529808, "lon": 139.5263265 },
+    { "lat": 35.4526593, "lon": 139.5263772 },
+    { "lat": 35.4525798, "lon": 139.5263862 },
+    { "lat": 35.4523403, "lon": 139.5264195 },
+    { "lat": 35.4519996, "lon": 139.5264421 },
+    { "lat": 35.4515985, "lon": 139.5264319 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522636,
+  "bounds": {
+    "minlat": 35.4516009,
+    "minlon": 139.5253134,
+    "maxlat": 35.4554577,
+    "maxlon": 139.5263880
+  },
+  "nodes": [
+    1589333298,
+    1589333299,
+    1589333312,
+    1589333325,
+    10001135326,
+    1589333332,
+    1589333336,
+    1589333340,
+    1588386357,
+    1588386367,
+    1588386369
+  ],
+  "geometry": [
+    { "lat": 35.4516009, "lon": 139.5263852 },
+    { "lat": 35.4519868, "lon": 139.5263880 },
+    { "lat": 35.4523132, "lon": 139.5263697 },
+    { "lat": 35.4525759, "lon": 139.5263397 },
+    { "lat": 35.4530343, "lon": 139.5262593 },
+    { "lat": 35.4537034, "lon": 139.5260872 },
+    { "lat": 35.4540584, "lon": 139.5259508 },
+    { "lat": 35.4544203, "lon": 139.5257948 },
+    { "lat": 35.4547465, "lon": 139.5256447 },
+    { "lat": 35.4549685, "lon": 139.5255395 },
+    { "lat": 35.4554577, "lon": 139.5253134 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522638,
+  "bounds": {
+    "minlat": 35.4408838,
+    "minlon": 139.5224544,
+    "maxlat": 35.4418820,
+    "maxlon": 139.5228651
+  },
+  "nodes": [
+    1589370441,
+    1589370444,
+    1589347040
+  ],
+  "geometry": [
+    { "lat": 35.4408838, "lon": 139.5224544 },
+    { "lat": 35.4413552, "lon": 139.5226465 },
+    { "lat": 35.4418820, "lon": 139.5228651 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522639,
+  "bounds": {
+    "minlat": 35.4408715,
+    "minlon": 139.5224946,
+    "maxlat": 35.4418680,
+    "maxlon": 139.5229122
+  },
+  "nodes": [
+    1589347039,
+    1589370443,
+    1589370439
+  ],
+  "geometry": [
+    { "lat": 35.4418680, "lon": 139.5229122 },
+    { "lat": 35.4413393, "lon": 139.5226881 },
+    { "lat": 35.4408715, "lon": 139.5224946 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522642,
+  "bounds": {
+    "minlat": 35.4367984,
+    "minlon": 139.5202445,
+    "maxlat": 35.4381834,
+    "maxlon": 139.5211353
+  },
+  "nodes": [
+    1589370363,
+    1589370351,
+    1589370346,
+    1589370343,
+    1589418668
+  ],
+  "geometry": [
+    { "lat": 35.4381834, "lon": 139.5211353 },
+    { "lat": 35.4380945, "lon": 139.5210777 },
+    { "lat": 35.4377069, "lon": 139.5208294 },
+    { "lat": 35.4374005, "lon": 139.5206334 },
+    { "lat": 35.4367984, "lon": 139.5202445 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522643,
+  "bounds": {
+    "minlat": 35.4381992,
+    "minlon": 139.5211036,
+    "maxlat": 35.4408838,
+    "maxlon": 139.5224544
+  },
+  "nodes": [
+    1589370364,
+    1589370373,
+    1589370382,
+    1589370399,
+    7024585972,
+    10001135327,
+    1589370434,
+    1589370441
+  ],
+  "geometry": [
+    { "lat": 35.4381992, "lon": 139.5211036 },
+    { "lat": 35.4384571, "lon": 139.5212709 },
+    { "lat": 35.4388526, "lon": 139.5215191 },
+    { "lat": 35.4392013, "lon": 139.5217245 },
+    { "lat": 35.4394673, "lon": 139.5218664 },
+    { "lat": 35.4399242, "lon": 139.5220672 },
+    { "lat": 35.4402185, "lon": 139.5221855 },
+    { "lat": 35.4408838, "lon": 139.5224544 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522646,
+  "bounds": {
+    "minlat": 35.4381834,
+    "minlon": 139.5211353,
+    "maxlat": 35.4408715,
+    "maxlon": 139.5224946
+  },
+  "nodes": [
+    1589370439,
+    1589370432,
+    1589370417,
+    7024585971,
+    10001135329,
+    10001135328,
+    1589370369,
+    1589370363
+  ],
+  "geometry": [
+    { "lat": 35.4408715, "lon": 139.5224946 },
+    { "lat": 35.4402076, "lon": 139.5222234 },
+    { "lat": 35.4397343, "lon": 139.5220302 },
+    { "lat": 35.4394513, "lon": 139.5219084 },
+    { "lat": 35.4391888, "lon": 139.5217680 },
+    { "lat": 35.4388228, "lon": 139.5215519 },
+    { "lat": 35.4384412, "lon": 139.5213027 },
+    { "lat": 35.4381834, "lon": 139.5211353 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522648,
+  "bounds": {
+    "minlat": 35.4418680,
+    "minlon": 139.5229122,
+    "maxlat": 35.4515985,
+    "maxlon": 139.5264319
+  },
+  "nodes": [
+    1589333297,
+    1589333293,
+    1589333272,
+    1589333270,
+    1589333268,
+    1589333266,
+    1589333261,
+    1589333254,
+    2079338184,
+    1589347039
+  ],
+  "geometry": [
+    { "lat": 35.4515985, "lon": 139.5264319 },
+    { "lat": 35.4510856, "lon": 139.5263637 },
+    { "lat": 35.4506879, "lon": 139.5262750 },
+    { "lat": 35.4501215, "lon": 139.5261332 },
+    { "lat": 35.4496963, "lon": 139.5259989 },
+    { "lat": 35.4493453, "lon": 139.5258892 },
+    { "lat": 35.4474629, "lon": 139.5251559 },
+    { "lat": 35.4454171, "lon": 139.5243186 },
+    { "lat": 35.4422225, "lon": 139.5230527 },
+    { "lat": 35.4418680, "lon": 139.5229122 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "tunnel:name": "万騎が原トンネル",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522650,
+  "bounds": {
+    "minlat": 35.4418820,
+    "minlon": 139.5228651,
+    "maxlat": 35.4516009,
+    "maxlon": 139.5263852
+  },
+  "nodes": [
+    1589347040,
+    1589333258,
+    1589333264,
+    1589333267,
+    1589333269,
+    1589333271,
+    1589333291,
+    1589333295,
+    1589333298
+  ],
+  "geometry": [
+    { "lat": 35.4418820, "lon": 139.5228651 },
+    { "lat": 35.4454178, "lon": 139.5242701 },
+    { "lat": 35.4474936, "lon": 139.5251191 },
+    { "lat": 35.4493570, "lon": 139.5258457 },
+    { "lat": 35.4497094, "lon": 139.5259560 },
+    { "lat": 35.4501313, "lon": 139.5260892 },
+    { "lat": 35.4506930, "lon": 139.5262293 },
+    { "lat": 35.4510889, "lon": 139.5263174 },
+    { "lat": 35.4516009, "lon": 139.5263852 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "tunnel:name": "万騎が原トンネル",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522652,
+  "bounds": {
+    "minlat": 35.4384691,
+    "minlon": 139.5212228,
+    "maxlat": 35.4402334,
+    "maxlon": 139.5221711
+  },
+  "nodes": [
+    1589370435,
+    1589370420,
+    1589370413,
+    1589370400,
+    1589370384,
+    1589370375,
+    1589370376,
+    1589370386,
+    1589370402,
+    1589370414,
+    1589370421,
+    1589370437,
+    1589370435
+  ],
+  "geometry": [
+    { "lat": 35.4402205, "lon": 139.5221711 },
+    { "lat": 35.4397518, "lon": 139.5219773 },
+    { "lat": 35.4394743, "lon": 139.5218489 },
+    { "lat": 35.4392073, "lon": 139.5217107 },
+    { "lat": 35.4388571, "lon": 139.5215004 },
+    { "lat": 35.4384691, "lon": 139.5212534 },
+    { "lat": 35.4384815, "lon": 139.5212228 },
+    { "lat": 35.4388845, "lon": 139.5214349 },
+    { "lat": 35.4392394, "lon": 139.5216267 },
+    { "lat": 35.4395001, "lon": 139.5217659 },
+    { "lat": 35.4397812, "lon": 139.5219103 },
+    { "lat": 35.4402334, "lon": 139.5221352 },
+    { "lat": 35.4402205, "lon": 139.5221711 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "layer": "1",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "source": "Bing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 145522654,
+  "bounds": {
+    "minlat": 35.4384307,
+    "minlon": 139.5213232,
+    "maxlat": 35.4402039,
+    "maxlon": 139.5222744
+  },
+  "nodes": [
+    1589370430,
+    1589370416,
+    1589370405,
+    1589370394,
+    1589370379,
+    1589370371,
+    1589370368,
+    1589370378,
+    1589370387,
+    1589370404,
+    1589370415,
+    1589370423,
+    1589370430
+  ],
+  "geometry": [
+    { "lat": 35.4402039, "lon": 139.5222424 },
+    { "lat": 35.4397276, "lon": 139.5220478 },
+    { "lat": 35.4394508, "lon": 139.5219207 },
+    { "lat": 35.4391796, "lon": 139.5217772 },
+    { "lat": 35.4388273, "lon": 139.5215714 },
+    { "lat": 35.4384455, "lon": 139.5213232 },
+    { "lat": 35.4384307, "lon": 139.5213621 },
+    { "lat": 35.4388090, "lon": 139.5216440 },
+    { "lat": 35.4391521, "lon": 139.5218550 },
+    { "lat": 35.4394275, "lon": 139.5219933 },
+    { "lat": 35.4397107, "lon": 139.5221179 },
+    { "lat": 35.4401961, "lon": 139.5222744 },
+    { "lat": 35.4402039, "lon": 139.5222424 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "layer": "1",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "source": "Bing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 145522657,
+  "bounds": {
+    "minlat": 35.4515925,
+    "minlon": 139.5262325,
+    "maxlat": 35.4534654,
+    "maxlon": 139.5265170
+  },
+  "nodes": [
+    1589370495,
+    1589370492,
+    1589370487,
+    1589370475,
+    1589370468,
+    1589370456,
+    1589370451,
+    1589370450,
+    1589370458,
+    1589370470,
+    1589370477,
+    1589370488,
+    1589370489,
+    1589370501,
+    1589370495
+  ],
+  "geometry": [
+    { "lat": 35.4534591, "lon": 139.5262325 },
+    { "lat": 35.4533682, "lon": 139.5262584 },
+    { "lat": 35.4529822, "lon": 139.5263466 },
+    { "lat": 35.4526618, "lon": 139.5263985 },
+    { "lat": 35.4523194, "lon": 139.5264374 },
+    { "lat": 35.4519870, "lon": 139.5264556 },
+    { "lat": 35.4515940, "lon": 139.5264573 },
+    { "lat": 35.4515925, "lon": 139.5265092 },
+    { "lat": 35.4519891, "lon": 139.5265170 },
+    { "lat": 35.4523223, "lon": 139.5265023 },
+    { "lat": 35.4526716, "lon": 139.5264625 },
+    { "lat": 35.4529836, "lon": 139.5264054 },
+    { "lat": 35.4532837, "lon": 139.5263276 },
+    { "lat": 35.4534654, "lon": 139.5262679 },
+    { "lat": 35.4534591, "lon": 139.5262325 }
+  ],
+  "tags": {
+    "area": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 145522658,
+  "bounds": {
+    "minlat": 35.4515954,
+    "minlon": 139.5261062,
+    "maxlat": 35.4534429,
+    "maxlon": 139.5263691
+  },
+  "nodes": [
+    1589370494,
+    1589370491,
+    1589370480,
+    1589370472,
+    1589370459,
+    1589370454,
+    1589370452,
+    1589370453,
+    1589370455,
+    1589370467,
+    1589370473,
+    1589370478,
+    1589370490,
+    1589370493,
+    1589370494
+  ],
+  "geometry": [
+    { "lat": 35.4534429, "lon": 139.5261408 },
+    { "lat": 35.4533485, "lon": 139.5261702 },
+    { "lat": 35.4529667, "lon": 139.5262576 },
+    { "lat": 35.4526505, "lon": 139.5263068 },
+    { "lat": 35.4523117, "lon": 139.5263509 },
+    { "lat": 35.4519814, "lon": 139.5263691 },
+    { "lat": 35.4515954, "lon": 139.5263682 },
+    { "lat": 35.4515975, "lon": 139.5263250 },
+    { "lat": 35.4519870, "lon": 139.5263181 },
+    { "lat": 35.4523180, "lon": 139.5262852 },
+    { "lat": 35.4526519, "lon": 139.5262472 },
+    { "lat": 35.4529625, "lon": 139.5261996 },
+    { "lat": 35.4533471, "lon": 139.5261279 },
+    { "lat": 35.4534372, "lon": 139.5261062 },
+    { "lat": 35.4534429, "lon": 139.5261408 }
+  ],
+  "tags": {
+    "area": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 145522662,
+  "bounds": {
+    "minlat": 35.4383297,
+    "minlon": 139.5211379,
+    "maxlat": 35.4387278,
+    "maxlon": 139.5213245
+  },
+  "nodes": [
+    1589370366,
+    1589370377
+  ],
+  "geometry": [
+    { "lat": 35.4383297, "lon": 139.5211379 },
+    { "lat": 35.4387278, "lon": 139.5213245 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "rail",
+    "service": "yard",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 145522663,
+  "bounds": {
+    "minlat": 35.4378299,
+    "minlon": 139.5208690,
+    "maxlat": 35.4383297,
+    "maxlon": 139.5211379
+  },
+  "nodes": [
+    1589370348,
+    1589370350,
+    1589370366
+  ],
+  "geometry": [
+    { "lat": 35.4378299, "lon": 139.5208690 },
+    { "lat": 35.4380414, "lon": 139.5209786 },
+    { "lat": 35.4383297, "lon": 139.5211379 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 145527341,
+  "bounds": {
+    "minlat": 35.4323216,
+    "minlon": 139.5148463,
+    "maxlat": 35.4324492,
+    "maxlon": 139.5150745
+  },
+  "nodes": [
+    1589418605,
+    1589418611
+  ],
+  "geometry": [
+    { "lat": 35.4323216, "lon": 139.5148463 },
+    { "lat": 35.4324492, "lon": 139.5150745 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527343,
+  "bounds": {
+    "minlat": 35.4324222,
+    "minlon": 139.5151025,
+    "maxlat": 35.4325743,
+    "maxlon": 139.5153575
+  },
+  "nodes": [
+    1589418615,
+    1589418608
+  ],
+  "geometry": [
+    { "lat": 35.4325743, "lon": 139.5153575 },
+    { "lat": 35.4324222, "lon": 139.5151025 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527348,
+  "bounds": {
+    "minlat": 35.4322937,
+    "minlon": 139.5148712,
+    "maxlat": 35.4324222,
+    "maxlon": 139.5151025
+  },
+  "nodes": [
+    1589418608,
+    1589418602
+  ],
+  "geometry": [
+    { "lat": 35.4324222, "lon": 139.5151025 },
+    { "lat": 35.4322937, "lon": 139.5148712 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527355,
+  "bounds": {
+    "minlat": 35.4324492,
+    "minlon": 139.5150745,
+    "maxlat": 35.4326028,
+    "maxlon": 139.5153309
+  },
+  "nodes": [
+    1589418611,
+    1589418617
+  ],
+  "geometry": [
+    { "lat": 35.4324492, "lon": 139.5150745 },
+    { "lat": 35.4326028, "lon": 139.5153309 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527369,
+  "bounds": {
+    "minlat": 35.4368157,
+    "minlon": 139.5202040,
+    "maxlat": 35.4381992,
+    "maxlon": 139.5211036
+  },
+  "nodes": [
+    1589418670,
+    1589370345,
+    1589370348,
+    1589370353,
+    1589370364
+  ],
+  "geometry": [
+    { "lat": 35.4368157, "lon": 139.5202040 },
+    { "lat": 35.4377011, "lon": 139.5207813 },
+    { "lat": 35.4378299, "lon": 139.5208690 },
+    { "lat": 35.4381044, "lon": 139.5210422 },
+    { "lat": 35.4381992, "lon": 139.5211036 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527371,
+  "bounds": {
+    "minlat": 35.4315518,
+    "minlon": 139.5131089,
+    "maxlat": 35.4322937,
+    "maxlon": 139.5148712
+  },
+  "nodes": [
+    1589418602,
+    1589418597,
+    1589418588,
+    1589418580,
+    1589418575
+  ],
+  "geometry": [
+    { "lat": 35.4322937, "lon": 139.5148712 },
+    { "lat": 35.4320547, "lon": 139.5143967 },
+    { "lat": 35.4318425, "lon": 139.5139205 },
+    { "lat": 35.4316557, "lon": 139.5134277 },
+    { "lat": 35.4315518, "lon": 139.5131089 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527375,
+  "bounds": {
+    "minlat": 35.4315777,
+    "minlon": 139.5130973,
+    "maxlat": 35.4323216,
+    "maxlon": 139.5148463
+  },
+  "nodes": [
+    1589418577,
+    1589418584,
+    1589418594,
+    1589418600,
+    1589418605
+  ],
+  "geometry": [
+    { "lat": 35.4315777, "lon": 139.5130973 },
+    { "lat": 35.4316863, "lon": 139.5134166 },
+    { "lat": 35.4318714, "lon": 139.5139011 },
+    { "lat": 35.4320810, "lon": 139.5143721 },
+    { "lat": 35.4323216, "lon": 139.5148463 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527386,
+  "bounds": {
+    "minlat": 35.4326028,
+    "minlon": 139.5153309,
+    "maxlat": 35.4368157,
+    "maxlon": 139.5202040
+  },
+  "nodes": [
+    1589418617,
+    1589418633,
+    1589418638,
+    1589418642,
+    1589418647,
+    1589418665,
+    7574933007,
+    1589418670
+  ],
+  "geometry": [
+    { "lat": 35.4326028, "lon": 139.5153309 },
+    { "lat": 35.4330309, "lon": 139.5160744 },
+    { "lat": 35.4337016, "lon": 139.5171669 },
+    { "lat": 35.4343024, "lon": 139.5179354 },
+    { "lat": 35.4349801, "lon": 139.5187469 },
+    { "lat": 35.4356326, "lon": 139.5192844 },
+    { "lat": 35.4365410, "lon": 139.5199905 },
+    { "lat": 35.4368157, "lon": 139.5202040 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527391,
+  "bounds": {
+    "minlat": 35.4325743,
+    "minlon": 139.5153575,
+    "maxlat": 35.4367984,
+    "maxlon": 139.5202445
+  },
+  "nodes": [
+    1589418668,
+    1589418649,
+    1589418644,
+    1589418639,
+    1589418636,
+    1589418631,
+    1589418615
+  ],
+  "geometry": [
+    { "lat": 35.4367984, "lon": 139.5202445 },
+    { "lat": 35.4356036, "lon": 139.5193259 },
+    { "lat": 35.4349435, "lon": 139.5187743 },
+    { "lat": 35.4342709, "lon": 139.5179649 },
+    { "lat": 35.4336746, "lon": 139.5171956 },
+    { "lat": 35.4330045, "lon": 139.5161035 },
+    { "lat": 35.4325743, "lon": 139.5153575 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 177575975,
+  "bounds": {
+    "minlat": 35.4432713,
+    "minlon": 139.5256603,
+    "maxlat": 35.4445116,
+    "maxlon": 139.5285978
+  },
+  "nodes": [
+    1879962925,
+    1879964463,
+    1879964461,
+    1879964459,
+    1420821110,
+    1879962922,
+    5088398269,
+    1879962927,
+    1879962925
+  ],
+  "geometry": [
+    { "lat": 35.4442752, "lon": 139.5270402 },
+    { "lat": 35.4442132, "lon": 139.5281061 },
+    { "lat": 35.4439673, "lon": 139.5285978 },
+    { "lat": 35.4433076, "lon": 139.5285862 },
+    { "lat": 35.4432713, "lon": 139.5257261 },
+    { "lat": 35.4433403, "lon": 139.5256603 },
+    { "lat": 35.4443804, "lon": 139.5260609 },
+    { "lat": 35.4445116, "lon": 139.5261261 },
+    { "lat": 35.4442752, "lon": 139.5270402 }
+  ],
+  "tags": {
+    "addr:block_number": "28",
+    "addr:city": "横浜市",
+    "addr:neighbourhood": "緑園五丁目",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "amenity": "school",
+    "name": "横浜市立緑園義務教育学校",
+    "start_date": "2022-04",
+    "wheelchair": "limited",
+    "wikidata": "Q112664278",
+    "wikipedia": "ja:横浜市立緑園義務教育学校"
+  }
+},
+{
+  "type": "way",
+  "id": 188016548,
+  "bounds": {
+    "minlat": 35.4476566,
+    "minlon": 139.5084641,
+    "maxlat": 35.4547816,
+    "maxlon": 139.5254347
+  },
+  "nodes": [
+    1985330725,
+    1985330726,
+    1985331484,
+    1986403983,
+    1986404745,
+    3585794999,
+    1986404748,
+    1986406238,
+    1986406237,
+    1986407689,
+    1986407739,
+    1986407737
+  ],
+  "geometry": [
+    { "lat": 35.4547816, "lon": 139.5254347 },
+    { "lat": 35.4539888, "lon": 139.5241074 },
+    { "lat": 35.4531120, "lon": 139.5226698 },
+    { "lat": 35.4520939, "lon": 139.5208492 },
+    { "lat": 35.4516106, "lon": 139.5199073 },
+    { "lat": 35.4511464, "lon": 139.5189234 },
+    { "lat": 35.4507209, "lon": 139.5179571 },
+    { "lat": 35.4503118, "lon": 139.5169647 },
+    { "lat": 35.4497705, "lon": 139.5155359 },
+    { "lat": 35.4492693, "lon": 139.5139618 },
+    { "lat": 35.4486579, "lon": 139.5119084 },
+    { "lat": 35.4476566, "lon": 139.5084641 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 352810947,
+  "bounds": {
+    "minlat": 35.4476892,
+    "minlon": 139.5084518,
+    "maxlat": 35.4548110,
+    "maxlon": 139.5254053
+  },
+  "nodes": [
+    1809700719,
+    1985331833,
+    1985331830,
+    1985331816,
+    1985331817,
+    1985331818,
+    1985331809,
+    1985331810,
+    1985331598,
+    1980797754,
+    1980797749
+  ],
+  "geometry": [
+    { "lat": 35.4476892, "lon": 139.5084518 },
+    { "lat": 35.4486997, "lon": 139.5118964 },
+    { "lat": 35.4493084, "lon": 139.5139419 },
+    { "lat": 35.4498124, "lon": 139.5155128 },
+    { "lat": 35.4503552, "lon": 139.5169601 },
+    { "lat": 35.4507567, "lon": 139.5179422 },
+    { "lat": 35.4511735, "lon": 139.5188998 },
+    { "lat": 35.4516487, "lon": 139.5198794 },
+    { "lat": 35.4521338, "lon": 139.5208233 },
+    { "lat": 35.4531564, "lon": 139.5226377 },
+    { "lat": 35.4548110, "lon": 139.5254053 }
+  ],
+  "tags": {
+    "KSJ2:LIN": "東海道新幹線",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 608042255,
+  "bounds": {
+    "minlat": 35.4374005,
+    "minlon": 139.5206334,
+    "maxlat": 35.4377011,
+    "maxlon": 139.5207813
+  },
+  "nodes": [
+    1589370345,
+    1589370343
+  ],
+  "geometry": [
+    { "lat": 35.4377011, "lon": 139.5207813 },
+    { "lat": 35.4374005, "lon": 139.5206334 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "service": "crossover",
+    "source": "Bing",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 810162068,
+  "bounds": {
+    "minlat": 35.4433382,
+    "minlon": 139.5255069,
+    "maxlat": 35.4434573,
+    "maxlon": 139.5255975
+  },
+  "nodes": [
+    7574575775,
+    7574575776,
+    7574575777,
+    7574575778,
+    7574575775
+  ],
+  "geometry": [
+    { "lat": 35.4433509, "lon": 139.5255069 },
+    { "lat": 35.4434573, "lon": 139.5255485 },
+    { "lat": 35.4434446, "lon": 139.5255975 },
+    { "lat": 35.4433382, "lon": 139.5255559 },
+    { "lat": 35.4433509, "lon": 139.5255069 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 810204724,
+  "bounds": {
+    "minlat": 35.4392736,
+    "minlon": 139.5215848,
+    "maxlat": 35.4398928,
+    "maxlon": 139.5222039
+  },
+  "nodes": [
+    7574932928,
+    7574932929,
+    7574932930,
+    7574932931,
+    7574932932,
+    7574932933,
+    7574932934,
+    7574932935,
+    7574932936,
+    7574932937,
+    7574932938,
+    7574932939,
+    7574933015,
+    7574932940,
+    7574933016,
+    7574932928
+  ],
+  "geometry": [
+    { "lat": 35.4398928, "lon": 139.5218789 },
+    { "lat": 35.4397951, "lon": 139.5222039 },
+    { "lat": 35.4397612, "lon": 139.5221884 },
+    { "lat": 35.4397685, "lon": 139.5221644 },
+    { "lat": 35.4397127, "lon": 139.5221388 },
+    { "lat": 35.4397028, "lon": 139.5221715 },
+    { "lat": 35.4393162, "lon": 139.5219946 },
+    { "lat": 35.4393200, "lon": 139.5219818 },
+    { "lat": 35.4392983, "lon": 139.5219719 },
+    { "lat": 35.4393065, "lon": 139.5219449 },
+    { "lat": 35.4392743, "lon": 139.5219302 },
+    { "lat": 35.4392736, "lon": 139.5216189 },
+    { "lat": 35.4392799, "lon": 139.5215986 },
+    { "lat": 35.4392972, "lon": 139.5216086 },
+    { "lat": 35.4393051, "lon": 139.5215848 },
+    { "lat": 35.4398928, "lon": 139.5218789 }
+  ],
+  "tags": {
+    "building": "train_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1119349871,
+  "bounds": {
+    "minlat": 35.4445939,
+    "minlon": 139.5257892,
+    "maxlat": 35.4452532,
+    "maxlon": 139.5264396
+  },
+  "nodes": [
+    10237707195,
+    10237707194,
+    7419007771,
+    7419007772,
+    7419007773,
+    10237707193,
+    10237707192,
+    10237707191,
+    10237707190,
+    10237707189,
+    10237707188,
+    10237707195
+  ],
+  "geometry": [
+    { "lat": 35.4449856, "lon": 139.5259327 },
+    { "lat": 35.4452489, "lon": 139.5261597 },
+    { "lat": 35.4452532, "lon": 139.5261754 },
+    { "lat": 35.4450468, "lon": 139.5264396 },
+    { "lat": 35.4449599, "lon": 139.5263625 },
+    { "lat": 35.4448468, "lon": 139.5262626 },
+    { "lat": 35.4448162, "lon": 139.5262425 },
+    { "lat": 35.4446218, "lon": 139.5261680 },
+    { "lat": 35.4445939, "lon": 139.5261647 },
+    { "lat": 35.4446594, "lon": 139.5257892 },
+    { "lat": 35.4448893, "lon": 139.5258903 },
+    { "lat": 35.4449856, "lon": 139.5259327 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface",
+    "source": "GSImaps/ort",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

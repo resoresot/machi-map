@@ -1,0 +1,257 @@
+{
+ "spot": {
+  "id": "patisserie-la-verdure",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "パティスリー・ラ・ベルデュール",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "ぱてぃすりー・ら・べるでゅーる",
+  "category": "cake",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5254571,
+    35.4433626
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-pos"
+   ],
+   "checkedAt": "2026-12-02",
+   "note": "osm:n7577868281 (パティスリー ラ・ベルデュール, 緑園五丁目29-20)"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園5-29-20",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-811-5123",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://verdure.co.jp/",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜18:30",
+    "closed": "毎週月曜日(祝日の場合は翌日)"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "季節のケーキと手土産の焼き菓子",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "緑園で1995年創業",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "1995年から緑園で続く洋菓子店です。季節のケーキやショコラは今日のおやつに、ホールケーキは家族の誕生日に。手土産に選びたい焼き菓子もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "patisserie-la-verdure-e1",
+    "patisserie-la-verdure-e2",
+    "patisserie-la-verdure-e3",
+    "patisserie-la-verdure-e4"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.verdure.facade-cake.v1",
+  "priority": 90,
+  "minZoom": 14.8,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "patisserie-la-verdure-e1",
+   "sourceType": "official",
+   "url": "https://verdure.co.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・営業時間・定休日。2026-10-25付で11月の休業日のお知らせあり(営業中の根拠)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "patisserie-la-verdure-e2",
+   "sourceType": "official",
+   "url": "https://verdure.co.jp/shop_concept/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "住所・営業時間10:00-18:30・定休日。1995年に緑園都市で開店。季節の素材を大切にした洋菓子作り。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "patisserie-la-verdure-e3",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄の散策案内に掲載(ケーキ・焼き菓子・ショコラ・ジェラート)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "patisserie-la-verdure-e4",
+   "sourceType": "official",
+   "url": "https://izumikurashi.city.yokohama.lg.jp/article/patisserie-la-verdure/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市泉区の紹介。緑園都市に根ざしたい思いを込めた店名、ケーキと焼き菓子、1995年創業を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "patisserie-la-verdure-pos",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577868281",
+   "sourceRecordId": "osm:n7577868281",
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM node 7577868281: パティスリー ラ・ベルデュール, 緑園五丁目29-20)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "sweets"
+ ]
+}

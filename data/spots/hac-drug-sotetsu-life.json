@@ -1,0 +1,186 @@
+{
+ "spot": {
+  "id": "hac-drug-sotetsu-life",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ハックドラッグ 相鉄ライフ緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "はっくどらっぐ そうてつらいふりょくえんとしてん",
+  "category": "pharmacy",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5230019,
+    35.4397991
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:相鉄ライフ緑園都市2F"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-2 相鉄ライフ緑園都市2F",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://sotetsu-life.com/shops/rt213/",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜20:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "駅直結・相鉄ライフ2Fのドラッグストア",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "相鉄ライフの薬局",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "相鉄ライフ緑園都市の2階にあるドラッグストアです。そうてつローゼンでのお買い物とまとめて日用品やベビー用品をそろえられます。",
+   "state": "verified",
+   "evidenceIds": [
+    "hac-drug-sotetsu-life-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.pharmacy.v4",
+  "priority": 44,
+  "minZoom": 15.8,
+  "publishState": "withdrawn",
+  "publishNote": "掲載対象外",
+  "version": 2,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "hac-drug-sotetsu-life-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt213/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフ緑園都市ショップページ（2026）: 2Fドラッグストア・10:00〜20:00",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "spot": {
+  "id": "familymart-ryokuentoshi-nishiguchi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ファミリーマート 緑園都市駅西口店",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "convenience",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5216583,
+    35.4393598
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n1030340617"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園3-1-1",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-810-5080",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://store.family.co.jp/points/17895",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "24時間",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅西口のコンビニ",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "駅西口のコンビニ",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園都市駅西口すぐのコンビニです。24時間営業です。",
+   "state": "verified",
+   "evidenceIds": [
+    "familymart-ryokuentoshi-nishiguchi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.convenience.family.v2",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "familymart-ryokuentoshi-nishiguchi-e1",
+   "sourceType": "official",
+   "url": "https://store.family.co.jp/points/17895",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・24時間",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "familymart-ryokuentoshi-nishiguchi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/1030340617",
+   "sourceRecordId": "osm:n1030340617",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置。OSM名はファミリーマートのみ。駅ノードの西側にあり西口店と照合(要目視)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "daily"
+ ]
+}

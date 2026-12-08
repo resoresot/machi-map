@@ -1,0 +1,222 @@
+{
+ "spot": {
+  "id": "totaru-tei",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "とーたる亭 緑園都市本店",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e1",
+    "totaru-tei-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "kana": "とーたるてい りょくえんとしほんてん",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525519,
+    35.443881
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-osm-position"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "OSM原本 osm_20261201.json の店ノード n7574575759（小数6桁）"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園5-29-6",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "conflict",
+   "evidenceIds": [],
+   "checkedAt": null,
+   "note": "営業時間は資料によって異なる。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e1"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "shortNote": {
+   "value": "緑園5丁目の中華料理店",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e1",
+    "totaru-tei-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "中華料理",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e1",
+    "totaru-tei-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "description": {
+   "value": "緑園大通り沿い、緑園5丁目の中華料理店です。昼は麻婆豆腐などのおかずに半ラーメンが付く定食もあります。麺もごはんも食べたい日の昼ごはんに。",
+   "state": "verified",
+   "evidenceIds": [
+    "totaru-tei-e1",
+    "totaru-tei-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.food.chuka.v1",
+  "priority": 54,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "totaru-tei-e1",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "現地確認",
+   "evidenceNote": "地元在住の運営者が実在を確認（2026-12-04）。中華料理店として案内。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "totaru-tei-e2",
+   "sourceType": "other",
+   "url": "https://ryokuen.info/gourmet.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "アットパーク緑園都市の加盟店案内に店名・所在地を掲載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "totaru-tei-e3",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:横浜市泉区緑園5-29-6 → 緑園五丁目29番地（街区単位の目安）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "totaru-tei-osm-position",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7574575759",
+   "sourceRecordId": "n7574575759",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-04",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM原本 osm_20261201.json の店ノード n7574575759（小数6桁）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "family_meal"
+ ]
+}

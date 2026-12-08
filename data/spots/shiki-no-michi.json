@@ -1,0 +1,213 @@
+{
+ "spot": {
+  "id": "shiki-no-michi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "四季の径",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "しきのみち",
+  "category": "walk",
+  "tags": [
+   "park"
+  ],
+  "position": {
+   "value": [
+    139.52312,
+    35.44245
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e3"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:w166701047 (四季の径中ほど・駅北側の遊歩道上)"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅から続く歩行者専用の道",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "歩行者専用の遊歩道",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園都市駅の北に延びる約1kmの遊歩道です。三角広場で電車を眺め、レンガのアーチをくぐると、街の中に木々の道が続きます。春の桜や秋のイチョウを見に、季節を変えて歩きたい道です。",
+   "state": "verified",
+   "evidenceIds": [
+    "shiki-no-michi-e1",
+    "shiki-no-michi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "walk.path.v1",
+  "priority": 90,
+  "minZoom": 14.8,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "shiki-no-michi-e1",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "駅から続く約1kmの歩行者専用道路。電車を望む三角広場、レンガのアーチ形陸橋、季節ごとの植栽を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shiki-no-michi-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/midori_up/3ryokuka/chiikimidori/ryokuka/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市の緑園都市地域緑化ページに遊歩道(四季の径)として記載(2024-09-19更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shiki-no-michi-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/810480562",
+   "sourceRecordId": "osm:w810480562",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "線形の中心点。駅寄りの区間(w166701047も同名の続き)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

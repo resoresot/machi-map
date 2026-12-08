@@ -1,0 +1,214 @@
+{
+ "spot": {
+  "id": "forest-coffee-beans",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "フォレスト自家焙煎コーヒー豆店",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "ふぉれすとじかばいせんこーひーまめてん",
+  "category": "shop",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525154,
+    35.444373
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-pos"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "国土地理院住所検索：神奈川県横浜市泉区緑園6-1-27"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園6-1-27",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-813-1840",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://www.nsforest.com/info-shop/",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜18:30",
+    "closed": "火曜・水曜（祝日も休業）"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "自家焙煎コーヒー豆専門店（豆販売のみ）",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "自家焙煎コーヒー豆",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園六丁目の自家焙煎コーヒー豆専門店です。午前中に店内で焙煎された豆が並び、おうちカフェ用の豆選びにぴったり。なおカップ提供はなく豆の販売専門です。",
+   "state": "verified",
+   "evidenceIds": [
+    "forest-coffee-beans-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "forest-coffee-beans-e1"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "店舗前に小型車用スペースあり。大きい車はアットパーク緑園都市（1,000円以上で2時間無料）"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.beans.v1",
+  "priority": 58,
+  "minZoom": 15.5,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "forest-coffee-beans-e1",
+   "sourceType": "official",
+   "url": "https://www.nsforest.com/info-shop/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式サイト店舗案内（2026-10-01更新・2026-12-03焙煎情報更新）: 緑園6-1-27・10:00〜18:30・火水休・豆販売専門・駐車場案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "forest-coffee-beans-e2",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/yokohama-iumiku-forestjikabaisencoffeemamesenmonten-w026-20210621/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄線に乗ろう‼記事による地域紹介",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "forest-coffee-beans-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "国土地理院 住所検索",
+   "evidenceNote": "国土地理院住所検索および公式所在地（泉区緑園6-1-27）による位置。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

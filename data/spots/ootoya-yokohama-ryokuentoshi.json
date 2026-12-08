@@ -1,0 +1,226 @@
+{
+ "spot": {
+  "id": "ootoya-yokohama-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "大戸屋ごはん処 横浜緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "おおとや",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5234993,
+    35.4397105
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-pos"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "緑園アーバンプラザ2F(同じ建物のバーミヤン OSM n7577910824)"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-2-19 緑園アーバンプラザ2F",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-443-8084",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://store.ootoya.com/detail/114742/",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜22:00（L.O.は閉店30分前）",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "定食の店。90席",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "定食のお店",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園アーバンプラザ2階にある定食店です。90席の広めの店内で駐車場も利用でき、ごはんをしっかり食べたい日の外食に便利です。",
+   "state": "verified",
+   "evidenceIds": [
+    "ootoya-yokohama-ryokuentoshi-e1",
+    "ootoya-yokohama-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "ootoya-yokohama-ryokuentoshi-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "駐車場あり"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.food.teishoku.v1",
+  "priority": 50,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "ootoya-yokohama-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://store.ootoya.com/detail/114742/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・10:00-22:00・90席・駐車場",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ootoya-yokohama-ryokuentoshi-e2",
+   "sourceType": "official",
+   "url": "https://www.ootoya.com/news/107.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2025年3月7日開店のお知らせ",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ootoya-yokohama-ryokuentoshi-pos",
+   "sourceType": "osm",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "緑園アーバンプラザ2F(同じ建物のバーミヤン OSM n7577910824)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "family_meal"
+ ]
+}

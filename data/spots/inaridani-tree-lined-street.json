@@ -1,0 +1,146 @@
+{
+ "spot": {
+  "id": "inaridani-tree-lined-street",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園稲荷谷公園南の並木道",
+   "state": "verified",
+   "evidenceIds": [
+    "inaridani-tree-lined-street-e1",
+    "inaridani-tree-lined-street-e2",
+    "inaridani-tree-lined-street-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "りょくえんいなりだにこうえんみなみのなみきみち",
+  "category": "walk",
+  "tags": [],
+  "position": {
+   "value": [
+    139.523042,
+    35.436381
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "inaridani-tree-lined-street-e2",
+    "inaridani-tree-lined-street-e3"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "緑園稲荷谷公園の南を通る道路の北側歩道。位置は空中写真からの概算。"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "shortNote": {
+   "value": "公園の南で街路樹が連なる",
+   "state": "verified",
+   "evidenceIds": [
+    "inaridani-tree-lined-street-e1",
+    "inaridani-tree-lined-street-e2",
+    "inaridani-tree-lined-street-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "公園南の街路樹",
+   "state": "verified",
+   "evidenceIds": [
+    "inaridani-tree-lined-street-e1",
+    "inaridani-tree-lined-street-e2",
+    "inaridani-tree-lined-street-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "緑園稲荷谷公園の南を通る道です。北側の歩道から遊水池のある西の方を向くと、坂道に沿って街路樹が続きます。",
+   "state": "verified",
+   "evidenceIds": [
+    "inaridani-tree-lined-street-e1",
+    "inaridani-tree-lined-street-e2",
+    "inaridani-tree-lined-street-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "walk.path.v1",
+  "priority": 24,
+  "minZoom": 16.8,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "inaridani-tree-lined-street-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kurashi/machizukuri_kankyo/jimusho/koen/04kouen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "緑園稲荷谷公園の名称と所在地（緑園一丁目13）を確認。並木道は場所を示す案内名。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inaridani-tree-lined-street-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/236058756",
+   "sourceRecordId": "osm:w236058756",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の南を東西に通る道路の線形。車道の線から北側歩道に寄せた案内点を設定。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inaridani-tree-lined-street-e3",
+   "sourceType": "other",
+   "url": "https://maps.gsi.go.jp/#19/35.436381/139.523042/&base=seamlessphoto",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "国土地理院の空中写真を目視照合(画像は転載しない)",
+   "evidenceNote": "空中写真で道路・歩道・街路樹列を照合。歩道上の案内点は空中写真による概算。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "spot": {
+  "id": "shinbashi-tenjin-no-mori-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "新橋天神の森公園",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e1",
+    "shinbashi-tenjin-no-mori-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "しんばしてんじんのもりこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5153974,
+    35.433797
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:w1000388580"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区新橋町1277-2",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e1",
+    "shinbashi-tenjin-no-mori-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqVKIAY/%E6%96%B0%E6%A9%8B%E5%A4%A9%E7%A5%9E%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e4"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e1",
+    "shinbashi-tenjin-no-mori-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "里山の林とアスレチック遊具の公園",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e2"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "森のアスレチック・トイレ",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e2",
+    "shinbashi-tenjin-no-mori-koen-e4"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "里山の林をそのまま生かした約1.5haの自然豊かな公園です。ネットやクライミング壁のあるアスレチック遊具で思いきり体を動かせるほか、野鳥の鳴き声案内板やトイレも備えています。",
+   "state": "verified",
+   "evidenceIds": [
+    "shinbashi-tenjin-no-mori-koen-e1",
+    "shinbashi-tenjin-no-mori-koen-e2",
+    "shinbashi-tenjin-no-mori-koen-e4"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "yes",
+    "evidenceIds": [
+     "shinbashi-tenjin-no-mori-koen-e4"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "園内にトイレあり"
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "shinbashi-tenjin-no-mori-koen-e2"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "ネットやクライミング壁のあるアスレチック遊具"
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.tenjin.forest.v1",
+  "priority": 60,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 4,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "shinbashi-tenjin-no-mori-koen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kurashi/machizukuri_kankyo/jimusho/koen/04kouen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "泉区の公園一覧に掲載: 新橋町1277-2・近隣公園15,393㎡(2022-06-27更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shinbashi-tenjin-no-mori-koen-e2",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "里山の林・広場・アスレチック遊具・野鳥案内・駅から徒歩約13分",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shinbashi-tenjin-no-mori-koen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/1000388580",
+   "sourceRecordId": "osm:w1000388580",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の面の中心点(入口ではない)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shinbashi-tenjin-no-mori-koen-e4",
+   "sourceType": "municipal",
+   "url": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqVKIAY/%E6%96%B0%E6%A9%8B%E5%A4%A9%E7%A5%9E%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市パマトコ「新橋天神の森公園」: 面積15,393㎡・トイレあり・遊具あり",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "retrievedAt": "2026-12-01T11:51:17Z (osm base)",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "query": "data/raw/osm/q.overpass",
+ "sha256": "23f68010954ba628f55b8d0eb9dc8abc6c01b6653a320f61d9b0066345368068",
+ "license": "ODbL-1.0 \u00a9 OpenStreetMap contributors",
+ "count": 332
+}

@@ -1,0 +1,198 @@
+{
+ "spot": {
+  "id": "banana-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "バナナ公園",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "ばななこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.52363,
+    35.44153
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:w600005716 (サン・ステージ緑園都市 西の街中庭エリア目安)"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園四丁目（サン・ステージ緑園都市 西の街敷地内）",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://blog.sotetsu-re.co.jp/leisure/ryokuentoshi-sunstageryokuentoshinishinomachi-w026-20211005/",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "バナナ型遊具が名物の公園",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "バナナ型すべり台・遊具",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "四季の径を散歩する途中で、バナナ型の遊具に寄り道。すべり台やスイング遊具があり、メタセコイアの木陰でもひと休みできます。サン・ステージ西の街の公開空地なので、住民の暮らしに配慮して遊びましょう。",
+   "state": "verified",
+   "evidenceIds": [
+    "banana-koen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "banana-koen-e1"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "バナナ型の複合遊具・すべり台・スイング遊具"
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.banana.v1",
+  "priority": 62,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "banana-koen-e1",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/leisure/ryokuentoshi-sunstageryokuentoshinishinomachi-w026-20211005/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄線に乗ろう‼記事「身近な秋をさがしに！サン・ステージ緑園都市 西の街」にバナナ公園・バナナ型複合遊具・滑り台・スイング遊具・メタセコイアの記載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "banana-koen-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/600005716",
+   "sourceRecordId": "osm:w600005716",
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "サン・ステージ西の街中庭エリアのおおよその中心点(OSM原本 green_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

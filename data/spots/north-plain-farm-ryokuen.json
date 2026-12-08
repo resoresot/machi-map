@@ -1,0 +1,272 @@
+{
+ "spot": {
+  "id": "north-plain-farm-ryokuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ノースプレインファーム緑園",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "のーすぷれいんふぁーむりょくえん",
+  "category": "cafe",
+  "tags": [
+   "cake",
+   "food"
+  ],
+  "position": {
+   "value": [
+    139.5230019,
+    35.4397991
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-pos"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "相鉄ライフ緑園都市フロアガイド1F(同じ建物のそうてつローゼンのOSM位置 n1030340594)"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-2 相鉄ライフ緑園都市1F",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-814-4261",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://sotetsu-life.com/shops/rt108/",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:30〜18:00（L.O.17:00）",
+    "closed": "火曜日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "牛乳ソフトのカフェレストラン",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "牛乳ソフトクリーム",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "駅前で買い物の合間に、北海道の牧場の牛乳を使ったソフトクリームでひと休み。国産牛のハンバーグでお昼を食べたり、牛乳やチーズを買って帰ったりもできます。",
+   "state": "verified",
+   "evidenceIds": [
+    "north-plain-farm-ryokuen-e1",
+    "north-plain-farm-ryokuen-e2",
+    "north-plain-farm-ryokuen-e3",
+    "north-plain-farm-ryokuen-e4"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "conditional",
+    "evidenceIds": [
+     "north-plain-farm-ryokuen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "相鉄ライフ緑園都市の館内1F共用トイレ（化粧室・多目的トイレ）。店内のトイレではありません"
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.north-plain.soft-coffee.v1",
+  "priority": 75,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 7,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "north-plain-farm-ryokuen-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt108/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフ緑園都市1Fのテナント・電話・10:30-18:00・火曜休",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "north-plain-farm-ryokuen-e2",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフ緑園都市フロアガイド1Fに掲載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "north-plain-farm-ryokuen-e3",
+   "sourceType": "official",
+   "url": "https://store.family.co.jp/points/18802",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフ緑園都市の所在地が緑園4-1-2(同館内ファミリーマートの公式店舗ページ)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "north-plain-farm-ryokuen-e4",
+   "sourceType": "official",
+   "url": "https://northplainfarm.co.jp/shop.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "運営元公式は住所を緑園7-1-4、営業時間も異なる表記(古い情報の可能性。食い違いとして記録)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "north-plain-farm-ryokuen-pos",
+   "sourceType": "osm",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "相鉄ライフ緑園都市フロアガイド1F(同じ建物のそうてつローゼンのOSM位置 n1030340594)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "sweets",
+  "bread_cafe"
+ ]
+}

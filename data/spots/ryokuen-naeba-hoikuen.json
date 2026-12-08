@@ -1,0 +1,145 @@
+{
+ "spot": {
+  "id": "ryokuen-naeba-hoikuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園なえば保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "りょくえんなえばほいくえん",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5265631,
+    35.4401473
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-4",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-810-6131",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://izumi-naeba.net/ryokuen",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "本園の園庭開放あり",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "緑園4丁目にある認可保育園の本園です。地域の親子向けに園庭を開放しています。園の行事がない土曜の午前は、予約なしで親子で遊べます。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-naeba-hoikuen-e1",
+    "ryokuen-naeba-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "ryokuen-naeba-hoikuen-e1",
+   "sourceType": "official",
+   "url": "https://izumi-naeba.net/ryokuen",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園名・所在地・電話・本園と分園の案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-naeba-hoikuen-e2",
+   "sourceType": "official",
+   "url": "https://izumi-naeba.net/ryokuen/growing",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "地域の親子向け園庭開放の案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-naeba-hoikuen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7574882363",
+   "sourceRecordId": "osm:n7574882363",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "緑園なえば保育園本園の位置（osm_20261201.json）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ryokuentoshi",
+  "name": "緑園都市",
+  "center": [
+    139.521882,
+    35.439444
+  ],
+  "centerSource": "OSM node n823269267 (railway=station, name=緑園都市) retrieved 2026-12-01; matches Sotetsu official station page",
+  "sourceBounds": [
+    139.502,
+    35.4255,
+    139.539,
+    35.4535
+  ],
+  "radiusM": 1500,
+  "camera": {
+    "zoom": 16.4,
+    "pitch": 52,
+    "bearing": 0,
+    "minZoom": 14.5,
+    "maxZoom": 20,
+    "home": [
+      139.52262,
+      35.43985
+    ]
+  },
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "changeLog": [
+    {
+      "date": "2026-12-01",
+      "change": "center を設計暫定値 [139.522,35.4395] から OSM 駅ノード座標へ確定"
+    },
+    {
+      "date": "2026-12-01",
+      "change": "camera zoom 16.2→16.4 (設計の調整範囲15.6〜16.4の上限), pitch 50→52: 実データでは駅前の店が密集しており、16.2では絵が重なって数件しか識別できなかったため"
+    },
+    {
+      "date": "2026-12-01",
+      "change": "camera.home を駅の東約60mに: 実データで店が駅東側(相鉄ライフ・駅前)に集まり、駅中心だと店と吹き出しが画面右端で切れたため。center(駅)は距離計算・「駅にもどる」の基準のまま"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+ "spot": {
+  "id": "ryokuen-sugodai-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園須郷台公園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e1",
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんすごうだいこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5239075,
+    35.4450932
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:w505959149"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園六丁目23",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e1",
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqoZIAQ/%E7%B7%91%E5%9C%92%E9%A0%88%E9%83%B7%E5%8F%B0%E5%85%AC%E5%9C%92",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e4"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e1",
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "6本の石柱が並ぶ天の川広場とおうち型の遊具",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "tagline": {
+   "value": "天の川広場とおうち遊具",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "description": {
+   "value": "四季の径ぞいの公園です。6本の石柱が囲む「天の川広場」の中央の方位盤からブランコの方へしゃがんで声を出すと、声がふわっと響きます。12星座タイルや赤い屋根のおうち型遊具もあり、散歩の寄り道に楽しい場所です。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-sugodai-koen-e1",
+    "ryokuen-sugodai-koen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuen-sugodai-koen-e2",
+     "ryokuen-sugodai-koen-e4"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "おうちの形をした遊具・すべり台"
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.sugodai.tall.v1",
+  "priority": 65,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 4,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "ryokuen-sugodai-koen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kurashi/machizukuri_kankyo/jimusho/koen/04kouen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "泉区の公園一覧に掲載: 緑園六丁目23・街区公園2,973㎡(2022-06-27更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-sugodai-koen-e2",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "芝生広場・家の形の遊具・円形広場・駅から徒歩約7分",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-sugodai-koen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/505959149",
+   "sourceRecordId": "osm:w505959149",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の面の中心点(入口ではない)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-sugodai-koen-e4",
+   "sourceType": "municipal",
+   "url": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqoZIAQ/%E7%B7%91%E5%9C%92%E9%A0%88%E9%83%B7%E5%8F%B0%E5%85%AC%E5%9C%92",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市パマトコ「緑園須郷台公園」: 面積2,973㎡・すべり台・その他遊具あり",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

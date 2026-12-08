@@ -1,0 +1,218 @@
+{
+ "spot": {
+  "id": "gyomu-super-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "業務スーパー 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "grocery",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525789,
+    35.4467197
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7574575616"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園6-40-1",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-383-9090",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.gyomusuper.jp/shop/detail.php?sh_id=1181",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "9:00〜21:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "緑園大通り沿いのスーパー",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "緑園大通り沿い",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園6丁目のスーパーです。まとめ買い向けの大容量食品に加え、野菜や肉など普段の食材もそろいます。25台分の専用駐車場はお店から徒歩約1分です。",
+   "state": "verified",
+   "evidenceIds": [
+    "gyomu-super-ryokuentoshi-e1",
+    "gyomu-super-ryokuentoshi-editorial-e-parking"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "gyomu-super-ryokuentoshi-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "駐車場「有」"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.grocery.v4",
+  "priority": 35,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 4,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "gyomu-super-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://www.gyomusuper.jp/shop/detail.php?sh_id=1181",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・9:00-21:00・駐車場有・2026年の店舗お知らせ",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "gyomu-super-ryokuentoshi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7574575616",
+   "sourceRecordId": "osm:n7574575616",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "gyomu-super-ryokuentoshi-editorial-e-parking",
+   "sourceType": "official",
+   "url": "https://www.ishiso.co.jp/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "運営会社の店舗案内で専用駐車場25台、店から徒歩1分。青果と精肉は業務スーパー公式の店舗情報に記載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "daily"
+ ]
+}

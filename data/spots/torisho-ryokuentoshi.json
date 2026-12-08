@@ -1,0 +1,164 @@
+{
+ "spot": {
+  "id": "torisho-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "鳥正 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "とりしょう りょくえんとしてん",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5218498,
+    35.4390966
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e3"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "osm:n2183269096"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-42",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-813-0520",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "駅の高架下の焼き鳥・惣菜店",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "焼き鳥とお弁当",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "緑園都市駅の高架下にある焼き鳥店。帰り道に焼き鳥や唐揚げ、弁当を持ち帰れます。焼き鳥をつまみに一杯飲める立ち飲みもあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "torisho-ryokuentoshi-e1",
+    "torisho-ryokuentoshi-e2",
+    "torisho-ryokuentoshi-editorial-e-tachinomi"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "shop.food.yakitori.v1",
+  "priority": 48,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "torisho-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/shopping/bento/yokohama-ryokuentoshi-torisho-w473-20240326/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産の現地取材で店名、位置関係、弁当・焼き鳥の販売を確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "torisho-ryokuentoshi-e2",
+   "sourceType": "official",
+   "url": "https://itp.ne.jp/zenkoku/kanagawa/yokohamashi-izumiku/riyokuen/gohan-shokuji-inshokuten/obento-sozai/146801427144931960",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "iタウンページの掲載で住所、電話番号、焼き鳥と惣菜・持ち帰り弁当の取扱いを照合",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "torisho-ryokuentoshi-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/2183269096",
+   "sourceRecordId": "osm:n2183269096",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "OSMの高架下の店舗位置 n2183269096",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "torisho-ryokuentoshi-editorial-e-tachinomi",
+   "sourceType": "other",
+   "url": "https://gourmet.suntory.co.jp/shop/0458130520/food.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "サントリーの店舗別案内に立ち飲みと焼き鳥のメニュー。2026年の現地記事で惣菜・弁当の販売を照合。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": []
+}

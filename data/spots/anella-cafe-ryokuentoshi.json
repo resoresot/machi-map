@@ -1,0 +1,212 @@
+{
+ "spot": {
+  "id": "anella-cafe-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "アネラカフェ 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "あねらかふぇ りょくえんとしてん",
+  "category": "cafe",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5230019,
+    35.4397991
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:相鉄ライフ緑園都市1F"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-2 相鉄ライフ緑園都市1F",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-719-9188",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://wan-time.jp/store/anella-cafe-ryokuentoshi/",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "平日 12:00〜18:00、土日祝 11:00〜18:00",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "保護犬・保護猫とふれあえるカフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "保護犬・保護猫カフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "相鉄ライフ1階で保護犬や保護猫とふれあえます。犬と猫のエリアが分かれ、里親になる相談もできます。親子で動物と過ごしたい日に。利用料金は最初の30分が基本で、未就学児は無料です。",
+   "state": "verified",
+   "evidenceIds": [
+    "anella-cafe-ryokuentoshi-e1",
+    "anella-cafe-ryokuentoshi-editorial-store"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.anella.dog-cat-coffee.v2",
+  "priority": 52,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "anella-cafe-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt105/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフ緑園都市ショップページ（2026）: 1F・平日12:00-18:00・土日祝11:00-18:00・年中無休",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "anella-cafe-ryokuentoshi-e2",
+   "sourceType": "official",
+   "url": "https://wan-time.jp/store/anella-cafe-ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ANELLA CAFE公式店舗ページ",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "anella-cafe-ryokuentoshi-editorial-store",
+   "sourceType": "official",
+   "url": "https://wan-time.jp/store/anella-cafe-ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式の緑園都市店ページで犬・猫の里親募集、30分の基本利用料金、未就学児無料を確認。犬猫の別ブースは施設紹介でも照合。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

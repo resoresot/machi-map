@@ -1,0 +1,225 @@
+{
+ "spot": {
+  "id": "seven-eleven-izumi-shinbashicho",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "セブン-イレブン 横浜泉新橋町店",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "せぶんいれぶん よこはまいずみしんばしちょうてん",
+  "category": "convenience",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5126345,
+    35.4330118
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:n9236610903"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区新橋町1221",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-814-9123",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://location.sevenbank.co.jp/sevenbank/spot/list/map?search=address&address=14116",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "24時間営業",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "新橋天神の森公園近くのコンビニ",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "新橋町のセブン",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "新橋天神の森公園の近くにあるコンビニです。公園遊びの前後に飲み物や軽食を買え、ペットボトル回収機もあります。プラモデルや工具を扱うお店としても知られています。",
+   "state": "verified",
+   "evidenceIds": [
+    "seven-eleven-izumi-shinbashicho-e1",
+    "seven-eleven-izumi-shinbashicho-editorial-e-recycling",
+    "seven-eleven-izumi-shinbashicho-editorial-hobby"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.convenience.seven.v2",
+  "priority": 42,
+  "minZoom": 15.8,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "seven-eleven-izumi-shinbashicho-e1",
+   "sourceType": "official",
+   "url": "https://location.sevenbank.co.jp/sevenbank/spot/list/map?search=address&address=14116",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "セブン銀行公式ATM検索（横浜市泉区）に横浜泉新橋町店（新橋町1221・24時間営業）として掲載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "seven-eleven-izumi-shinbashicho-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/9236610903",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM node 9236610903 セブン-イレブン",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "seven-eleven-izumi-shinbashicho-editorial-e-recycling",
+   "sourceType": "official",
+   "url": "https://www.sej.co.jp/csr/recycling_list/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式の回収機一覧に横浜泉新橋町店を掲載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "seven-eleven-izumi-shinbashicho-editorial-hobby",
+   "sourceType": "other",
+   "url": "https://news.livedoor.com/article/detail/18348227/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2020年取材と2024年の店舗訪問動画でプラモデル・工具売り場の写真を確認。在庫・品揃えの現時点での断定はしない。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

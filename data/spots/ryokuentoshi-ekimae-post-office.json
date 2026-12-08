@@ -1,0 +1,206 @@
+{
+ "spot": {
+  "id": "ryokuentoshi-ekimae-post-office",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園都市駅前郵便局",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんとしえきまえゆうびんきょく",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5234,
+    35.439324
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n1420831921"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-6",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-813-6700",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://map.japanpost.jp/p/search/dtl/300102129000/",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "郵便窓口 平日9:00〜17:00、ATM 平日9:00〜19:00・土日祝9:00〜17:00",
+    "closed": "窓口は土日祝休み"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅前の郵便局",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "駅前の郵便局",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園都市駅前の郵便局です。窓口は平日のみで、ATMは土日祝も使えます。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuentoshi-ekimae-post-office-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuentoshi-ekimae-post-office-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "日本郵政グループ公式の局詳細に「駐車場 あり（2台）」"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "public.post.v4",
+  "priority": 25,
+  "minZoom": 16.4,
+  "publishState": "withdrawn",
+  "publishNote": "掲載対象外",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "ryokuentoshi-ekimae-post-office-e1",
+   "sourceType": "official",
+   "url": "https://map.japanpost.jp/p/search/dtl/300102129000/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・窓口/ATM時間",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuentoshi-ekimae-post-office-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/1420831921",
+   "sourceRecordId": "osm:n1420831921",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(住所 緑園4-1-6一致)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "daily"
+ ]
+}

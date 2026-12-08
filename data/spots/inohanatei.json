@@ -1,0 +1,193 @@
+{
+ "spot": {
+  "id": "inohanatei",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "猪之鼻庭",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "いのはなてい",
+  "category": "food",
+  "tags": [
+   "cafe"
+  ],
+  "position": {
+   "value": [
+    139.511409,
+    35.437556
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-position"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "OSM施設ノードとMapFanの店舗位置が約2m差。"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区新橋町1873",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-382-9383",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://hygge-inohanatei.com/",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": {
+    "text": "平日11:30〜22:00／土日祝11:00〜22:00／カフェ14:00〜17:00（ランチL.O.14:00、ディナーL.O.20:00）",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "現行公式サイトの案内。定休日は現行公式サイトで明記を確認できず。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner",
+    "inohanatei-menu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "古民家で和のコースとカフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner",
+    "inohanatei-menu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "古民家の和食",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner",
+    "inohanatei-menu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "新橋町の築100年を超える古民家。庭を眺めながら旬の食材を使った和のコースを味わえます。七五三など家族のお祝いの食事にも、午後に和の甘味を楽しむ日にも。",
+   "state": "verified",
+   "evidenceIds": [
+    "inohanatei-owner",
+    "inohanatei-menu",
+    "inohanatei-editorial-seats",
+    "inohanatei-editorial-harenohi"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "kids_menu",
+    "value": "yes",
+    "evidenceIds": [
+     "inohanatei-menu"
+    ],
+    "checkedAt": "2026-12-05",
+    "note": "小学生以下向けのメニューあり。"
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.inohanatei.kominka-washoku.v1",
+  "priority": 60,
+  "minZoom": 15.1,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "inohanatei-owner",
+   "sourceType": "official",
+   "url": "https://hygge-inohanatei.com/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "公式店名、所在地、電話、営業時間、古民家の紹介。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inohanatei-menu",
+   "sourceType": "official",
+   "url": "https://hygge-inohanatei.com/menu",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "和のコース、子ども向けメニュー、カフェ、一部メニューの予約期限。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inohanatei-position",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/4483783096",
+   "sourceRecordId": "n4483783096",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL",
+   "evidenceNote": "現地調査由来の飲食店ノード。data/raw/osm/osm_20261201.jsonと照合。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inohanatei-editorial-seats",
+   "sourceType": "official",
+   "url": "https://hygge-inohanatei.com/seats",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "日本家屋から庭園を眺められる和室・個室。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "inohanatei-editorial-harenohi",
+   "sourceType": "official",
+   "url": "https://hygge-inohanatei.com/harenohi",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "七五三や家族の節目のお祝い用の和食コースを案内。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

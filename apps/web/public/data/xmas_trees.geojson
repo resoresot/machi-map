@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.5220192, 35.4393905] }, "properties": { "id": "station-plaza", "s": 1.32 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.5215192, 35.4403595] }, "properties": { "id": "shiki-south", "s": 0.96 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.52485, 35.43835] }, "properties": { "id": "ferris-lawn", "s": 1.08 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.52245, 35.44785] }, "properties": { "id": "ryokuen6-square", "s": 1.20 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.5270603, 35.4421786] }, "properties": { "id": "higashi-koen-lawn", "s": 1.08 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.5195103, 35.4428357] }, "properties": { "id": "west-woods", "s": 1.08 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [139.52450, 35.44960] }, "properties": { "id": "kodomo-shizen", "s": 1.12 } }
+  ]
+}

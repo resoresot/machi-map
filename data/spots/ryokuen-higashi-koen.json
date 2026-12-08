@@ -1,0 +1,270 @@
+{
+ "spot": {
+  "id": "ryokuen-higashi-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園東公園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんひがしこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5270794,
+    35.4395533
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:w332653029"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園五丁目1",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqVoIAI/%E7%B7%91%E5%9C%92%E6%9D%B1%E5%85%AC%E5%9C%92",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e4"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "野球やボール遊びができる大広場",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e5"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "多目的グラウンド",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e6"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "約1haの敷地に、フェンスで囲まれた約4,000㎡の多目的グラウンドがあります。団体予約のない時間はボール遊びやかけっこに。園内にはおむつ交換台付きの多目的トイレと男性トイレがあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashi-koen-e1",
+    "ryokuen-higashi-koen-e5",
+    "ryokuen-higashi-koen-e6",
+    "ryokuen-higashi-koen-editorial-e-area"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuen-higashi-koen-e6"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "多目的トイレ内におむつ交換台あり"
+   },
+   {
+    "key": "toilet",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuen-higashi-koen-e4",
+     "ryokuen-higashi-koen-e6"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "多目的トイレと男性トイレあり（女性専用個室なし）"
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.ground.v1",
+  "priority": 50,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 4,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "ryokuen-higashi-koen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kurashi/machizukuri_kankyo/jimusho/koen/04kouen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "泉区の公園一覧に掲載: 緑園五丁目1・近隣公園10,001㎡・多目的広場(2022-06-27更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-e2",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "多目的広場(フェンスで囲まれた平らな広場)・駅から徒歩約7分",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/332653029",
+   "sourceRecordId": "osm:w332653029",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の面の中心点(入口ではない)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-e4",
+   "sourceType": "municipal",
+   "url": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000vqVoIAI/%E7%B7%91%E5%9C%92%E6%9D%B1%E5%85%AC%E5%9C%92",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市パマトコ「緑園東公園」: 面積10,001㎡・トイレあり",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-e5",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/leisure/yokohama-izumiku-ryokuen-kitanoirikoen-ryokuenhigashikoen-w026-20220214/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄線に乗ろう‼記事「緑園都市の公園で過ごす豊かな時間」: 野球・サッカー等に利用される緑園地区最大のグラウンド",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-e6",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "現地確認",
+   "evidenceNote": "現地確認: 野球等ができるフェンス付き多目的広場が主体。多目的トイレ（おむつ交換台あり）と男性トイレあり（女性専用個室なし）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-editorial-e-area",
+   "sourceType": "official",
+   "url": "https://www.pref.kanagawa.jp/documents/119823/zentai.pdf#page=47",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "県の調査票に緑園東公園の多目的広場は4,000㎡と記載。市の一覧では公園全体が10,001㎡。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

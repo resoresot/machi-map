@@ -1,0 +1,150 @@
+{
+ "spot": {
+  "id": "torattoria-bosco",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "トラットリア ボスコ",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "とらっとりあぼすこ",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.52712,
+    35.451049
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-building"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "OSM建物輪郭（way/787532639）および公式所在地に基づく位置。"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町35-4",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-361-4314",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://www.sotetsu.co.jp/life/meiten/restaurants/torattoria-bosco/",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "conflict",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu",
+    "torattoria-bosco-hours-listing"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "掲載元によって営業時間と定休日が異なるため、来店前に店舗へ確認。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "日替わりパスタのイタリアン",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "日替わりパスタ",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "南万騎が原駅東口から徒歩約2分のイタリア料理店。季節の食材を使う日替わりパスタを、ひとりでカウンターでも、家族とテーブルでも楽しめます。大きな窓のある半個室もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "torattoria-bosco-sotetsu",
+    "torattoria-bosco-hours-listing"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "shop.bosco.pasta.v1",
+  "priority": 72,
+  "minZoom": 15.3,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "torattoria-bosco-sotetsu",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/life/meiten/restaurants/torattoria-bosco/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "相鉄の沿線名店取材。南万騎が原駅徒歩2分、住所・電話番号、日替わりパスタを確認。掲載時点の営業時間・定休日も記載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "torattoria-bosco-building",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/787532639",
+   "sourceRecordId": "osm:w787532639",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "店舗地点を含む建物の輪郭。店舗名タグなし（OSM原本 scenery_20261205.json）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "torattoria-bosco-hours-listing",
+   "sourceType": "other",
+   "url": "https://www.ekiten.jp/shop_429046/",
+   "sourceRecordId": "429046",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "エキテン掲載の営業時間・定休日は相鉄の掲載値と異なる。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

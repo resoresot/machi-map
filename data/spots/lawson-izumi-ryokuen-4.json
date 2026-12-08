@@ -1,0 +1,214 @@
+{
+ "spot": {
+  "id": "lawson-izumi-ryokuen-4",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ローソン 泉緑園四丁目店",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "ろーそん いずみりょくえんよんちょうめてん",
+  "category": "convenience",
+  "tags": [
+   "shop"
+  ],
+  "position": {
+   "value": [
+    139.523797,
+    35.439893
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:w543224509 (緑園アーバンプラザ・旧BOOK PORT区画目安)"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-2-17 緑園アーバンプラザ1F",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1",
+    "lawson-izumi-ryokuen-4-e3"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "phone": {
+   "value": "045-392-6202",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://www.lawson.co.jp/company/news/detail/1528842_2504.html",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "24時間営業",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "書店併設「マチの本屋さん」",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "マチの本屋さん併設",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園アーバンプラザにある、書店を併設したローソンです。おやつや日用品を買うついでに、子どもと絵本を選んだり、雑誌や文庫を探したり。開店時は約8,000タイトルをそろえました。",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-4-e1"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.convenience.lawson.books.v2",
+  "priority": 54,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "lawson-izumi-ryokuen-4-e1",
+   "sourceType": "official",
+   "url": "https://www.lawson.co.jp/company/news/detail/1528842_2504.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ローソン公式ニュースリリース（2026年6月）: 泉緑園四丁目店（緑園4-2-17）LAWSONマチの本屋さん約8,000タイトル取扱",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "lawson-izumi-ryokuen-4-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/543224509",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM way 543224509 緑園アーバンプラザ",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "lawson-izumi-ryokuen-4-e3",
+   "sourceType": "other",
+   "url": "https://kaiten-heiten.com/lawson-senryokuen4chome/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "開店時の案内に緑園アーバンプラザ1階と記載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

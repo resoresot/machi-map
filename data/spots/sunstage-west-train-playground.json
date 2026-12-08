@@ -1,0 +1,134 @@
+{
+ "spot": {
+  "id": "sunstage-west-train-playground",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "汽車ぽっぽ公園",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-west-train-playground-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "きしゃぽっぽこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.52323,
+    35.44142
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-west-train-playground-e2"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "線路寄りの園地内の概略位置。目安 20m。"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園四丁目（サン・ステージ 西の街敷地内）",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-west-train-playground-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "shortNote": {
+   "value": "汽車の遊具と東屋がある遊び場",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-west-train-playground-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "description": {
+   "value": "サン・ステージ西の街、バナナ公園の南の線路寄りにある小さな遊び場です。汽車の遊具と鉄棒があり、そばの東屋でひと休みできます。",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-west-train-playground-e1"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "sunstage-west-train-playground-e1"
+    ],
+    "checkedAt": "2026-12-05"
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "deco.playground.rail.v1",
+  "priority": 49,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "sunstage-west-train-playground-e1",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/leisure/ryokuentoshi-sunstageryokuentoshinishinomachi-w026-20211005/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "相鉄不動産販売の記事で通称・汽車遊具・東屋・鉄棒を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sunstage-west-train-playground-e2",
+   "sourceType": "other",
+   "url": "https://maps.gsi.go.jp/#18/35.44142/139.52323/&base=nendophoto2007&ls=nendophoto2007&disp=1",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "相鉄の記事で遊具を確認。管理組合の敷地図と2007年・2019年の空中写真を照合し、現地からの線路側という情報に基づいて、バナナ公園の南西・2番館北側の園地に配置。遊具の実測位置は未確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

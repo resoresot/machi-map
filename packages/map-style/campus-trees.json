@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "国土地理院「全国最新写真（シームレス）」",
+  "sourceUrls": [
+    "https://maps.gsi.go.jp/#18/35.4384/139.5253/&base=seamlessphoto&ls=seamlessphoto&disp=1",
+    "https://magazine.ferris.ac.jp/20251216/19841/",
+    "https://www.ferris.ac.jp/life/ryokuen-campus/",
+    "https://www.ferris.ac.jp/news/2026/11/2508.html"
+  ],
+  "placementNote": "フェリス女学院大学緑園キャンパスの航空写真で独立して読める樹冠。幹が写らない場合は樹冠中心を位置の目安とし、径は見かけの幅を採取。",
+  "features": [
+    {"type": "Feature", "id": "ferris-tree-n01", "properties": {"diameter": 13, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5244937, 35.4391336]}},
+    {"type": "Feature", "id": "ferris-tree-n02", "properties": {"diameter": 14, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.524558, 35.4389271]}},
+    {"type": "Feature", "id": "ferris-tree-n03", "properties": {"diameter": 14, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5245822, 35.4386332]}},
+    {"type": "Feature", "id": "ferris-tree-n04", "properties": {"diameter": 16, "v": 4, "species": "ヒマラヤ杉"}, "geometry": {"type": "Point", "coordinates": [139.5250489, 35.4390013]}},
+    {"type": "Feature", "id": "ferris-tree-n05", "properties": {"diameter": 11, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5250931, 35.4386419]}},
+    {"type": "Feature", "id": "ferris-tree-n06", "properties": {"diameter": 13, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5254767, 35.4386725]}},
+    {"type": "Feature", "id": "ferris-tree-s01", "properties": {"diameter": 8, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5251629, 35.4374247]}},
+    {"type": "Feature", "id": "ferris-tree-s02", "properties": {"diameter": 8, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5252474, 35.4371133]}},
+    {"type": "Feature", "id": "ferris-tree-s03", "properties": {"diameter": 9, "v": 0}, "geometry": {"type": "Point", "coordinates": [139.5254901, 35.4366271]}}
+  ]
+}

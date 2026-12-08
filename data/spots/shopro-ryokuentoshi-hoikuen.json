@@ -1,0 +1,145 @@
+{
+ "spot": {
+  "id": "shopro-ryokuentoshi-hoikuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "小学館アカデミーりょくえんとし保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "しょうがくかんあかでみーりょくえんとしほいくえん",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5206019,
+    35.4384077
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-2-3",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-812-7112",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://hoiku.shopro.co.jp/hoiku/shisetsu/ryokuentoshi/",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "屋外遊戯場がある保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "緑園都市駅西口から徒歩2分、園庭のある認可保育園です。生後57日から小学校に入る前までの子どもを受け入れています。",
+   "state": "verified",
+   "evidenceIds": [
+    "shopro-ryokuentoshi-hoikuen-e1",
+    "shopro-ryokuentoshi-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "shopro-ryokuentoshi-hoikuen-e1",
+   "sourceType": "official",
+   "url": "https://hoiku.shopro.co.jp/hoiku/shisetsu/ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園名・住所・電話・駅からの案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shopro-ryokuentoshi-hoikuen-e2",
+   "sourceType": "official",
+   "url": "https://hoiku.shopro.co.jp/hoiku/about/nursery/pdf/ryokuentoshi/ryokuentoshi_Important_information_manual-202603.pdf#page=2",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "施設設備の概要に屋外遊戯場（園庭）を記載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "shopro-ryokuentoshi-hoikuen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/902248882",
+   "sourceRecordId": "osm:w902248882",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "園の案内地図と緑園2-2-3の位置に照合した園舎の外形中心（buildings_20261202.json）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

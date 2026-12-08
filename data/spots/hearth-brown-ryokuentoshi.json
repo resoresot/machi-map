@@ -1,0 +1,193 @@
+{
+ "spot": {
+  "id": "hearth-brown-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ハースブラウン 相鉄緑園都市駅店",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "はーすぶらうん そうてつりょくえんとしえきてん",
+  "category": "bakery",
+  "tags": [
+   "cafe"
+  ],
+  "position": {
+   "value": [
+    139.5216583,
+    35.4393598
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "緑園都市駅直結（緑園3-1-1）"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園3-1-1（緑園都市駅直結）",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "駅直結の焼きたてベーカリーカフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "駅直結の焼きたてパン",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園都市駅の改札前にあるベーカリーカフェです。電車を降りた帰りに翌朝のパンを買ったり、出発前にパンとコーヒーでひと休みしたり。雨の日も駅からそのまま寄れます。",
+   "state": "verified",
+   "evidenceIds": [
+    "hearth-brown-ryokuentoshi-e1",
+    "hearth-brown-ryokuentoshi-editorial-entrance"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.hearth.cafe.v1",
+  "priority": 64,
+  "minZoom": 15.2,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "hearth-brown-ryokuentoshi-e1",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "現地確認",
+   "evidenceNote": "緑園都市駅直結（緑園3-1-1）でオープン・営業中であることを現地確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-ryokuentoshi-editorial-entrance",
+   "sourceType": "other",
+   "url": "https://www.baitoru.com/jobdetail/165130779",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "店舗の求人案内で相鉄緑園都市駅改札前にあることを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

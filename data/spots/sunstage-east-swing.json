@@ -1,0 +1,148 @@
+{
+ "spot": {
+  "id": "sunstage-east-swing",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ブランコ公園（東の街）",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-east-swing-e1"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "物件資料での呼称。管理組合の正式名称は未確認。"
+  },
+  "kana": "ぶらんここうえん ひがしのまち",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.525128,
+    35.44233
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-east-swing-e2"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "園地内の概略位置。目安 20m。"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園四丁目（サン・ステージ 東の街敷地内）",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-east-swing-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "shortNote": {
+   "value": "ブランコ・砂場・丸い揺れる遊具",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-east-swing-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "description": {
+   "value": "サン・ステージ東の街の敷地内の遊び場です。砂場のそばにブランコがあり、青と緑の丸い揺れる遊具もあります。現地で見た方によると、ブランコは座面が柔らかいタイプです。",
+   "state": "verified",
+   "evidenceIds": [
+    "sunstage-east-swing-e1",
+    "sunstage-east-swing-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "sunstage-east-swing-e1"
+    ],
+    "checkedAt": "2026-12-05"
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "deco.playground.swing-rocker.v2",
+  "priority": 49,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "sunstage-east-swing-e1",
+   "sourceType": "other",
+   "url": "https://www.homes.co.jp/archive/b-352482/u-1850373/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "LIFULL HOME’Sのサン・ステージ緑園都市東の街7番館の掲載写真4枚目の説明は「ブランコ公園」。写真には黄橙色の梁と白い脚のブランコ、四角い砂場、中央の足で支える青・緑の丸い揺れる遊具が写る。管理組合の正式呼称、丸い遊具の方式や現況は未確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sunstage-east-swing-e2",
+   "sourceType": "other",
+   "url": "https://maps.gsi.go.jp/#18/35.44233/139.52513/&base=nendophoto2019&ls=nendophoto2019&disp=1",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "LIFULL HOME'Sの東の街7番館掲載写真4枚目でブランコと砂場を確認。掲載の徒歩約80m、写真の住棟角と正方形の砂場を空中写真と照合し、9番館南側の園地を目安に配置。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sunstage-east-swing-e3",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "現地で見た方からの情報をもとに記録",
+   "evidenceNote": "現地で見た方から、ブランコの座面が柔らかかったとの情報。シーソーのような遊具についても指摘があり、公開写真で確認できる見た目の範囲を記載した。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

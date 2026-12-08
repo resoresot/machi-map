@@ -1,0 +1,215 @@
+{
+ "spot": {
+  "id": "sake-to-itasoba-tomoshibi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "酒と板そば ともしび",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "さけといたそば ともしび",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5215242,
+    35.4391083
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7577910853"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-42",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-392-5880",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.sotetsu.co.jp/life/meiten/restaurants/saketoitasoba-tomoshibi/",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "火〜金11:30〜14:30・17:00〜22:30、土11:30〜15:30・17:00〜22:30、日祝11:30〜15:30・17:00〜21:30",
+    "closed": "月曜(祝日は営業)"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅前の板そばの店",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "板そばのお店",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園都市駅の高架下にあるそば店です。山形の板そばを家族で取り分けたり、季節の料理を地酒と味わったり。昼にも立ち寄れ、店内は全席禁煙です。",
+   "state": "verified",
+   "evidenceIds": [
+    "sake-to-itasoba-tomoshibi-e1",
+    "sake-to-itasoba-tomoshibi-editorial-e-shop"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.food.soba.v1",
+  "priority": 35,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 4,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "sake-to-itasoba-tomoshibi-e1",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/life/meiten/restaurants/saketoitasoba-tomoshibi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄公式(沿線名店): 住所・電話・営業時間・定休日・小さな子どもから年配まで歓迎の記載。ページに日付なし",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sake-to-itasoba-tomoshibi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577910853",
+   "sourceRecordId": "osm:n7577910853",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM名 灯)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sake-to-itasoba-tomoshibi-editorial-e-shop",
+   "sourceType": "official",
+   "url": "https://tomoshibi-ryokuen.foodre.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "店舗の案内で全席禁煙、相鉄の店舗取材で山形の板そば・取り分け・高架下・季節の料理と地酒を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "lunch"
+ ]
+}

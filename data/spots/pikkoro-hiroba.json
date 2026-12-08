@@ -1,0 +1,201 @@
+{
+ "spot": {
+  "id": "pikkoro-hiroba",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ピッコロひろば",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "ぴっころひろば",
+  "category": "public",
+  "tags": [
+   "park"
+  ],
+  "position": {
+   "value": [
+    139.5234,
+    35.439324
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "osm:緑園4-1-6 ジスタス2F（駅前郵便局と同ビル）"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-6 ジスタス2階",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": "045-813-7323",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "officialUrl": {
+   "value": "https://www.pikkoro-hiroba.com/",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "月・水・木・金・隔週土 10:00〜15:00",
+    "closed": "火曜・日曜・祝日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "0〜3歳中心の親と子のつどいの広場",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "親子のつどいの広場",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "駅東口のデッキから行けるジスタスの2階。0〜3歳を中心に、親子でおもちゃ遊びをしたり、スタッフに子育ての相談をしたりできるひろばです。雨の日の外出先にも。登録制の一時預かりもあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "pikkoro-hiroba-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "public.pikkoro.v1",
+  "priority": 68,
+  "minZoom": 15.2,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "pikkoro-hiroba-e1",
+   "sourceType": "official",
+   "url": "https://www.pikkoro-hiroba.com/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ピッコロひろば公式サイト（2026-11-21更新）: 電話045-813-7323・2026年12月イベント掲載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "pikkoro-hiroba-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kosodateshien/asobiba/tsudoi/izumi/piccoro.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市公式ページ: 泉区緑園4-1-6・月水木金および隔週土10:00〜15:00・一時預かりあり",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

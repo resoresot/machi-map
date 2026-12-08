@@ -1,0 +1,160 @@
+{
+ "spot": {
+  "id": "fukuhou-minamimakigahara",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "福宝",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "ふくほう",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.526657,
+    35.451105
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-position"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "国土地理院住所検索および現地確認による目安位置。"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町35-10",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-364-2366",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": null,
+   "state": "conflict",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory",
+    "fukuhou-minamimakigahara-hours-listing"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "掲載媒体によって営業時間が異なるため、来店前に店舗へ確認。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "南万騎が原駅東口の町中華",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "駅近の町中華",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "南万騎が原駅東口近くの町中華。チャーハンや餃子のほか、唐揚げ定食やカツカレーもあります。麺だけで済ませたい日も、ごはんものをしっかり食べたい日も立ち寄れます。",
+   "state": "verified",
+   "evidenceIds": [
+    "fukuhou-minamimakigahara-directory",
+    "fukuhou-minamimakigahara-editorial-menu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "shop.food.chuka.v1",
+  "priority": 64,
+  "minZoom": 15.3,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "fukuhou-minamimakigahara-directory",
+   "sourceType": "other",
+   "url": "https://itp.ne.jp/zenkoku/kanagawa/yokohamashi-asahiku/kashiwachiyo/149990500200000899",
+   "sourceRecordId": "149990500200000899",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "iタウンページで店舗名、中華料理店の分類、住所、電話番号を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "fukuhou-minamimakigahara-position",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": "G5033522-001",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "国土地理院 住所検索",
+   "evidenceNote": "国土地理院住所検索および現地確認による所在地（旭区柏町127-2）の目安位置。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "fukuhou-minamimakigahara-hours-listing",
+   "sourceType": "other",
+   "url": "https://www.ekiten.jp/shop_5888623/",
+   "sourceRecordId": "5888623",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "掲載上の営業時間（参考情報）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "fukuhou-minamimakigahara-editorial-menu",
+   "sourceType": "other",
+   "url": "https://minkara.carview.co.jp/userid/3772343/blog/m202610/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2026年10月の来店写真と、ほかの利用者が撮ったメニューを照合し、唐揚げ定食とカツカレーを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

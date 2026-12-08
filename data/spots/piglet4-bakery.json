@@ -1,0 +1,228 @@
+{
+ "spot": {
+  "id": "piglet4-bakery",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "パン工房ぴぐれっと",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "ぴぐれっと",
+  "category": "bakery",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5243055,
+    35.4511178
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7157810579"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町47-8 八番館ビル1F",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-442-8818",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.piglet.or.jp/company/",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "月〜金10:30〜16:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "レンガの窯が見えるパン屋さん",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1",
+    "piglet4-bakery-e3"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "店内で焼くパン",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "南万騎が原駅から歩いて2分、レンガの窯が見えるパン工房です。社会福祉法人ぴぐれっとが運営し、工房で焼いたパンをその場で買えます。",
+   "state": "verified",
+   "evidenceIds": [
+    "piglet4-bakery-e1",
+    "piglet4-bakery-e3"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.bakery.v4",
+  "priority": 40,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "piglet4-bakery-e1",
+   "sourceType": "official",
+   "url": "https://www.piglet.or.jp/company/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ぴぐれっと4: 住所・電話・月〜金10:30-16:00・パン製造販売・南万騎が原駅徒歩2分",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet4-bakery-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7157810579",
+   "sourceRecordId": "osm:n7157810579",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM名 ぴぐれっと, shop=bakery)。駅から約1.3km(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet4-bakery-e3",
+   "sourceType": "other",
+   "url": "https://www.ryokuen.gr.jp/external/shakyo/facility/piglet/5.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "緑園地区社会福祉協議会の案内。柏町のパン工房ぴぐれっとは同じ店で作ったパンを販売。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "piglet4-bakery-e4",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "現地確認",
+   "evidenceNote": "地元在住の運営者が実在を確認（2026-12-04）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "bread_cafe"
+ ]
+}

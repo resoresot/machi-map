@@ -1,0 +1,2172 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T12:10:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 145421934,
+  "bounds": {
+    "minlat": 35.4515985,
+    "minlon": 139.5253507,
+    "maxlat": 35.4554685,
+    "maxlon": 139.5264421
+  },
+  "geometry": [
+    { "lat": 35.4554685, "lon": 139.5253507 },
+    { "lat": 35.4549804, "lon": 139.5255768 },
+    { "lat": 35.4547585, "lon": 139.5256820 },
+    { "lat": 35.4544318, "lon": 139.5258355 },
+    { "lat": 35.4540699, "lon": 139.5259935 },
+    { "lat": 35.4537144, "lon": 139.5261317 },
+    { "lat": 35.4533678, "lon": 139.5262381 },
+    { "lat": 35.4529808, "lon": 139.5263265 },
+    { "lat": 35.4526593, "lon": 139.5263772 },
+    { "lat": 35.4525798, "lon": 139.5263862 },
+    { "lat": 35.4523403, "lon": 139.5264195 },
+    { "lat": 35.4519996, "lon": 139.5264421 },
+    { "lat": 35.4515985, "lon": 139.5264319 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522636,
+  "bounds": {
+    "minlat": 35.4516009,
+    "minlon": 139.5253134,
+    "maxlat": 35.4554577,
+    "maxlon": 139.5263880
+  },
+  "geometry": [
+    { "lat": 35.4516009, "lon": 139.5263852 },
+    { "lat": 35.4519868, "lon": 139.5263880 },
+    { "lat": 35.4523132, "lon": 139.5263697 },
+    { "lat": 35.4525759, "lon": 139.5263397 },
+    { "lat": 35.4530343, "lon": 139.5262593 },
+    { "lat": 35.4537034, "lon": 139.5260872 },
+    { "lat": 35.4540584, "lon": 139.5259508 },
+    { "lat": 35.4544203, "lon": 139.5257948 },
+    { "lat": 35.4547465, "lon": 139.5256447 },
+    { "lat": 35.4549685, "lon": 139.5255395 },
+    { "lat": 35.4554577, "lon": 139.5253134 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522638,
+  "bounds": {
+    "minlat": 35.4408838,
+    "minlon": 139.5224544,
+    "maxlat": 35.4418820,
+    "maxlon": 139.5228651
+  },
+  "geometry": [
+    { "lat": 35.4408838, "lon": 139.5224544 },
+    { "lat": 35.4413552, "lon": 139.5226465 },
+    { "lat": 35.4418820, "lon": 139.5228651 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522639,
+  "bounds": {
+    "minlat": 35.4408715,
+    "minlon": 139.5224946,
+    "maxlat": 35.4418680,
+    "maxlon": 139.5229122
+  },
+  "geometry": [
+    { "lat": 35.4418680, "lon": 139.5229122 },
+    { "lat": 35.4413393, "lon": 139.5226881 },
+    { "lat": 35.4408715, "lon": 139.5224946 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522642,
+  "bounds": {
+    "minlat": 35.4367984,
+    "minlon": 139.5202445,
+    "maxlat": 35.4381834,
+    "maxlon": 139.5211353
+  },
+  "geometry": [
+    { "lat": 35.4381834, "lon": 139.5211353 },
+    { "lat": 35.4380945, "lon": 139.5210777 },
+    { "lat": 35.4377069, "lon": 139.5208294 },
+    { "lat": 35.4374005, "lon": 139.5206334 },
+    { "lat": 35.4367984, "lon": 139.5202445 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522643,
+  "bounds": {
+    "minlat": 35.4381992,
+    "minlon": 139.5211036,
+    "maxlat": 35.4408838,
+    "maxlon": 139.5224544
+  },
+  "geometry": [
+    { "lat": 35.4381992, "lon": 139.5211036 },
+    { "lat": 35.4384571, "lon": 139.5212709 },
+    { "lat": 35.4388526, "lon": 139.5215191 },
+    { "lat": 35.4392013, "lon": 139.5217245 },
+    { "lat": 35.4394673, "lon": 139.5218664 },
+    { "lat": 35.4399242, "lon": 139.5220672 },
+    { "lat": 35.4402185, "lon": 139.5221855 },
+    { "lat": 35.4408838, "lon": 139.5224544 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522646,
+  "bounds": {
+    "minlat": 35.4381834,
+    "minlon": 139.5211353,
+    "maxlat": 35.4408715,
+    "maxlon": 139.5224946
+  },
+  "geometry": [
+    { "lat": 35.4408715, "lon": 139.5224946 },
+    { "lat": 35.4402076, "lon": 139.5222234 },
+    { "lat": 35.4397343, "lon": 139.5220302 },
+    { "lat": 35.4394513, "lon": 139.5219084 },
+    { "lat": 35.4391888, "lon": 139.5217680 },
+    { "lat": 35.4388228, "lon": 139.5215519 },
+    { "lat": 35.4384412, "lon": 139.5213027 },
+    { "lat": 35.4381834, "lon": 139.5211353 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522648,
+  "bounds": {
+    "minlat": 35.4418680,
+    "minlon": 139.5229122,
+    "maxlat": 35.4515985,
+    "maxlon": 139.5264319
+  },
+  "geometry": [
+    { "lat": 35.4515985, "lon": 139.5264319 },
+    { "lat": 35.4510856, "lon": 139.5263637 },
+    { "lat": 35.4506879, "lon": 139.5262750 },
+    { "lat": 35.4501215, "lon": 139.5261332 },
+    { "lat": 35.4496963, "lon": 139.5259989 },
+    { "lat": 35.4493453, "lon": 139.5258892 },
+    { "lat": 35.4474629, "lon": 139.5251559 },
+    { "lat": 35.4454171, "lon": 139.5243186 },
+    { "lat": 35.4422225, "lon": 139.5230527 },
+    { "lat": 35.4418680, "lon": 139.5229122 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "tunnel:name": "万騎が原トンネル",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522650,
+  "bounds": {
+    "minlat": 35.4418820,
+    "minlon": 139.5228651,
+    "maxlat": 35.4516009,
+    "maxlon": 139.5263852
+  },
+  "geometry": [
+    { "lat": 35.4418820, "lon": 139.5228651 },
+    { "lat": 35.4454178, "lon": 139.5242701 },
+    { "lat": 35.4474936, "lon": 139.5251191 },
+    { "lat": 35.4493570, "lon": 139.5258457 },
+    { "lat": 35.4497094, "lon": 139.5259560 },
+    { "lat": 35.4501313, "lon": 139.5260892 },
+    { "lat": 35.4506930, "lon": 139.5262293 },
+    { "lat": 35.4510889, "lon": 139.5263174 },
+    { "lat": 35.4516009, "lon": 139.5263852 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "tunnel:name": "万騎が原トンネル",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145522662,
+  "bounds": {
+    "minlat": 35.4383297,
+    "minlon": 139.5211379,
+    "maxlat": 35.4387278,
+    "maxlon": 139.5213245
+  },
+  "geometry": [
+    { "lat": 35.4383297, "lon": 139.5211379 },
+    { "lat": 35.4387278, "lon": 139.5213245 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "rail",
+    "service": "yard",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 145522663,
+  "bounds": {
+    "minlat": 35.4378299,
+    "minlon": 139.5208690,
+    "maxlat": 35.4383297,
+    "maxlon": 139.5211379
+  },
+  "geometry": [
+    { "lat": 35.4378299, "lon": 139.5208690 },
+    { "lat": 35.4380414, "lon": 139.5209786 },
+    { "lat": 35.4383297, "lon": 139.5211379 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 145527339,
+  "bounds": {
+    "minlat": 35.4303661,
+    "minlon": 139.5081395,
+    "maxlat": 35.4307194,
+    "maxlon": 139.5096180
+  },
+  "geometry": [
+    { "lat": 35.4303661, "lon": 139.5081395 },
+    { "lat": 35.4307194, "lon": 139.5096180 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527341,
+  "bounds": {
+    "minlat": 35.4323216,
+    "minlon": 139.5148463,
+    "maxlat": 35.4324492,
+    "maxlon": 139.5150745
+  },
+  "geometry": [
+    { "lat": 35.4323216, "lon": 139.5148463 },
+    { "lat": 35.4324492, "lon": 139.5150745 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527343,
+  "bounds": {
+    "minlat": 35.4324222,
+    "minlon": 139.5151025,
+    "maxlat": 35.4325743,
+    "maxlon": 139.5153575
+  },
+  "geometry": [
+    { "lat": 35.4325743, "lon": 139.5153575 },
+    { "lat": 35.4324222, "lon": 139.5151025 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527344,
+  "bounds": {
+    "minlat": 35.4294477,
+    "minlon": 139.5044592,
+    "maxlat": 35.4303661,
+    "maxlon": 139.5081395
+  },
+  "geometry": [
+    { "lat": 35.4294477, "lon": 139.5044592 },
+    { "lat": 35.4299039, "lon": 139.5062629 },
+    { "lat": 35.4303661, "lon": 139.5081395 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527346,
+  "bounds": {
+    "minlat": 35.4294156,
+    "minlon": 139.5044747,
+    "maxlat": 35.4303362,
+    "maxlon": 139.5081493
+  },
+  "geometry": [
+    { "lat": 35.4303362, "lon": 139.5081493 },
+    { "lat": 35.4298692, "lon": 139.5062743 },
+    { "lat": 35.4294156, "lon": 139.5044747 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527348,
+  "bounds": {
+    "minlat": 35.4322937,
+    "minlon": 139.5148712,
+    "maxlat": 35.4324222,
+    "maxlon": 139.5151025
+  },
+  "geometry": [
+    { "lat": 35.4324222, "lon": 139.5151025 },
+    { "lat": 35.4322937, "lon": 139.5148712 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527351,
+  "bounds": {
+    "minlat": 35.4306900,
+    "minlon": 139.5096288,
+    "maxlat": 35.4310965,
+    "maxlon": 139.5113287
+  },
+  "geometry": [
+    { "lat": 35.4310965, "lon": 139.5113287 },
+    { "lat": 35.4306900, "lon": 139.5096288 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527355,
+  "bounds": {
+    "minlat": 35.4324492,
+    "minlon": 139.5150745,
+    "maxlat": 35.4326028,
+    "maxlon": 139.5153309
+  },
+  "geometry": [
+    { "lat": 35.4324492, "lon": 139.5150745 },
+    { "lat": 35.4326028, "lon": 139.5153309 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527356,
+  "bounds": {
+    "minlat": 35.4307194,
+    "minlon": 139.5096180,
+    "maxlat": 35.4311253,
+    "maxlon": 139.5113172
+  },
+  "geometry": [
+    { "lat": 35.4307194, "lon": 139.5096180 },
+    { "lat": 35.4311253, "lon": 139.5113172 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527361,
+  "bounds": {
+    "minlat": 35.4303362,
+    "minlon": 139.5081493,
+    "maxlat": 35.4306900,
+    "maxlon": 139.5096288
+  },
+  "geometry": [
+    { "lat": 35.4306900, "lon": 139.5096288 },
+    { "lat": 35.4303362, "lon": 139.5081493 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527364,
+  "bounds": {
+    "minlat": 35.4310965,
+    "minlon": 139.5113287,
+    "maxlat": 35.4315518,
+    "maxlon": 139.5131089
+  },
+  "geometry": [
+    { "lat": 35.4315518, "lon": 139.5131089 },
+    { "lat": 35.4315086, "lon": 139.5129765 },
+    { "lat": 35.4313649, "lon": 139.5124515 },
+    { "lat": 35.4310965, "lon": 139.5113287 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527366,
+  "bounds": {
+    "minlat": 35.4311253,
+    "minlon": 139.5113172,
+    "maxlat": 35.4315777,
+    "maxlon": 139.5130973
+  },
+  "geometry": [
+    { "lat": 35.4311253, "lon": 139.5113172 },
+    { "lat": 35.4313946, "lon": 139.5124445 },
+    { "lat": 35.4315324, "lon": 139.5129643 },
+    { "lat": 35.4315777, "lon": 139.5130973 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527369,
+  "bounds": {
+    "minlat": 35.4368157,
+    "minlon": 139.5202040,
+    "maxlat": 35.4381992,
+    "maxlon": 139.5211036
+  },
+  "geometry": [
+    { "lat": 35.4368157, "lon": 139.5202040 },
+    { "lat": 35.4377011, "lon": 139.5207813 },
+    { "lat": 35.4378299, "lon": 139.5208690 },
+    { "lat": 35.4381044, "lon": 139.5210422 },
+    { "lat": 35.4381992, "lon": 139.5211036 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527371,
+  "bounds": {
+    "minlat": 35.4315518,
+    "minlon": 139.5131089,
+    "maxlat": 35.4322937,
+    "maxlon": 139.5148712
+  },
+  "geometry": [
+    { "lat": 35.4322937, "lon": 139.5148712 },
+    { "lat": 35.4320547, "lon": 139.5143967 },
+    { "lat": 35.4318425, "lon": 139.5139205 },
+    { "lat": 35.4316557, "lon": 139.5134277 },
+    { "lat": 35.4315518, "lon": 139.5131089 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527375,
+  "bounds": {
+    "minlat": 35.4315777,
+    "minlon": 139.5130973,
+    "maxlat": 35.4323216,
+    "maxlon": 139.5148463
+  },
+  "geometry": [
+    { "lat": 35.4315777, "lon": 139.5130973 },
+    { "lat": 35.4316863, "lon": 139.5134166 },
+    { "lat": 35.4318714, "lon": 139.5139011 },
+    { "lat": 35.4320810, "lon": 139.5143721 },
+    { "lat": 35.4323216, "lon": 139.5148463 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527386,
+  "bounds": {
+    "minlat": 35.4326028,
+    "minlon": 139.5153309,
+    "maxlat": 35.4368157,
+    "maxlon": 139.5202040
+  },
+  "geometry": [
+    { "lat": 35.4326028, "lon": 139.5153309 },
+    { "lat": 35.4330309, "lon": 139.5160744 },
+    { "lat": 35.4337016, "lon": 139.5171669 },
+    { "lat": 35.4343024, "lon": 139.5179354 },
+    { "lat": 35.4349801, "lon": 139.5187469 },
+    { "lat": 35.4356326, "lon": 139.5192844 },
+    { "lat": 35.4365410, "lon": 139.5199905 },
+    { "lat": 35.4368157, "lon": 139.5202040 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 145527391,
+  "bounds": {
+    "minlat": 35.4325743,
+    "minlon": 139.5153575,
+    "maxlat": 35.4367984,
+    "maxlon": 139.5202445
+  },
+  "geometry": [
+    { "lat": 35.4367984, "lon": 139.5202445 },
+    { "lat": 35.4356036, "lon": 139.5193259 },
+    { "lat": 35.4349435, "lon": 139.5187743 },
+    { "lat": 35.4342709, "lon": 139.5179649 },
+    { "lat": 35.4336746, "lon": 139.5171956 },
+    { "lat": 35.4330045, "lon": 139.5161035 },
+    { "lat": 35.4325743, "lon": 139.5153575 }
+  ],
+  "tags": {
+    "colour": "#0c1e56",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "layer": "-1",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "source": "Bing",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 156588337,
+  "bounds": {
+    "minlat": 35.4513779,
+    "minlon": 139.5358542,
+    "maxlat": 35.4526976,
+    "maxlon": 139.5366750
+  },
+  "geometry": [
+    { "lat": 35.4523961, "lon": 139.5359588 },
+    { "lat": 35.4524988, "lon": 139.5359642 },
+    { "lat": 35.4525665, "lon": 139.5359615 },
+    { "lat": 35.4525971, "lon": 139.5359776 },
+    { "lat": 35.4526312, "lon": 139.5360701 },
+    { "lat": 35.4526801, "lon": 139.5361144 },
+    { "lat": 35.4526976, "lon": 139.5362378 },
+    { "lat": 35.4526780, "lon": 139.5364202 },
+    { "lat": 35.4526561, "lon": 139.5365677 },
+    { "lat": 35.4526255, "lon": 139.5366321 },
+    { "lat": 35.4525381, "lon": 139.5366616 },
+    { "lat": 35.4524617, "lon": 139.5366750 },
+    { "lat": 35.4523917, "lon": 139.5366481 },
+    { "lat": 35.4522781, "lon": 139.5365784 },
+    { "lat": 35.4521667, "lon": 139.5364926 },
+    { "lat": 35.4520596, "lon": 139.5363853 },
+    { "lat": 35.4519548, "lon": 139.5363156 },
+    { "lat": 35.4519220, "lon": 139.5362834 },
+    { "lat": 35.4518542, "lon": 139.5362619 },
+    { "lat": 35.4517668, "lon": 139.5362565 },
+    { "lat": 35.4516969, "lon": 139.5362485 },
+    { "lat": 35.4516510, "lon": 139.5362539 },
+    { "lat": 35.4516030, "lon": 139.5362807 },
+    { "lat": 35.4515899, "lon": 139.5362539 },
+    { "lat": 35.4515221, "lon": 139.5362592 },
+    { "lat": 35.4514697, "lon": 139.5362646 },
+    { "lat": 35.4514129, "lon": 139.5362700 },
+    { "lat": 35.4514085, "lon": 139.5361788 },
+    { "lat": 35.4514063, "lon": 139.5360876 },
+    { "lat": 35.4514085, "lon": 139.5360366 },
+    { "lat": 35.4513779, "lon": 139.5359910 },
+    { "lat": 35.4515331, "lon": 139.5360151 },
+    { "lat": 35.4517013, "lon": 139.5359347 },
+    { "lat": 35.4519438, "lon": 139.5358649 },
+    { "lat": 35.4520269, "lon": 139.5358542 },
+    { "lat": 35.4520553, "lon": 139.5359454 },
+    { "lat": 35.4521252, "lon": 139.5360393 },
+    { "lat": 35.4522432, "lon": 139.5360822 },
+    { "lat": 35.4523231, "lon": 139.5360594 },
+    { "lat": 35.4523625, "lon": 139.5360165 },
+    { "lat": 35.4523961, "lon": 139.5359588 }
+  ],
+  "tags": {
+    "name": "大池",
+    "natural": "water",
+    "source": "bing",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 156588956,
+  "bounds": {
+    "minlat": 35.4502352,
+    "minlon": 139.5347304,
+    "maxlat": 35.4510327,
+    "maxlon": 139.5357496
+  },
+  "geometry": [
+    { "lat": 35.4502352, "lon": 139.5353355 },
+    { "lat": 35.4502359, "lon": 139.5353499 },
+    { "lat": 35.4503663, "lon": 139.5354143 },
+    { "lat": 35.4504900, "lon": 139.5355712 },
+    { "lat": 35.4506232, "lon": 139.5356866 },
+    { "lat": 35.4507552, "lon": 139.5357416 },
+    { "lat": 35.4508688, "lon": 139.5357496 },
+    { "lat": 35.4509344, "lon": 139.5357067 },
+    { "lat": 35.4509846, "lon": 139.5356075 },
+    { "lat": 35.4510196, "lon": 139.5354894 },
+    { "lat": 35.4510327, "lon": 139.5353929 },
+    { "lat": 35.4510065, "lon": 139.5353044 },
+    { "lat": 35.4509715, "lon": 139.5351837 },
+    { "lat": 35.4509562, "lon": 139.5350871 },
+    { "lat": 35.4509191, "lon": 139.5350174 },
+    { "lat": 35.4509650, "lon": 139.5348698 },
+    { "lat": 35.4509912, "lon": 139.5347545 },
+    { "lat": 35.4509606, "lon": 139.5347304 },
+    { "lat": 35.4509147, "lon": 139.5348216 },
+    { "lat": 35.4508863, "lon": 139.5349154 },
+    { "lat": 35.4508623, "lon": 139.5350066 },
+    { "lat": 35.4508601, "lon": 139.5350951 },
+    { "lat": 35.4508295, "lon": 139.5351729 },
+    { "lat": 35.4507880, "lon": 139.5352051 },
+    { "lat": 35.4507902, "lon": 139.5353634 },
+    { "lat": 35.4508011, "lon": 139.5354653 },
+    { "lat": 35.4507640, "lon": 139.5355028 },
+    { "lat": 35.4507050, "lon": 139.5355082 },
+    { "lat": 35.4506744, "lon": 139.5354680 },
+    { "lat": 35.4506525, "lon": 139.5353017 },
+    { "lat": 35.4505883, "lon": 139.5353593 },
+    { "lat": 35.4504974, "lon": 139.5353312 },
+    { "lat": 35.4504078, "lon": 139.5353151 },
+    { "lat": 35.4502964, "lon": 139.5353178 },
+    { "lat": 35.4502367, "lon": 139.5353271 },
+    { "lat": 35.4502352, "lon": 139.5353355 }
+  ],
+  "tags": {
+    "natural": "water",
+    "source": "bing",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 162418749,
+  "bounds": {
+    "minlat": 35.4347168,
+    "minlon": 139.5372059,
+    "maxlat": 35.4348916,
+    "maxlon": 139.5375387
+  },
+  "geometry": [
+    { "lat": 35.4348017, "lon": 139.5372059 },
+    { "lat": 35.4348916, "lon": 139.5374529 },
+    { "lat": 35.4348851, "lon": 139.5374838 },
+    { "lat": 35.4348173, "lon": 139.5375387 },
+    { "lat": 35.4347168, "lon": 139.5372531 },
+    { "lat": 35.4348017, "lon": 139.5372059 }
+  ],
+  "tags": {
+    "natural": "water",
+    "source": "bing",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 162418750,
+  "bounds": {
+    "minlat": 35.4348403,
+    "minlon": 139.5371311,
+    "maxlat": 35.4350238,
+    "maxlon": 139.5374368
+  },
+  "geometry": [
+    { "lat": 35.4349244, "lon": 139.5374315 },
+    { "lat": 35.4348403, "lon": 139.5371820 },
+    { "lat": 35.4348905, "lon": 139.5371418 },
+    { "lat": 35.4349353, "lon": 139.5371311 },
+    { "lat": 35.4349615, "lon": 139.5371418 },
+    { "lat": 35.4349845, "lon": 139.5371726 },
+    { "lat": 35.4350085, "lon": 139.5372222 },
+    { "lat": 35.4350238, "lon": 139.5372799 },
+    { "lat": 35.4350085, "lon": 139.5373590 },
+    { "lat": 35.4349462, "lon": 139.5374368 },
+    { "lat": 35.4349244, "lon": 139.5374315 }
+  ],
+  "tags": {
+    "natural": "water",
+    "source": "bing",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 166488976,
+  "bounds": {
+    "minlat": 35.4362665,
+    "minlon": 139.5204261,
+    "maxlat": 35.4382540,
+    "maxlon": 139.5226000
+  },
+  "geometry": [
+    { "lat": 35.4362895, "lon": 139.5204261 },
+    { "lat": 35.4365528, "lon": 139.5204261 },
+    { "lat": 35.4369538, "lon": 139.5205186 },
+    { "lat": 35.4376126, "lon": 139.5209612 },
+    { "lat": 35.4382540, "lon": 139.5214292 },
+    { "lat": 35.4382169, "lon": 139.5214868 },
+    { "lat": 35.4382293, "lon": 139.5214987 },
+    { "lat": 35.4381593, "lon": 139.5215966 },
+    { "lat": 35.4381659, "lon": 139.5224683 },
+    { "lat": 35.4381458, "lon": 139.5224927 },
+    { "lat": 35.4363627, "lon": 139.5226000 },
+    { "lat": 35.4363157, "lon": 139.5225758 },
+    { "lat": 35.4362764, "lon": 139.5221721 },
+    { "lat": 35.4362665, "lon": 139.5219173 },
+    { "lat": 35.4362687, "lon": 139.5204543 },
+    { "lat": 35.4362895, "lon": 139.5204261 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "name": "子易川遊水地",
+    "natural": "water",
+    "source": "bing",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 166701047,
+  "bounds": {
+    "minlat": 35.4421199,
+    "minlon": 139.5229919,
+    "maxlat": 35.4430617,
+    "maxlon": 139.5233634
+  },
+  "geometry": [
+    { "lat": 35.4421199, "lon": 139.5229919 },
+    { "lat": 35.4425545, "lon": 139.5231633 },
+    { "lat": 35.4430617, "lon": 139.5233634 }
+  ],
+  "tags": {
+    "bicycle": "dismount",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "四季の径",
+    "name:ja-Hira": "しきのみち",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 177575926,
+  "bounds": {
+    "minlat": 35.4402739,
+    "minlon": 139.5286943,
+    "maxlat": 35.4412340,
+    "maxlon": 139.5294550
+  },
+  "geometry": [
+    { "lat": 35.4411603, "lon": 139.5287889 },
+    { "lat": 35.4412340, "lon": 139.5294550 },
+    { "lat": 35.4405257, "lon": 139.5292421 },
+    { "lat": 35.4402739, "lon": 139.5289045 },
+    { "lat": 35.4402954, "lon": 139.5286943 },
+    { "lat": 35.4411603, "lon": 139.5287889 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "name": "名瀬川系遊水地",
+    "natural": "water",
+    "source": "Bing",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 188016548,
+  "bounds": {
+    "minlat": 35.4476566,
+    "minlon": 139.5084641,
+    "maxlat": 35.4547816,
+    "maxlon": 139.5254347
+  },
+  "geometry": [
+    { "lat": 35.4547816, "lon": 139.5254347 },
+    { "lat": 35.4539888, "lon": 139.5241074 },
+    { "lat": 35.4531120, "lon": 139.5226698 },
+    { "lat": 35.4520939, "lon": 139.5208492 },
+    { "lat": 35.4516106, "lon": 139.5199073 },
+    { "lat": 35.4511464, "lon": 139.5189234 },
+    { "lat": 35.4507209, "lon": 139.5179571 },
+    { "lat": 35.4503118, "lon": 139.5169647 },
+    { "lat": 35.4497705, "lon": 139.5155359 },
+    { "lat": 35.4492693, "lon": 139.5139618 },
+    { "lat": 35.4486579, "lon": 139.5119084 },
+    { "lat": 35.4476566, "lon": 139.5084641 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 188020448,
+  "bounds": {
+    "minlat": 35.4465461,
+    "minlon": 139.5050137,
+    "maxlat": 35.4476566,
+    "maxlon": 139.5084641
+  },
+  "geometry": [
+    { "lat": 35.4476566, "lon": 139.5084641 },
+    { "lat": 35.4470336, "lon": 139.5064597 },
+    { "lat": 35.4465461, "lon": 139.5050137 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 298219585,
+  "bounds": {
+    "minlat": 35.4297885,
+    "minlon": 139.5226197,
+    "maxlat": 35.4302124,
+    "maxlon": 139.5229416
+  },
+  "geometry": [
+    { "lat": 35.4302124, "lon": 139.5226385 },
+    { "lat": 35.4301927, "lon": 139.5228001 },
+    { "lat": 35.4301901, "lon": 139.5229302 },
+    { "lat": 35.4298015, "lon": 139.5229416 },
+    { "lat": 35.4297885, "lon": 139.5226197 },
+    { "lat": 35.4300907, "lon": 139.5226828 },
+    { "lat": 35.4302124, "lon": 139.5226385 }
+  ],
+  "tags": {
+    "intermittent": "yes",
+    "name": "岡津A遊水地",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 298219586,
+  "bounds": {
+    "minlat": 35.4300677,
+    "minlon": 139.5261089,
+    "maxlat": 35.4304523,
+    "maxlon": 139.5266896
+  },
+  "geometry": [
+    { "lat": 35.4301955, "lon": 139.5261089 },
+    { "lat": 35.4301453, "lon": 139.5262404 },
+    { "lat": 35.4301365, "lon": 139.5263410 },
+    { "lat": 35.4300677, "lon": 139.5265153 },
+    { "lat": 35.4301857, "lon": 139.5265408 },
+    { "lat": 35.4303223, "lon": 139.5266065 },
+    { "lat": 35.4304053, "lon": 139.5266896 },
+    { "lat": 35.4304523, "lon": 139.5263839 },
+    { "lat": 35.4301955, "lon": 139.5261089 }
+  ],
+  "tags": {
+    "name": "岡津B遊水地",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 298241982,
+  "bounds": {
+    "minlat": 35.4267167,
+    "minlon": 139.5142060,
+    "maxlat": 35.4275144,
+    "maxlon": 139.5151582
+  },
+  "geometry": [
+    { "lat": 35.4270970, "lon": 139.5142060 },
+    { "lat": 35.4267167, "lon": 139.5145091 },
+    { "lat": 35.4268544, "lon": 139.5146459 },
+    { "lat": 35.4270161, "lon": 139.5146674 },
+    { "lat": 35.4272390, "lon": 139.5151368 },
+    { "lat": 35.4272980, "lon": 139.5151582 },
+    { "lat": 35.4275144, "lon": 139.5149597 },
+    { "lat": 35.4270970, "lon": 139.5142060 }
+  ],
+  "tags": {
+    "intermittent": "yes",
+    "name": "西田Ａ遊水地",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 332685778,
+  "bounds": {
+    "minlat": 35.4455830,
+    "minlon": 139.5277210,
+    "maxlat": 35.4461891,
+    "maxlon": 139.5282135
+  },
+  "geometry": [
+    { "lat": 35.4458480, "lon": 139.5277381 },
+    { "lat": 35.4459059, "lon": 139.5278079 },
+    { "lat": 35.4459520, "lon": 139.5278448 },
+    { "lat": 35.4459950, "lon": 139.5278619 },
+    { "lat": 35.4460314, "lon": 139.5278540 },
+    { "lat": 35.4460540, "lon": 139.5278474 },
+    { "lat": 35.4461033, "lon": 139.5278514 },
+    { "lat": 35.4461376, "lon": 139.5278672 },
+    { "lat": 35.4461494, "lon": 139.5278974 },
+    { "lat": 35.4461752, "lon": 139.5279909 },
+    { "lat": 35.4461838, "lon": 139.5280423 },
+    { "lat": 35.4461891, "lon": 139.5280792 },
+    { "lat": 35.4461806, "lon": 139.5281016 },
+    { "lat": 35.4461580, "lon": 139.5281147 },
+    { "lat": 35.4461291, "lon": 139.5281174 },
+    { "lat": 35.4460293, "lon": 139.5281029 },
+    { "lat": 35.4459864, "lon": 139.5281068 },
+    { "lat": 35.4459606, "lon": 139.5281200 },
+    { "lat": 35.4459338, "lon": 139.5281147 },
+    { "lat": 35.4459059, "lon": 139.5280989 },
+    { "lat": 35.4458716, "lon": 139.5280910 },
+    { "lat": 35.4458287, "lon": 139.5280950 },
+    { "lat": 35.4458169, "lon": 139.5281029 },
+    { "lat": 35.4457965, "lon": 139.5281345 },
+    { "lat": 35.4457815, "lon": 139.5281687 },
+    { "lat": 35.4457085, "lon": 139.5282135 },
+    { "lat": 35.4456914, "lon": 139.5282043 },
+    { "lat": 35.4456560, "lon": 139.5281332 },
+    { "lat": 35.4456409, "lon": 139.5281200 },
+    { "lat": 35.4456012, "lon": 139.5280923 },
+    { "lat": 35.4455830, "lon": 139.5280502 },
+    { "lat": 35.4455852, "lon": 139.5280015 },
+    { "lat": 35.4455970, "lon": 139.5279725 },
+    { "lat": 35.4456270, "lon": 139.5279409 },
+    { "lat": 35.4456506, "lon": 139.5279185 },
+    { "lat": 35.4456635, "lon": 139.5278869 },
+    { "lat": 35.4456699, "lon": 139.5278382 },
+    { "lat": 35.4456753, "lon": 139.5278026 },
+    { "lat": 35.4457450, "lon": 139.5277302 },
+    { "lat": 35.4458051, "lon": 139.5277210 },
+    { "lat": 35.4458373, "lon": 139.5277210 },
+    { "lat": 35.4458480, "lon": 139.5277381 }
+  ],
+  "tags": {
+    "landuse": "reservoir",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 332692369,
+  "bounds": {
+    "minlat": 35.4363742,
+    "minlon": 139.5347333,
+    "maxlat": 35.4368157,
+    "maxlon": 139.5351132
+  },
+  "geometry": [
+    { "lat": 35.4365972, "lon": 139.5347454 },
+    { "lat": 35.4366609, "lon": 139.5347621 },
+    { "lat": 35.4366928, "lon": 139.5347631 },
+    { "lat": 35.4367429, "lon": 139.5347687 },
+    { "lat": 35.4367770, "lon": 139.5347882 },
+    { "lat": 35.4368028, "lon": 139.5348134 },
+    { "lat": 35.4368142, "lon": 139.5348432 },
+    { "lat": 35.4368157, "lon": 139.5348841 },
+    { "lat": 35.4368036, "lon": 139.5349381 },
+    { "lat": 35.4367702, "lon": 139.5350285 },
+    { "lat": 35.4367262, "lon": 139.5350769 },
+    { "lat": 35.4366776, "lon": 139.5351029 },
+    { "lat": 35.4366260, "lon": 139.5351132 },
+    { "lat": 35.4365965, "lon": 139.5351095 },
+    { "lat": 35.4365669, "lon": 139.5350890 },
+    { "lat": 35.4365411, "lon": 139.5350583 },
+    { "lat": 35.4364796, "lon": 139.5350303 },
+    { "lat": 35.4364341, "lon": 139.5349949 },
+    { "lat": 35.4363992, "lon": 139.5349465 },
+    { "lat": 35.4363810, "lon": 139.5348953 },
+    { "lat": 35.4363742, "lon": 139.5348441 },
+    { "lat": 35.4363878, "lon": 139.5348013 },
+    { "lat": 35.4364151, "lon": 139.5347742 },
+    { "lat": 35.4364720, "lon": 139.5347500 },
+    { "lat": 35.4365342, "lon": 139.5347333 },
+    { "lat": 35.4365691, "lon": 139.5347342 },
+    { "lat": 35.4365972, "lon": 139.5347454 }
+  ],
+  "tags": {
+    "landuse": "reservoir",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 332692370,
+  "bounds": {
+    "minlat": 35.4389293,
+    "minlon": 139.5362922,
+    "maxlat": 35.4397211,
+    "maxlon": 139.5371310
+  },
+  "geometry": [
+    { "lat": 35.4396020, "lon": 139.5366135 },
+    { "lat": 35.4395998, "lon": 139.5366438 },
+    { "lat": 35.4395816, "lon": 139.5367004 },
+    { "lat": 35.4395526, "lon": 139.5367610 },
+    { "lat": 35.4395451, "lon": 139.5368084 },
+    { "lat": 35.4395556, "lon": 139.5368527 },
+    { "lat": 35.4395558, "lon": 139.5369035 },
+    { "lat": 35.4395822, "lon": 139.5369124 },
+    { "lat": 35.4396144, "lon": 139.5368991 },
+    { "lat": 35.4396508, "lon": 139.5369229 },
+    { "lat": 35.4396893, "lon": 139.5369404 },
+    { "lat": 35.4397000, "lon": 139.5369633 },
+    { "lat": 35.4397211, "lon": 139.5369835 },
+    { "lat": 35.4397157, "lon": 139.5370257 },
+    { "lat": 35.4397082, "lon": 139.5370586 },
+    { "lat": 35.4396803, "lon": 139.5370902 },
+    { "lat": 35.4396535, "lon": 139.5370955 },
+    { "lat": 35.4396481, "lon": 139.5371284 },
+    { "lat": 35.4396288, "lon": 139.5371310 },
+    { "lat": 35.4396073, "lon": 139.5371152 },
+    { "lat": 35.4395752, "lon": 139.5371271 },
+    { "lat": 35.4395355, "lon": 139.5371271 },
+    { "lat": 35.4395000, "lon": 139.5371126 },
+    { "lat": 35.4394797, "lon": 139.5370981 },
+    { "lat": 35.4394722, "lon": 139.5370718 },
+    { "lat": 35.4394775, "lon": 139.5370204 },
+    { "lat": 35.4394901, "lon": 139.5369686 },
+    { "lat": 35.4394871, "lon": 139.5368730 },
+    { "lat": 35.4394829, "lon": 139.5368516 },
+    { "lat": 35.4394509, "lon": 139.5368364 },
+    { "lat": 35.4394115, "lon": 139.5368384 },
+    { "lat": 35.4393306, "lon": 139.5368212 },
+    { "lat": 35.4392957, "lon": 139.5368021 },
+    { "lat": 35.4392715, "lon": 139.5367583 },
+    { "lat": 35.4392533, "lon": 139.5367096 },
+    { "lat": 35.4392340, "lon": 139.5366688 },
+    { "lat": 35.4392007, "lon": 139.5366385 },
+    { "lat": 35.4391632, "lon": 139.5366227 },
+    { "lat": 35.4391009, "lon": 139.5366016 },
+    { "lat": 35.4390709, "lon": 139.5366030 },
+    { "lat": 35.4390290, "lon": 139.5366227 },
+    { "lat": 35.4390044, "lon": 139.5366319 },
+    { "lat": 35.4389743, "lon": 139.5366095 },
+    { "lat": 35.4389497, "lon": 139.5365700 },
+    { "lat": 35.4389293, "lon": 139.5364792 },
+    { "lat": 35.4389647, "lon": 139.5364278 },
+    { "lat": 35.4389990, "lon": 139.5363909 },
+    { "lat": 35.4390612, "lon": 139.5363488 },
+    { "lat": 35.4391170, "lon": 139.5363251 },
+    { "lat": 35.4391717, "lon": 139.5363093 },
+    { "lat": 35.4392232, "lon": 139.5362974 },
+    { "lat": 35.4392640, "lon": 139.5362922 },
+    { "lat": 35.4392801, "lon": 139.5363356 },
+    { "lat": 35.4392994, "lon": 139.5363936 },
+    { "lat": 35.4393166, "lon": 139.5364252 },
+    { "lat": 35.4393509, "lon": 139.5364423 },
+    { "lat": 35.4395526, "lon": 139.5364963 },
+    { "lat": 35.4395816, "lon": 139.5365121 },
+    { "lat": 35.4395955, "lon": 139.5365384 },
+    { "lat": 35.4395998, "lon": 139.5365727 },
+    { "lat": 35.4396020, "lon": 139.5366135 }
+  ],
+  "tags": {
+    "landuse": "reservoir",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 332692371,
+  "bounds": {
+    "minlat": 35.4368907,
+    "minlon": 139.5344742,
+    "maxlat": 35.4377594,
+    "maxlon": 139.5353793
+  },
+  "geometry": [
+    { "lat": 35.4377435, "lon": 139.5344957 },
+    { "lat": 35.4377526, "lon": 139.5345906 },
+    { "lat": 35.4377291, "lon": 139.5346363 },
+    { "lat": 35.4377177, "lon": 139.5346875 },
+    { "lat": 35.4377253, "lon": 139.5347350 },
+    { "lat": 35.4377541, "lon": 139.5348029 },
+    { "lat": 35.4377594, "lon": 139.5348290 },
+    { "lat": 35.4377496, "lon": 139.5348858 },
+    { "lat": 35.4377253, "lon": 139.5349277 },
+    { "lat": 35.4377048, "lon": 139.5349603 },
+    { "lat": 35.4376965, "lon": 139.5349892 },
+    { "lat": 35.4376896, "lon": 139.5350283 },
+    { "lat": 35.4376365, "lon": 139.5350571 },
+    { "lat": 35.4375993, "lon": 139.5350888 },
+    { "lat": 35.4375766, "lon": 139.5351400 },
+    { "lat": 35.4375675, "lon": 139.5351968 },
+    { "lat": 35.4375569, "lon": 139.5352350 },
+    { "lat": 35.4375371, "lon": 139.5352490 },
+    { "lat": 35.4375083, "lon": 139.5352536 },
+    { "lat": 35.4374901, "lon": 139.5352452 },
+    { "lat": 35.4374802, "lon": 139.5352117 },
+    { "lat": 35.4374552, "lon": 139.5351838 },
+    { "lat": 35.4374355, "lon": 139.5351773 },
+    { "lat": 35.4373884, "lon": 139.5351810 },
+    { "lat": 35.4373437, "lon": 139.5352257 },
+    { "lat": 35.4373156, "lon": 139.5352341 },
+    { "lat": 35.4372830, "lon": 139.5352257 },
+    { "lat": 35.4372488, "lon": 139.5352275 },
+    { "lat": 35.4372193, "lon": 139.5352434 },
+    { "lat": 35.4371851, "lon": 139.5352834 },
+    { "lat": 35.4371275, "lon": 139.5353514 },
+    { "lat": 35.4370956, "lon": 139.5353793 },
+    { "lat": 35.4370614, "lon": 139.5353775 },
+    { "lat": 35.4370190, "lon": 139.5353607 },
+    { "lat": 35.4369856, "lon": 139.5353384 },
+    { "lat": 35.4369537, "lon": 139.5353048 },
+    { "lat": 35.4369302, "lon": 139.5352648 },
+    { "lat": 35.4369135, "lon": 139.5352238 },
+    { "lat": 35.4368968, "lon": 139.5351866 },
+    { "lat": 35.4368907, "lon": 139.5351419 },
+    { "lat": 35.4369014, "lon": 139.5350963 },
+    { "lat": 35.4369112, "lon": 139.5350460 },
+    { "lat": 35.4369249, "lon": 139.5350125 },
+    { "lat": 35.4369590, "lon": 139.5349836 },
+    { "lat": 35.4369772, "lon": 139.5349519 },
+    { "lat": 35.4370023, "lon": 139.5349389 },
+    { "lat": 35.4370478, "lon": 139.5349324 },
+    { "lat": 35.4370880, "lon": 139.5349110 },
+    { "lat": 35.4371297, "lon": 139.5348579 },
+    { "lat": 35.4371479, "lon": 139.5348281 },
+    { "lat": 35.4371495, "lon": 139.5348067 },
+    { "lat": 35.4371798, "lon": 139.5347927 },
+    { "lat": 35.4372094, "lon": 139.5347964 },
+    { "lat": 35.4372670, "lon": 139.5348085 },
+    { "lat": 35.4373156, "lon": 139.5347983 },
+    { "lat": 35.4373551, "lon": 139.5347648 },
+    { "lat": 35.4374575, "lon": 139.5346744 },
+    { "lat": 35.4374711, "lon": 139.5345934 },
+    { "lat": 35.4375007, "lon": 139.5345571 },
+    { "lat": 35.4375796, "lon": 139.5344882 },
+    { "lat": 35.4376115, "lon": 139.5344761 },
+    { "lat": 35.4376714, "lon": 139.5344742 },
+    { "lat": 35.4377169, "lon": 139.5344808 },
+    { "lat": 35.4377435, "lon": 139.5344957 }
+  ],
+  "tags": {
+    "landuse": "reservoir",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 352810947,
+  "bounds": {
+    "minlat": 35.4476892,
+    "minlon": 139.5084518,
+    "maxlat": 35.4548110,
+    "maxlon": 139.5254053
+  },
+  "geometry": [
+    { "lat": 35.4476892, "lon": 139.5084518 },
+    { "lat": 35.4486997, "lon": 139.5118964 },
+    { "lat": 35.4493084, "lon": 139.5139419 },
+    { "lat": 35.4498124, "lon": 139.5155128 },
+    { "lat": 35.4503552, "lon": 139.5169601 },
+    { "lat": 35.4507567, "lon": 139.5179422 },
+    { "lat": 35.4511735, "lon": 139.5188998 },
+    { "lat": 35.4516487, "lon": 139.5198794 },
+    { "lat": 35.4521338, "lon": 139.5208233 },
+    { "lat": 35.4531564, "lon": 139.5226377 },
+    { "lat": 35.4548110, "lon": 139.5254053 }
+  ],
+  "tags": {
+    "KSJ2:LIN": "東海道新幹線",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 608042255,
+  "bounds": {
+    "minlat": 35.4374005,
+    "minlon": 139.5206334,
+    "maxlat": 35.4377011,
+    "maxlon": 139.5207813
+  },
+  "geometry": [
+    { "lat": 35.4377011, "lon": 139.5207813 },
+    { "lat": 35.4374005, "lon": 139.5206334 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1067",
+    "name": "相鉄いずみ野線",
+    "name:de": "Sōtetsu Izumino-Linie",
+    "name:en": "Sotetsu Izumino Line",
+    "name:ja": "相鉄いずみ野線",
+    "name:ja_rm": "Sōtetsu Izumino Sen",
+    "operator": "相模鉄道",
+    "railway": "rail",
+    "service": "crossover",
+    "source": "Bing",
+    "voltage": "1500"
+  }
+},
+{
+  "type": "way",
+  "id": 760522953,
+  "bounds": {
+    "minlat": 35.4415931,
+    "minlon": 139.5064813,
+    "maxlat": 35.4426573,
+    "maxlon": 139.5071612
+  },
+  "geometry": [
+    { "lat": 35.4425021, "lon": 139.5064853 },
+    { "lat": 35.4425852, "lon": 139.5065604 },
+    { "lat": 35.4426136, "lon": 139.5066234 },
+    { "lat": 35.4426573, "lon": 139.5069239 },
+    { "lat": 35.4426245, "lon": 139.5069842 },
+    { "lat": 35.4425852, "lon": 139.5070191 },
+    { "lat": 35.4425371, "lon": 139.5070392 },
+    { "lat": 35.4425306, "lon": 139.5070901 },
+    { "lat": 35.4424235, "lon": 139.5071089 },
+    { "lat": 35.4422716, "lon": 139.5071183 },
+    { "lat": 35.4420891, "lon": 139.5071116 },
+    { "lat": 35.4416456, "lon": 139.5071612 },
+    { "lat": 35.4416150, "lon": 139.5070915 },
+    { "lat": 35.4415931, "lon": 139.5066892 },
+    { "lat": 35.4416324, "lon": 139.5066248 },
+    { "lat": 35.4418925, "lon": 139.5066208 },
+    { "lat": 35.4420389, "lon": 139.5066047 },
+    { "lat": 35.4421591, "lon": 139.5065805 },
+    { "lat": 35.4422760, "lon": 139.5065457 },
+    { "lat": 35.4424366, "lon": 139.5064813 },
+    { "lat": 35.4425021, "lon": 139.5064853 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "natural": "water",
+    "source": "GSImaps/ort",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 760522954,
+  "bounds": {
+    "minlat": 35.4427862,
+    "minlon": 139.5058604,
+    "maxlat": 35.4434538,
+    "maxlon": 139.5069024
+  },
+  "geometry": [
+    { "lat": 35.4432342, "lon": 139.5058604 },
+    { "lat": 35.4432648, "lon": 139.5059328 },
+    { "lat": 35.4433369, "lon": 139.5058858 },
+    { "lat": 35.4433926, "lon": 139.5059422 },
+    { "lat": 35.4434538, "lon": 139.5063981 },
+    { "lat": 35.4434440, "lon": 139.5064893 },
+    { "lat": 35.4429818, "lon": 139.5068943 },
+    { "lat": 35.4429643, "lon": 139.5068702 },
+    { "lat": 35.4429272, "lon": 139.5069024 },
+    { "lat": 35.4428387, "lon": 139.5068501 },
+    { "lat": 35.4428015, "lon": 139.5065591 },
+    { "lat": 35.4427862, "lon": 139.5063069 },
+    { "lat": 35.4428103, "lon": 139.5062546 },
+    { "lat": 35.4430266, "lon": 139.5060883 },
+    { "lat": 35.4429949, "lon": 139.5060300 },
+    { "lat": 35.4432342, "lon": 139.5058604 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "natural": "water",
+    "source": "GSImaps/ort",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 810162032,
+  "bounds": {
+    "minlat": 35.4523965,
+    "minlon": 139.5231279,
+    "maxlat": 35.4537620,
+    "maxlon": 139.5248154
+  },
+  "geometry": [
+    { "lat": 35.4537620, "lon": 139.5246889 },
+    { "lat": 35.4531481, "lon": 139.5248154 },
+    { "lat": 35.4530858, "lon": 139.5241034 },
+    { "lat": 35.4530126, "lon": 139.5239037 },
+    { "lat": 35.4530208, "lon": 139.5235527 },
+    { "lat": 35.4523965, "lon": 139.5232734 },
+    { "lat": 35.4524203, "lon": 139.5231279 },
+    { "lat": 35.4533080, "lon": 139.5234396 },
+    { "lat": 35.4533541, "lon": 139.5240901 },
+    { "lat": 35.4535980, "lon": 139.5244161 },
+    { "lat": 35.4537620, "lon": 139.5246889 }
+  ],
+  "tags": {
+    "intermittent": "yes",
+    "name": "柏遊水地",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 810204685,
+  "bounds": {
+    "minlat": 35.4411655,
+    "minlon": 139.5252964,
+    "maxlat": 35.4414163,
+    "maxlon": 139.5258537
+  },
+  "geometry": [
+    { "lat": 35.4413228, "lon": 139.5256158 },
+    { "lat": 35.4413512, "lon": 139.5256258 },
+    { "lat": 35.4413892, "lon": 139.5256907 },
+    { "lat": 35.4414163, "lon": 139.5258005 },
+    { "lat": 35.4413892, "lon": 139.5258537 },
+    { "lat": 35.4413282, "lon": 139.5258088 },
+    { "lat": 35.4412794, "lon": 139.5257639 },
+    { "lat": 35.4412740, "lon": 139.5256974 },
+    { "lat": 35.4412658, "lon": 139.5256225 },
+    { "lat": 35.4412320, "lon": 139.5255826 },
+    { "lat": 35.4411859, "lon": 139.5255610 },
+    { "lat": 35.4411655, "lon": 139.5255177 },
+    { "lat": 35.4411750, "lon": 139.5254678 },
+    { "lat": 35.4411845, "lon": 139.5253929 },
+    { "lat": 35.4412076, "lon": 139.5253214 },
+    { "lat": 35.4412374, "lon": 139.5252964 },
+    { "lat": 35.4412455, "lon": 139.5253347 },
+    { "lat": 35.4412658, "lon": 139.5253364 },
+    { "lat": 35.4412753, "lon": 139.5253696 },
+    { "lat": 35.4412929, "lon": 139.5253696 },
+    { "lat": 35.4413173, "lon": 139.5254312 },
+    { "lat": 35.4413011, "lon": 139.5254412 },
+    { "lat": 35.4413268, "lon": 139.5254911 },
+    { "lat": 35.4413092, "lon": 139.5255177 },
+    { "lat": 35.4413092, "lon": 139.5255809 },
+    { "lat": 35.4413228, "lon": 139.5256158 }
+  ],
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 810480562,
+  "bounds": {
+    "minlat": 35.4396174,
+    "minlon": 139.5221785,
+    "maxlat": 35.4421199,
+    "maxlon": 139.5229919
+  },
+  "geometry": [
+    { "lat": 35.4396174, "lon": 139.5221785 },
+    { "lat": 35.4397644, "lon": 139.5222471 },
+    { "lat": 35.4401577, "lon": 139.5223828 },
+    { "lat": 35.4404785, "lon": 139.5224813 },
+    { "lat": 35.4406499, "lon": 139.5225341 },
+    { "lat": 35.4408646, "lon": 139.5226048 },
+    { "lat": 35.4414745, "lon": 139.5228347 },
+    { "lat": 35.4418421, "lon": 139.5229852 },
+    { "lat": 35.4421199, "lon": 139.5229919 }
+  ],
+  "tags": {
+    "bicycle": "dismount",
+    "foot": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "四季の径",
+    "name:ja-Hira": "しきのみち",
+    "oneway": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 911739533,
+  "bounds": {
+    "minlat": 35.4312323,
+    "minlon": 139.5228243,
+    "maxlat": 35.4315910,
+    "maxlon": 139.5231627
+  },
+  "geometry": [
+    { "lat": 35.4315910, "lon": 139.5228413 },
+    { "lat": 35.4315825, "lon": 139.5231627 },
+    { "lat": 35.4312323, "lon": 139.5231588 },
+    { "lat": 35.4312430, "lon": 139.5228243 },
+    { "lat": 35.4315910, "lon": 139.5228413 }
+  ],
+  "tags": {
+    "intermittent": "yes",
+    "name": "県立横浜緑園高等学校1号遊水地",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 939402642,
+  "bounds": {
+    "minlat": 35.4308564,
+    "minlon": 139.5314701,
+    "maxlat": 35.4320727,
+    "maxlon": 139.5327616
+  },
+  "geometry": [
+    { "lat": 35.4315230, "lon": 139.5314701 },
+    { "lat": 35.4317328, "lon": 139.5315962 },
+    { "lat": 35.4317558, "lon": 139.5315479 },
+    { "lat": 35.4318825, "lon": 139.5316552 },
+    { "lat": 35.4319328, "lon": 139.5315908 },
+    { "lat": 35.4320508, "lon": 139.5316914 },
+    { "lat": 35.4320727, "lon": 139.5317504 },
+    { "lat": 35.4320628, "lon": 139.5318282 },
+    { "lat": 35.4319874, "lon": 139.5319583 },
+    { "lat": 35.4318410, "lon": 139.5320722 },
+    { "lat": 35.4317470, "lon": 139.5321554 },
+    { "lat": 35.4314837, "lon": 139.5327616 },
+    { "lat": 35.4313361, "lon": 139.5326811 },
+    { "lat": 35.4313340, "lon": 139.5325416 },
+    { "lat": 35.4312553, "lon": 139.5324907 },
+    { "lat": 35.4310837, "lon": 139.5325430 },
+    { "lat": 35.4310192, "lon": 139.5322640 },
+    { "lat": 35.4309679, "lon": 139.5320924 },
+    { "lat": 35.4308564, "lon": 139.5318080 },
+    { "lat": 35.4310695, "lon": 139.5316820 },
+    { "lat": 35.4311832, "lon": 139.5316002 },
+    { "lat": 35.4312531, "lon": 139.5315787 },
+    { "lat": 35.4313165, "lon": 139.5315318 },
+    { "lat": 35.4314170, "lon": 139.5314942 },
+    { "lat": 35.4315230, "lon": 139.5314701 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 939402644,
+  "bounds": {
+    "minlat": 35.4318115,
+    "minlon": 139.5296288,
+    "maxlat": 35.4326409,
+    "maxlon": 139.5314929
+  },
+  "geometry": [
+    { "lat": 35.4324518, "lon": 139.5296314 },
+    { "lat": 35.4326409, "lon": 139.5298581 },
+    { "lat": 35.4326398, "lon": 139.5298809 },
+    { "lat": 35.4325185, "lon": 139.5300552 },
+    { "lat": 35.4324693, "lon": 139.5302081 },
+    { "lat": 35.4324398, "lon": 139.5303959 },
+    { "lat": 35.4324518, "lon": 139.5305300 },
+    { "lat": 35.4324551, "lon": 139.5305890 },
+    { "lat": 35.4324289, "lon": 139.5306467 },
+    { "lat": 35.4321360, "lon": 139.5310087 },
+    { "lat": 35.4320869, "lon": 139.5311107 },
+    { "lat": 35.4320650, "lon": 139.5312005 },
+    { "lat": 35.4320399, "lon": 139.5313279 },
+    { "lat": 35.4320322, "lon": 139.5314929 },
+    { "lat": 35.4318115, "lon": 139.5313145 },
+    { "lat": 35.4318126, "lon": 139.5312005 },
+    { "lat": 35.4318727, "lon": 139.5310114 },
+    { "lat": 35.4320158, "lon": 139.5307070 },
+    { "lat": 35.4320366, "lon": 139.5304683 },
+    { "lat": 35.4319951, "lon": 139.5304281 },
+    { "lat": 35.4319208, "lon": 139.5304173 },
+    { "lat": 35.4319262, "lon": 139.5303650 },
+    { "lat": 35.4319503, "lon": 139.5303033 },
+    { "lat": 35.4320071, "lon": 139.5302242 },
+    { "lat": 35.4320912, "lon": 139.5301397 },
+    { "lat": 35.4322333, "lon": 139.5300096 },
+    { "lat": 35.4323021, "lon": 139.5297803 },
+    { "lat": 35.4324180, "lon": 139.5296288 },
+    { "lat": 35.4324518, "lon": 139.5296314 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "natural": "water",
+    "source": "Esri",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1000380222,
+  "bounds": {
+    "minlat": 35.4462215,
+    "minlon": 139.5040896,
+    "maxlat": 35.4465461,
+    "maxlon": 139.5050137
+  },
+  "geometry": [
+    { "lat": 35.4465461, "lon": 139.5050137 },
+    { "lat": 35.4462215, "lon": 139.5040896 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 1000380223,
+  "bounds": {
+    "minlat": 35.4465857,
+    "minlon": 139.5049935,
+    "maxlat": 35.4476892,
+    "maxlon": 139.5084518
+  },
+  "geometry": [
+    { "lat": 35.4465857, "lon": 139.5049935 },
+    { "lat": 35.4470767, "lon": 139.5064471 },
+    { "lat": 35.4476892, "lon": 139.5084518 }
+  ],
+  "tags": {
+    "KSJ2:LIN": "東海道新幹線",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "60",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "1",
+    "maxspeed": "285",
+    "name": "東海道新幹線",
+    "name:de": "Tōkaidō-Shinkansen",
+    "name:en": "Tokaido Shinkansen",
+    "name:ja": "東海道新幹線",
+    "name:ja-Hira": "とうかいどうしんかんせん",
+    "name:ja_rm": "JR Tōkaidō Shinkansen",
+    "name:ko": "도카이도 신칸센",
+    "name:ru": "Токайдо-синкансэн",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "oneway": "yes",
+    "operator": "東海旅客鉄道 (JR Central)",
+    "operator:en": "Central Japan Railway Company",
+    "operator:ja": "東海旅客鉄道",
+    "operator:ja_rm": "Tōkai Ryokaku Tetsudō",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:atc": "NS",
+    "source": "KSJ2;Bing",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "start_date": "1964-10-1",
+    "usage": "main",
+    "voltage": "25000",
+    "wikipedia": "ja:東海道新幹線"
+  }
+},
+{
+  "type": "way",
+  "id": 1000408749,
+  "bounds": {
+    "minlat": 35.4290315,
+    "minlon": 139.5185472,
+    "maxlat": 35.4293156,
+    "maxlon": 139.5192419
+  },
+  "geometry": [
+    { "lat": 35.4291080, "lon": 139.5185472 },
+    { "lat": 35.4293156, "lon": 139.5187323 },
+    { "lat": 35.4292577, "lon": 139.5192419 },
+    { "lat": 35.4290971, "lon": 139.5191815 },
+    { "lat": 35.4291014, "lon": 139.5191346 },
+    { "lat": 35.4290315, "lon": 139.5191172 },
+    { "lat": 35.4291080, "lon": 139.5185472 }
+  ],
+  "tags": {
+    "basin": "detention",
+    "natural": "water",
+    "source": "survey",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1442828410,
+  "bounds": {
+    "minlat": 35.4453472,
+    "minlon": 139.5327891,
+    "maxlat": 35.4461060,
+    "maxlon": 139.5336460
+  },
+  "geometry": [
+    { "lat": 35.4454674, "lon": 139.5327938 },
+    { "lat": 35.4455078, "lon": 139.5328742 },
+    { "lat": 35.4456247, "lon": 139.5330338 },
+    { "lat": 35.4457504, "lon": 139.5331170 },
+    { "lat": 35.4457777, "lon": 139.5331505 },
+    { "lat": 35.4458137, "lon": 139.5332095 },
+    { "lat": 35.4458542, "lon": 139.5332417 },
+    { "lat": 35.4459110, "lon": 139.5332578 },
+    { "lat": 35.4459312, "lon": 139.5332685 },
+    { "lat": 35.4459470, "lon": 139.5332685 },
+    { "lat": 35.4459913, "lon": 139.5333007 },
+    { "lat": 35.4460017, "lon": 139.5333175 },
+    { "lat": 35.4460590, "lon": 139.5333510 },
+    { "lat": 35.4460809, "lon": 139.5333758 },
+    { "lat": 35.4460962, "lon": 139.5334080 },
+    { "lat": 35.4461033, "lon": 139.5334341 },
+    { "lat": 35.4461060, "lon": 139.5334643 },
+    { "lat": 35.4461044, "lon": 139.5334931 },
+    { "lat": 35.4460983, "lon": 139.5335153 },
+    { "lat": 35.4460852, "lon": 139.5335314 },
+    { "lat": 35.4460672, "lon": 139.5335428 },
+    { "lat": 35.4460219, "lon": 139.5335401 },
+    { "lat": 35.4459973, "lon": 139.5335448 },
+    { "lat": 35.4459771, "lon": 139.5335609 },
+    { "lat": 35.4459574, "lon": 139.5335951 },
+    { "lat": 35.4459366, "lon": 139.5336226 },
+    { "lat": 35.4459066, "lon": 139.5336440 },
+    { "lat": 35.4458711, "lon": 139.5336460 },
+    { "lat": 35.4457984, "lon": 139.5336366 },
+    { "lat": 35.4457815, "lon": 139.5336219 },
+    { "lat": 35.4457684, "lon": 139.5336051 },
+    { "lat": 35.4457558, "lon": 139.5335850 },
+    { "lat": 35.4457487, "lon": 139.5335649 },
+    { "lat": 35.4457465, "lon": 139.5335300 },
+    { "lat": 35.4457427, "lon": 139.5334797 },
+    { "lat": 35.4457411, "lon": 139.5334489 },
+    { "lat": 35.4457345, "lon": 139.5334194 },
+    { "lat": 35.4457127, "lon": 139.5333678 },
+    { "lat": 35.4456744, "lon": 139.5332987 },
+    { "lat": 35.4456280, "lon": 139.5332511 },
+    { "lat": 35.4455985, "lon": 139.5332108 },
+    { "lat": 35.4455690, "lon": 139.5331894 },
+    { "lat": 35.4455324, "lon": 139.5331652 },
+    { "lat": 35.4454089, "lon": 139.5330580 },
+    { "lat": 35.4453773, "lon": 139.5330365 },
+    { "lat": 35.4453554, "lon": 139.5330097 },
+    { "lat": 35.4453472, "lon": 139.5329775 },
+    { "lat": 35.4453472, "lon": 139.5329480 },
+    { "lat": 35.4453554, "lon": 139.5329098 },
+    { "lat": 35.4453767, "lon": 139.5328588 },
+    { "lat": 35.4454117, "lon": 139.5328099 },
+    { "lat": 35.4454308, "lon": 139.5327904 },
+    { "lat": 35.4454505, "lon": 139.5327891 },
+    { "lat": 35.4454674, "lon": 139.5327938 }
+  ],
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+}
+
+  ]
+}

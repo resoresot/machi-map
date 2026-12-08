@@ -1,0 +1,226 @@
+{
+ "spot": {
+  "id": "le-jardin-du-vert",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ル・ジャルダン・デュ・ヴェール",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "る・じゃるだん・でゅ・ゔぇーる",
+  "category": "bakery",
+  "tags": [
+   "cafe"
+  ],
+  "position": {
+   "value": [
+    139.5247716,
+    35.4432966
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7577868282"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園6-1-2",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-306-7272",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.sotetsu.co.jp/life/meiten/restaurants/le-jardin-du-vert/",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "8:00〜18:00",
+    "closed": "月曜日(祝日の場合は翌日)"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "ベルデュール系列のパン店",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "ベルデュールのパン",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "自家製ルーのカレーパンやクロワッサン、塩パンが並ぶ緑園6丁目のパン屋です。家の朝ごはんを買う日にも、焼きたてを2階のイートインや入口前の小さなテラスで味わう日にも。",
+   "state": "verified",
+   "evidenceIds": [
+    "le-jardin-du-vert-e1",
+    "le-jardin-du-vert-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.duvert.roof-bread.v2",
+  "priority": 85,
+  "minZoom": 14.8,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "le-jardin-du-vert-e1",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/life/meiten/restaurants/le-jardin-du-vert/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄公式(沿線名店)ページ: 住所・電話・8:00-18:00・月曜休・2階に約15席。ページに日付の記載なし",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "le-jardin-du-vert-e2",
+   "sourceType": "official",
+   "url": "https://verdure.co.jp/shop_concept/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "運営元が2007年にブーランジェリー「ル・ジャルダン・デュ・ヴェール」開店と記載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "le-jardin-du-vert-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577868282",
+   "sourceRecordId": "osm:n7577868282",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置。OSM名はル・ジャルダン・デュ・ベール(表記ゆれ)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "bread_cafe",
+  "sweets"
+ ]
+}

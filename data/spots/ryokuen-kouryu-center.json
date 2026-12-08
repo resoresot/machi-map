@@ -1,0 +1,250 @@
+{
+ "spot": {
+  "id": "ryokuen-kouryu-center",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園地域交流センター",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんちいきこうりゅうせんたー",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.526642,
+    35.439457
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-pos"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "gsi-address-search:横浜市泉区緑園4-6-1 → 緑園四丁目6番 (街区単位の目安)"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-6-1 2階",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-813-2620",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "http://www.ryokuen-kouryucenter.jp/",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "9:00〜21:00",
+    "closed": "月曜、年末年始、お盆時期"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "地域の集会・軽運動の施設",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "地域の交流施設",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "フェリス女学院大学と消防署の間にある建物の2階です。ホールや会議室、調理室があり、緑園周辺の5人以上の登録グループが利用できます。エレベーターは受付に連絡して利用できます。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-kouryu-center-e1",
+    "ryokuen-kouryu-center-e2",
+    "ryokuen-kouryu-center-e3"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "no",
+    "evidenceIds": [
+     "ryokuen-kouryu-center-e3"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "施設公式「利用のしおり」に「当センターに専用の駐車場は有りません。公共交通機関をご利用ください。」"
+   },
+   {
+    "key": "step_free",
+    "value": "conditional",
+    "evidenceIds": [
+     "ryokuen-kouryu-center-e3"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "施設は建物の2階。公式トップに「交流センター入口の階段」の写真。「利用のしおり」に「エレベーターの利用 ご利用のご希望がありましたら、受付へお申し出ください。地下からのご利用の際は、地下「花の生活館入り口」横のインターホンから受付へご連絡下さい。」"
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 15,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "ryokuen-kouryu-center-e1",
+   "sourceType": "official",
+   "url": "http://www.ryokuen-kouryucenter.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "住所・電話・建物2階・入口の階段写真・2026-10-11付お知らせ(営業中の根拠)。https版は証明書エラー",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-kouryu-center-e2",
+   "sourceType": "official",
+   "url": "https://www.sotetsu.co.jp/train/sounyan-burari/ryokuentoshi.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "開館時間9:00-21:00・休館日",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-kouryu-center-e3",
+   "sourceType": "official",
+   "url": "http://www.ryokuen-kouryucenter.jp/rshiori20250801.pdf",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "子連れ設備: 施設公式「利用のしおり」に「当センターに専用の駐車場は有りません。公共交通機関をご利用ください。」",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-kouryu-center-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:横浜市泉区緑園4-6-1 → 緑園四丁目6番 (街区単位の目安)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "public"
+ ]
+}

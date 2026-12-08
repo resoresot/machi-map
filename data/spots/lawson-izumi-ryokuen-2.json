@@ -1,0 +1,197 @@
+{
+ "spot": {
+  "id": "lawson-izumi-ryokuen-2",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ローソン 泉緑園二丁目店",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "kana": "ろーそん いずみりょくえんにちょうめてん",
+  "category": "convenience",
+  "tags": [],
+  "position": {
+   "value": [
+    139.518875,
+    35.438679
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e2"
+   ],
+   "checkedAt": "2026-12-03",
+   "note": "gsi:神奈川県横浜市泉区緑園2-6-6"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-6-6",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://maps.lawsonbank.jp/lbankatm/map/14?shopid=385968&latlon=35.4366456,139.5270133",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": {
+    "text": "24時間営業",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "shortNote": {
+   "value": "駅西側・緑園2丁目のコンビニ",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "緑園2丁目のローソン",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園都市駅から西へ徒歩約5分、緑園二丁目エリアにある24時間営業のコンビニです。駅西側の住宅街からの普段づかいに便利です。",
+   "state": "verified",
+   "evidenceIds": [
+    "lawson-izumi-ryokuen-2-e1"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.convenience.lawson.v2",
+  "priority": 45,
+  "minZoom": 15.6,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-03",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "lawson-izumi-ryokuen-2-e1",
+   "sourceType": "official",
+   "url": "https://maps.lawsonbank.jp/lbankatm/map/14?shopid=385968&latlon=35.4366456,139.5270133",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "ローソン銀行公式ATM検索に泉緑園二丁目店（緑園2-6-6・24時間営業）として掲載",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "lawson-izumi-ryokuen-2-e2",
+   "sourceType": "municipal",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B3%89%E5%8C%BA%E7%B7%91%E5%9C%922-6-6",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "国土地理院住所検索による番地代表座標",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

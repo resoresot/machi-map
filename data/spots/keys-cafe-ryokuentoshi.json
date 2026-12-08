@@ -1,0 +1,202 @@
+{
+ "spot": {
+  "id": "keys-cafe-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "KEY’S CAFÉ 横浜緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "きーずかふぇ",
+  "category": "cafe",
+  "tags": [],
+  "position": {
+   "value": [
+    139.523041,
+    35.439415
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-pos"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "gsi-address-search:横浜市泉区緑園4-1-10 → 緑園四丁目1番 (街区単位の目安)"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-10 XYSTUS 1F",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-392-3525",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.keycoffee.co.jp/store/keyscafe/",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜19:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅前ビル1階のカフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "駅前ビルのカフェ",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "駅東口側のジスタス1階。氷温熟成珈琲をネルドリップで淹れるカフェです。待ち合わせに少し早く着いたときや、駅前の用事の合間にコーヒーでひと息つきたいときに。",
+   "state": "verified",
+   "evidenceIds": [
+    "keys-cafe-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.cafe.v4",
+  "priority": 55,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "keys-cafe-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://www.keycoffee.co.jp/store/keyscafe/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式店舗一覧に現存掲載・住所・電話・10:00-19:00・37席全席禁煙",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "keys-cafe-ryokuentoshi-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:横浜市泉区緑園4-1-10 → 緑園四丁目1番 (街区単位の目安)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "bread_cafe"
+ ]
+}

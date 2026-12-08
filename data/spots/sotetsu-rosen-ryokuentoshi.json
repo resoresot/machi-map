@@ -1,0 +1,293 @@
+{
+ "spot": {
+  "id": "sotetsu-rosen-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "そうてつローゼン 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "そうてつろーぜん",
+  "category": "grocery",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5230019,
+    35.4397991
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e5"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n1030340594"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-2 相鉄ライフ緑園都市",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-813-1471",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://sotetsu-life.com/shops/rt109/",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "8:00〜22:30",
+    "closed": "相鉄ライフ全館休業日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅直結の相鉄ライフのスーパー",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "駅直結のスーパー",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "駅直結の相鉄ライフ緑園都市にあるスーパーです。1階が食品、2階が衣料・家庭用品の売場です。",
+   "state": "verified",
+   "evidenceIds": [
+    "sotetsu-rosen-ryokuentoshi-e1",
+    "sotetsu-rosen-ryokuentoshi-e2",
+    "sotetsu-rosen-ryokuentoshi-e3",
+    "sotetsu-rosen-ryokuentoshi-e4",
+    "sotetsu-rosen-ryokuentoshi-e6"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "conditional",
+    "evidenceIds": [
+     "sotetsu-rosen-ryokuentoshi-e6"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "相鉄ライフ館内の設備。公式フロアガイド1Fの図(fm_rt1.jpg)に化粧室・多目的トイレの表示。売場内のトイレではない"
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "sotetsu-rosen-ryokuentoshi-e3"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "駐車場94台。1,000円以上の買上げで2時間無料"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.grocery.v4",
+  "priority": 60,
+  "minZoom": 15.4,
+  "publishState": "withdrawn",
+  "publishNote": "掲載対象外",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt109/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "1F食品・電話・8:00-22:30",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e2",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt210/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2F衣料・家庭用品",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e3",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/ryokuentoshi/axs_ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "緑園都市駅直結・駐車場94台",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e4",
+   "sourceType": "official",
+   "url": "https://store.family.co.jp/points/18802",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフの所在地 緑園4-1-2",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e5",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/1030340594",
+   "sourceRecordId": "osm:n1030340594",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM名 相鉄ローゼン)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "sotetsu-rosen-ryokuentoshi-e6",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "子連れ設備: 相鉄ライフ館内の設備。公式フロアガイド1Fの図(fm_rt1.jpg)に化粧室・多目的トイレの表示。売場内のトイレではない",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "daily"
+ ]
+}

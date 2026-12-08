@@ -1,0 +1,16 @@
+{
+  "name": "緑園都市のまちマップ",
+  "short_name": "まちマップ",
+  "description": "緑園都市のお店や公園を、かわいいミニチュアの地図で。子どもと行ける場所を見つけて、保存・共有できます。",
+  "lang": "ja",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F1",
+  "theme_color": "#FFF9F1",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

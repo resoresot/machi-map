@@ -1,0 +1,270 @@
+import { test } from '@playwright/test';
+import { expect, mapState, noGeoPrompt, shot, waitMapSettled } from './helpers';
+
+const STATION: [number, number] = [139.5218816, 35.4394435];
+
+test.describe('地図トップ', () => {
+  test('T01 初期表示: 駅中心・ズーム約16・傾き・位置許可を求めない @layout @core', async ({ page }, info) => {
+    await noGeoPrompt(page);
+    await page.goto('/');
+    await waitMapSettled(page);
+    await expect.poll(async () => (await mapState(page)).renderedSpots.length).toBeGreaterThanOrEqual(6);
+    const s = await mapState(page);
+    expect(Math.abs(s.zoom - 16.2)).toBeLessThan(0.25);
+    expect(s.pitch).toBeGreaterThan(40);
+    expect(s.bearing).toBe(0);
+    expect(Math.abs(s.center[0] - STATION[0])).toBeLessThan(0.003);
+    expect(Math.abs(s.center[1] - STATION[1])).toBeLessThan(0.003);
+    expect(await page.evaluate(() => (window as unknown as { __geoCalls: number }).__geoCalls)).toBe(0);
+    // map area ≥ 60% of the viewport, header+chips compact
+    const vp = page.viewportSize()!;
+    const stage = await page.locator('.stage').boundingBox();
+    const top = await page.locator('.top').boundingBox();
+    if (vp.width < 900) {
+      expect(stage!.height / vp.height).toBeGreaterThanOrEqual(0.6);
+      expect(top!.height).toBeLessThanOrEqual(124);
+    }
+    await expect(page.locator('.maplibregl-ctrl-attrib')).toContainText('OpenStreetMap');
+    await shot(page, `T01-initial-${info.project.name}`);
+  });
+
+  test('地図は絵だけを表示し、アイコンから詳細を開ける @core', async ({ page }) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    await expect(page.locator('.bubble, .spot-tag, .area-label, .close-floor')).toHaveCount(0);
+    const station = page.locator('[data-close-spot="ryokuentoshi-station"]');
+    await expect(page.locator('[data-map-spot="ryokuentoshi-station"] img')).toBeVisible();
+    const box = (await station.boundingBox())!;
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    const nearby = page.getByRole('dialog', { name: 'この場所のお店' });
+    if (await nearby.isVisible()) await nearby.getByRole('button', { name: /緑園都市駅 相鉄/ }).click();
+    await expect(page).toHaveURL(/\/s\/ryokuentoshi-station$/);
+    await expect(page.locator('.sheet').getByRole('heading')).toContainText('緑園都市駅');
+  });
+
+  test('店の絵と選択先を保ってクリスマスの飾りを切り替える @core', async ({ page }) => {
+    await page.goto('/?season=normal');
+    await waitMapSettled(page);
+    const pin = page.locator('[data-map-spot="lawson-izumi-ryokuen-4"]');
+    const hygge = page.locator('[data-map-spot="cafe-curry-hygge"] img');
+    await expect(pin.locator('img')).toHaveAttribute('src', /lawson\.books\.v2\.256/);
+    await expect(hygge).toHaveAttribute('src', /hygge\.soup-curry\.v1\.256/);
+    await expect(page.locator('.close-spot-pad')).toHaveCount(0);
+    await expect(page.locator('[data-close-spot="hac-drug-sotetsu-life"],[data-close-spot="sotetsu-rosen-ryokuentoshi"],[data-close-spot="ryokuentoshi-ekimae-post-office"]')).toHaveCount(0);
+    await page.getByRole('button', { name: 'クリスマスモードにする' }).click();
+    await expect(pin.locator('img')).toHaveAttribute('src', /lawson\.books\.v2\.christmas\.256/);
+    await expect(hygge).toHaveAttribute('src', /hygge\.soup-curry\.v1\.christmas\.256/);
+    await expect(page.locator('.shop-xmas-hat')).toHaveCount(0);
+    await expect(page.locator('[data-map-spot="kfc-ryokuentoshi"] img')).toHaveAttribute('src', /kfc\.chicken\.v2\.christmas\.256/);
+    await page.goto('/s/lawson-izumi-ryokuen-4');
+    await expect(page.locator('.media-art img')).toHaveAttribute('src', /lawson\.books\.v2\.christmas\.512/);
+    await expect(page.locator('.sheet').getByRole('heading')).toContainText('泉緑園四丁目店');
+    await page.goto('/');
+    await page.getByRole('button', { name: '通常モードにもどす' }).click();
+    await page.goto('/s/lawson-izumi-ryokuen-4');
+    await expect(page.locator('.media-art img')).toHaveAttribute('src', /lawson\.books\.v2\.512/);
+  });
+
+  test('T05 ズーム・2D/3D切替 @core', async ({ page }) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    await page.getByRole('button', { name: '拡大' }).click();
+    await page.waitForTimeout(600);
+    expect((await mapState(page)).zoom).toBeGreaterThan(16.7);
+    await page.getByRole('button', { name: '真上から見る' }).click();
+    await expect.poll(async () => (await mapState(page)).pitch).toBe(0);
+    await page.getByRole('button', { name: '立体表示にもどす' }).click();
+    await expect.poll(async () => (await mapState(page)).pitch).toBeGreaterThan(40);
+  });
+
+  test('T06 カテゴリ: 絞り込み中が明確・駅は残る・解除できる @core', async ({ page }) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    await page.locator('.chips .chip', { hasText: 'パン' }).click();
+    await expect(page.locator('.chip.is-on')).toHaveText(/パン/);
+    await expect(page.locator('.filter-banner')).toContainText('パン');
+    await page.waitForTimeout(800);
+    const ids = (await mapState(page)).renderedSpots;
+    const rel = await page.evaluate(async () => { const m = await (await fetch('/releases/current.json')).json(); return (await (await fetch('/' + m.snapshotPath)).json()).spots as { id: string; category: string }[]; });
+    for (const id of ids) expect(['bakery', 'station']).toContain(rel.find((s) => s.id === id)!.category);
+    await page.getByRole('navigation', { name: 'カテゴリ' }).getByRole('button', { name: 'すべて' }).click();
+    await expect(page.locator('.filter-banner')).toHaveCount(0);
+  });
+});
+
+test.describe('詳細・保存・共有', () => {
+  test('T07 アイコン→詳細(半開きで選択店が見える)→閉じる @layout @core', async ({ page }, info) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    const picture = page.locator('.map-keyboard-spot:not([data-keyboard-spot="kodomo-shizen-koen"])').first();
+    await expect(picture).toBeAttached();
+    const id = await picture.getAttribute('data-keyboard-spot');
+    await picture.focus();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(new RegExp(`/s/${id}$`));
+    const sheet = page.locator('.sheet');
+    await expect(sheet).toBeVisible();
+    await expect(page.getByRole('link', { name: /ここへ行く/ })).toBeVisible();
+    await page.waitForTimeout(400);
+    await page.waitForFunction(() => !(window as unknown as { __map: { isMoving(): boolean } }).__map.isMoving(), null, { timeout: 20_000 });
+    // the DOM sprite follows the map on the next frames; wait until it sits on its projected anchor (≤4px)
+    const pos = await page.evaluate(async (sid) => { const m = await (await fetch('/releases/current.json')).json(); const r = await (await fetch('/' + m.snapshotPath)).json(); return r.spots.find((x: { id: string }) => x.id === sid).position as [number, number]; }, id);
+    await page.waitForFunction((p) => {
+      const m = (window as unknown as { __map: { project(q: [number, number]): { y: number } } }).__map;
+      const el = document.querySelector('.sel-sprite'); if (!el) return false;
+      const st = document.querySelector('.stage')!.getBoundingClientRect().top;
+      return Math.abs(el.getBoundingClientRect().bottom - (m.project(p).y + st)) < 6;
+    }, pos, { timeout: 10_000 });
+    await page.waitForTimeout(800);
+    const sel = await page.locator('.sel-sprite').boundingBox();
+    const sb = await sheet.boundingBox();
+    const top = await page.locator('.top').boundingBox();
+    if (page.viewportSize()!.width >= 900) expect(sel!.x + sel!.width).toBeLessThan(sb!.x + 4); // side panel
+    else expect(sel!.y + sel!.height).toBeLessThan(sb!.y + 4);                                 // bottom sheet
+    expect(sel!.y).toBeGreaterThan(top!.y + top!.height - 20);
+    await shot(page, `T07-detail-${info.project.name}`);
+    await page.getByRole('button', { name: '閉じる' }).click();
+    await expect(page).toHaveURL(/\/$/);
+  });
+
+  test('深いリンク: /s/:id は詳細を開き、非公開IDは案内を出す @core', async ({ page }) => {
+    await page.goto('/s/patisserie-la-verdure');
+    const title = page.getByRole('heading', { name: 'パティスリー・ラ・ベルデュール' });
+    await expect(title).toBeVisible();
+    await expect(title.getByRole('link')).toHaveAttribute('href', /^https?:/);
+    const more = page.getByRole('button', { name: '詳しく見る' });
+    if (page.viewportSize()!.width < 900) await more.click();
+    await expect(page.locator('.detail').getByText(/^情報確認日 \d{4}\/\d{1,2}\/\d{1,2}$/)).toBeVisible();
+    await expect(page.locator('.detail')).not.toContainText('出典：');
+    const go = await page.getByRole('link', { name: /ここへ行く/ }).getAttribute('href');
+    expect(go).toMatch(/^https:\/\/www\.google\.com\/maps\//);
+    await page.goto('/s/ren-omocha-bunko');
+    const toyLibrary = page.getByRole('heading', { name: 'おもちゃ文庫', exact: true });
+    await expect(toyLibrary).toBeVisible();
+    await expect(toyLibrary.getByRole('link')).toHaveCount(0);
+    if (page.viewportSize()!.width < 900) await page.getByRole('button', { name: '詳しく見る' }).click();
+    await expect(page.locator('.detail').getByText('情報確認日 2026/12/4', { exact: true })).toBeVisible();
+    await expect(page.locator('.detail')).not.toContainText('出典：');
+    await page.goto('/s/no-such-spot');
+    await expect(page.getByRole('heading', { name: /表示できません/ })).toBeVisible();
+  });
+
+  test('T07 情報の欠損: 未確認の設備は表示せず、なしとも書かない @core', async ({ page }) => {
+    await page.goto('/s/keys-cafe-ryokuentoshi');
+    const d = page.locator('.detail');
+    await expect(d).toBeVisible();
+    await expect(d.getByText(/ベビーカー/)).toHaveCount(0);
+    await expect(d).not.toContainText('ベビーカー：なし');
+  });
+
+  test('T08 お気に入り: 保存→再読込→一覧→解除 @core', async ({ page }) => {
+    await page.goto('/s/le-jardin-du-vert');
+    await page.getByRole('button', { name: 'お気に入りに保存' }).click();
+    await expect(page.locator('.toast')).toContainText('保存しました');
+    await page.reload();
+    await page.getByRole('button', { name: 'お気に入り' }).last().click();
+    await expect(page.locator('.page-favorites')).toContainText('ル・ジャルダン');
+    const stored = await page.evaluate(() => localStorage.getItem('ryokuen:favorites:v1'));
+    expect(JSON.parse(stored!)).toEqual({ ids: ['le-jardin-du-vert'], version: 1 });
+    await page.getByRole('button', { name: /お気に入りから外す/ }).click();
+    await expect(page.locator('.page-favorites')).toContainText('まだ保存したスポットはありません');
+  });
+
+  test('T08 ストレージ不可でもセッション内で保存できる', async ({ page }) => {
+    await page.addInitScript(() => { Storage.prototype.setItem = () => { throw new DOMException('quota', 'QuotaExceededError'); }; });
+    await page.goto('/s/le-jardin-du-vert');
+    await page.getByRole('button', { name: 'お気に入りに保存' }).click();
+    await expect(page.locator('.toast')).toContainText('閉じるまで保存');
+  });
+
+  test('T10 共有: OSシェアが無いときはコピー。URLに位置もお気に入りも入らない @core', async ({ page, context, browserName }) => {
+    test.skip(browserName === 'webkit', 'clipboard permissions are chromium-only in Playwright');
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.addInitScript(() => { Object.defineProperty(navigator, 'share', { value: undefined }); });
+    await page.goto('/s/shiki-no-michi');
+    await page.getByRole('button', { name: '共有' }).click();
+    await expect(page.locator('.toast')).toContainText('コピー');
+    const text = await page.evaluate(() => navigator.clipboard.readText());
+    expect(text).toMatch(/\/s\/shiki-no-michi$/);
+    expect(text).not.toMatch(/35\.4|139\.5|favorites/);
+  });
+});
+
+test.describe('特集・検索・情報', () => {
+  test('T09 特集一覧から絶景スポットの4場面を読んで共有する @layout @core', async ({ page, context, browserName }) => {
+    if (browserName === 'chromium') await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.addInitScript(() => { Object.defineProperty(navigator, 'share', { value: undefined }); });
+    await page.goto('/features');
+    await expect(page.locator('.feature-card')).toHaveCount(4);
+    await page.getByRole('button', { name: /絶景スポット/ }).click();
+    await expect(page).toHaveURL(/\/f\/scenic-spots$/);
+    const article = page.getByRole('article', { name: '絶景スポット' });
+    await expect(article.getByRole('heading', { level: 2 })).toHaveText([
+      '電車広場（三角広場）', '緑園稲荷谷公園南の並木道', '四季の径（北の入口）', '緑園東田谷公園',
+    ]);
+    await expect(article).toContainText('遊水池側');
+    await expect(article).toContainText('丸太階段');
+    await expect(article.getByRole('button', { name: '地図で見る' })).toHaveCount(0);
+    await expect(article.locator('.spot-row')).toHaveCount(0);
+    expect(await article.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
+    const last = article.getByRole('heading', { name: '緑園東田谷公園' });
+    await last.scrollIntoViewIfNeeded();
+    await expect(last).toBeInViewport({ ratio: 1 });
+    if (browserName === 'chromium') {
+      await article.getByRole('button', { name: '共有' }).click();
+      expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/\/f\/scenic-spots$/);
+    }
+    await page.reload();
+    await expect(article).toBeVisible();
+  });
+
+  test('他の特集は地図でも見られる @layout @core', async ({ page }) => {
+    await page.goto('/f/oyatsu');
+    await page.getByRole('button', { name: '地図で見る' }).click();
+    await expect(page).toHaveURL(/\?feature=oyatsu$/);
+    await expect(page.locator('.filter-banner')).toContainText('特集');
+    await page.getByRole('button', { name: '絞り込み結果を一覧で見る' }).click();
+    await expect(page).toHaveURL(/\/f\/oyatsu$/);
+  });
+
+  test('T06 検索: 読み・カテゴリで見つかり、0件を案内 @core', async ({ page }) => {
+    await page.goto('/list');
+    const box = page.getByRole('searchbox');
+    await box.fill('ぱん');
+    await expect(page.locator('.spot-row').first()).toBeVisible();
+    await expect(page.locator('.spot-list')).toContainText('ル・ジャルダン');
+    await box.fill('zzzzzz');
+    await expect(page.locator('.page-list')).toContainText('見つかりませんでした');
+    await page.getByRole('button', { name: '条件をクリア' }).click();
+    await expect(page.locator('.spot-row').first()).toBeVisible();
+  });
+
+  test('about: 出典・プライバシー・訂正導線 @core', async ({ page }) => {
+    await page.goto('/about');
+    await expect(page.locator('.page-about')).toContainText('OpenStreetMap');
+    await expect(page.locator('.page-about')).toContainText('現在地');
+    await page.getByRole('button', { name: '訂正・掲載のご連絡' }).click();
+    await expect(page.getByRole('heading', { name: '訂正・掲載のご連絡' })).toBeVisible();
+  });
+});
+
+test.describe('失敗時', () => {
+  test.use({ serviceWorkers: 'block' });
+  test('T11 地図タイルが取れない → 一覧で続けられる', async ({ page }) => {
+    await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
+    await page.goto('/');
+    await expect(page.locator('.map-fallback')).toBeVisible({ timeout: 30_000 });
+    await page.getByRole('button', { name: /一覧で見る/ }).click();
+    await expect(page.locator('.spot-row').first()).toBeVisible();
+  });
+  test('T11 公開データが取れない → 再試行画面。前回の版があればそれを明示して使う', async ({ page }) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    await page.route('**/releases/**', (r) => r.abort());
+    await page.reload();
+    await expect(page.locator('.stale-banner')).toContainText('前回読み込んだ情報');
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    await expect(page.getByRole('button', { name: 'もう一度読み込む' })).toBeVisible();
+  });
+});

@@ -1,0 +1,179 @@
+{
+ "spot": {
+  "id": "augusta-milk-farm",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "オーガスタミルクファーム",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "おーがすたみるくふぁーむ",
+  "category": "cafe",
+  "tags": [],
+  "position": {
+   "value": [
+    139.502873,
+    35.44031
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "横浜市『瀬谷の逸品』公式店舗地図の位置。"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市瀬谷区阿久和南3-11-11",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner",
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "牧場併設店舗の来店用住所。相澤良牧場の会社案内では3-11-4。"
+  },
+  "phone": {
+   "value": "045-489-6211",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner",
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "http://www.augustamilkfarm.jp/index.html",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": {
+    "text": "10:30〜16:00",
+    "closed": "1月〜3月中旬の月曜、年末年始"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner",
+    "augusta-milk-farm-city-hours"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner",
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "牧場の牛乳で作るソフトジェラート",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "牧場ソフト",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-city"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "相澤良牧場の直営店です。好きな季節のジェラートに、牧場の牛乳で作ったソフトクリームを重ねる「ソフトジェラート」が楽しめます。店の裏手には牛舎があり、おやつと一緒に牛の姿も見られます。",
+   "state": "verified",
+   "evidenceIds": [
+    "augusta-milk-farm-owner",
+    "augusta-milk-farm-city",
+    "augusta-milk-farm-editorial-about"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "augusta-milk-farm-city"
+    ],
+    "checkedAt": "2026-12-05",
+    "note": "瀬谷区案内では15台。"
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.augusta.soft-gelato.v1",
+  "priority": 61,
+  "minZoom": 15.0,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "augusta-milk-farm-owner",
+   "sourceType": "official",
+   "url": "http://www.augustamilkfarm.jp/index.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "来店用住所、電話番号、営業時間、季節休業。交通は店舗のアクセスページに記載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "augusta-milk-farm-city",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/seya/shokai/gaiyo/midokoro/ippin/ippin.html",
+   "sourceRecordId": "1ChuOsSaN6H4gQAkMrrqDu-78iD-PC9c",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "瀬谷区の『瀬谷の逸品』より店舗用住所・商品の案内・駐車場。冒頭からリンクされる公式店舗地図の相澤良牧場（オーガスタ・ミルクファーム）の点を採用。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "augusta-milk-farm-city-hours",
+   "sourceType": "municipal",
+   "url": "https://cgi.city.yokohama.lg.jp/kenkou/kourei/hamatomo/detail.php?no=20030003871",
+   "sourceRecordId": "20030003871",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "横浜市の『濱ともカード』案内。通常営業時間と休店日の補強。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "augusta-milk-farm-editorial-about",
+   "sourceType": "official",
+   "url": "https://augustamilkfarm.jp/about.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "直営店の紹介で季節のジェラートにソフトクリームをのせる提供方法と、店舗裏の牛舎を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

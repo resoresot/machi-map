@@ -1,0 +1,224 @@
+{
+ "spot": {
+  "id": "ryokuen-higashitaya-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "緑園東田谷公園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "りょくえんとうだたにこうえん",
+  "category": "park",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5198183,
+    35.437084
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:w505958545"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園二丁目11",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": "https://blog.sotetsu-re.co.jp/leisure/park/ryokuentoshi-ryokuentodatani-kouen-w023-20210331/",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e3"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "高台から相鉄線も眺められる開放的な公園",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e3"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "tagline": {
+   "value": "高台・相鉄線が見える",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e3"
+   ],
+   "checkedAt": "2026-12-03"
+  },
+  "description": {
+   "value": "緑園都市駅の南、坂を上った高台にある公園です。坂道から相鉄線を眺められます。園内は広場と遊具の場所が分かれ、丸太の階段を上ると平均台のある一角も。春は枝垂れ桜が咲きます。",
+   "state": "verified",
+   "evidenceIds": [
+    "ryokuen-higashitaya-koen-e1",
+    "ryokuen-higashitaya-koen-e3",
+    "ryokuen-higashitaya-koen-editorial-e-hillside"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "ryokuen-higashitaya-koen-e3"
+    ],
+    "checkedAt": "2026-12-03",
+    "note": "すべり台・ブランコ・鉄棒・砂場（クジラやニワトリの石の動物付き）"
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.higashitaya.v2",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "ryokuen-higashitaya-koen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kurashi/machizukuri_kankyo/jimusho/koen/04kouen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "泉区の公園一覧に掲載: 緑園二丁目11・街区公園3,000㎡(2022-06-27更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashitaya-koen-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/505958545",
+   "sourceRecordId": "osm:w505958545",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の面の中心点(入口ではない)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashitaya-koen-e3",
+   "sourceType": "official",
+   "url": "https://blog.sotetsu-re.co.jp/leisure/ryokuentoshi-ryokuentodatani-kouen-w023-20210331/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-03",
+   "checkedAt": "2026-12-03",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄線に乗ろう‼記事「緑園東田谷公園」: 高台の広場と遊具エリア（すべり台・ブランコ・鉄棒・砂場・石の動物）・ベンチ多数",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashitaya-koen-editorial-e-hillside",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/leisure/park/ryokuentoshi-ryokuentodatani-kouen-w023-20210331/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産の現地取材で高台への坂道、相鉄線の眺め、園内の区分と平均台を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

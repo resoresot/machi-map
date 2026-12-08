@@ -1,0 +1,164 @@
+{
+ "spot": {
+  "id": "ramen-yamato-zenbu",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ラーメンショップ ヤマト 善部店",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "らーめんしょっぷやまと ぜんぶてん",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.521651,
+    35.452346
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-position"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "OSMの飲食店ノード位置。"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区善部町108-17",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-366-2832",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://yamato-gr.co.jp/food/zenbu.html",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "conflict",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner",
+    "ramen-yamato-zenbu-visit"
+   ],
+   "checkedAt": "2026-12-05",
+   "note": "公式の旧案内と2026年の取材では閉店時刻が異なるため、来店前に店舗へ確認。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-position",
+    "ramen-yamato-zenbu-visit"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "ラーメンとチャーハンのセット",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "ラーメンと炒飯",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-owner"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "南万騎が原駅西口から徒歩約6分。ラーメンとチャーハンを一緒に食べたい日に寄れる善部町のラーメン店です。醤油チャーハンは2018年に横浜の「ガチチャーハン！」で銀賞を受けました。",
+   "state": "verified",
+   "evidenceIds": [
+    "ramen-yamato-zenbu-position",
+    "ramen-yamato-zenbu-owner",
+    "ramen-yamato-zenbu-editorial-award"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "shop.food.men.v4",
+  "priority": 58,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "ramen-yamato-zenbu-owner",
+   "sourceType": "official",
+   "url": "https://yamato-gr.co.jp/food/zenbu.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "運営会社の店舗ページで名称・住所・電話・メニューを確認。営業時間は2026年の取材案内と異なる。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ramen-yamato-zenbu-position",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7574575464",
+   "sourceRecordId": "n7574575464",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL",
+   "evidenceNote": "data/raw/osm/osm_20261201.jsonの飲食店ノード。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ramen-yamato-zenbu-visit",
+   "sourceType": "other",
+   "url": "https://www.youtube.com/watch?v=X3cbnKoQsio",
+   "sourceRecordId": "X3cbnKoQsio",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "公開情報から事実を確認（写真・文章は転載しない）",
+   "evidenceNote": "2026年3月公開の現地取材。営業する店舗と公式の旧ページと異なる閉店時刻を確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ramen-yamato-zenbu-editorial-award",
+   "sourceType": "other",
+   "url": "https://www.townnews.co.jp/0105/2018/10/04/451063.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2018年の善部店の醤油チャーハンの銀賞受賞を報道で確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "spot": {
+  "id": "a-cafe-ryokuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "A.cafe（エードットカフェ）",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1",
+    "a-cafe-ryokuen-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "kana": "えーどっとかふぇ",
+  "category": "cafe",
+  "tags": [
+   "cake"
+  ],
+  "position": {
+   "value": [
+    139.524155,
+    35.438908
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-pos"
+   ],
+   "checkedAt": "2026-12-02",
+   "note": "gsi-address-search:緑園1-2-1"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園1-2-1 オーシャンヒルズ緑園101",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1",
+    "a-cafe-ryokuen-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "phone": {
+   "value": "045-392-6075",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "officialUrl": {
+   "value": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/kauaji/ajiwau/tenpo/yts223.html",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "hours": {
+   "value": {
+    "text": "11:00〜22:00（変更の場合あり）",
+    "closed": "月曜日（祝日の場合は営業）"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1",
+    "a-cafe-ryokuen-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "shortNote": {
+   "value": "地元フルーツのケーキと珈琲",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1",
+    "a-cafe-ryokuen-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "tagline": {
+   "value": "カフェ＆ケーキ",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "description": {
+   "value": "サイフォンで淹れたコーヒーと、地元の果物を使う手作りスイーツが楽しめます。緑園都市駅の東口側で、散歩や用事の合間にひと休みしたい日に。ベビーカーのまま入れます。",
+   "state": "verified",
+   "evidenceIds": [
+    "a-cafe-ryokuen-e1",
+    "a-cafe-ryokuen-e2",
+    "a-cafe-ryokuen-editorial-food"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "yes",
+    "evidenceIds": [
+     "a-cafe-ryokuen-e2"
+    ],
+    "checkedAt": "2026-12-02",
+    "note": "ベビーカーのまま入店可（横浜市パマトコ掲載）"
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.cafe.v4",
+  "priority": 73,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-02",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "a-cafe-ryokuen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/kauaji/ajiwau/tenpo/yts223.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市「よこはま地産地消サポート店」公式ページで住所・電話・営業時間・定休日・特徴を確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "a-cafe-ryokuen-e2",
+   "sourceType": "municipal",
+   "url": "https://pamatoco.city.yokohama.lg.jp/ctz/facility/a08J4000000uHztIAE/acafe",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市子育て応援サイト「パマトコ」でベビーカーのまま入店可を確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "a-cafe-ryokuen-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:神奈川県横浜市泉区緑園1-2-1 → 緑園一丁目2番 (街区単位の目安)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "a-cafe-ryokuen-editorial-food",
+   "sourceType": "official",
+   "url": "https://izumikurashi.city.yokohama.lg.jp/article/a-cafe/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市泉区の取材でサイフォン式のコーヒー、地元農家の果物、手作りスイーツを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

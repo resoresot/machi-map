@@ -1,0 +1,12 @@
+[out:json][timeout:90];
+(
+  nwr["shop"](35.4255,139.505,35.4535,139.539);
+  nwr["amenity"~"^(cafe|restaurant|fast_food|ice_cream|library|toilets|pharmacy|community_centre|post_office|bank|kindergarten|townhall|clinic)$"](35.4255,139.505,35.4535,139.539);
+  nwr["leisure"~"^(park|playground|garden|sports_centre|pitch)$"](35.4255,139.505,35.4535,139.539);
+  nwr["railway"~"^(station|halt)$"](35.4255,139.505,35.4535,139.539);
+  nwr["public_transport"="station"](35.4255,139.505,35.4535,139.539);
+  nwr["railway"="subway_entrance"](35.4255,139.505,35.4535,139.539);
+  nwr["highway"~"^(footway|pedestrian|path)$"]["name"](35.4255,139.505,35.4535,139.539);
+  nwr["tourism"](35.4255,139.505,35.4535,139.539);
+);
+out center tags;

@@ -1,0 +1,205 @@
+{
+ "spot": {
+  "id": "mcdonalds-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "マクドナルド 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5264275,
+    35.4461939
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n12417958592"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園7-1-4",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-435-5113",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://map.mcdonalds.co.jp/map/14761",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "店内・ドライブスルー 7:00〜23:00",
+    "closed": "年中無休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "ドライブスルーのある店舗",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "ドライブスルーあり",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "ドライブスルーも利用できるハンバーガー店です。115席の広い客席と22台分の駐車場があり、車でも家族連れで立ち寄りやすいお店です。",
+   "state": "verified",
+   "evidenceIds": [
+    "mcdonalds-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "mcdonalds-ryokuentoshi-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "駐車場22台"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.snack.v4",
+  "priority": 55,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-03"
+ },
+ "evidence": [
+  {
+   "id": "mcdonalds-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://map.mcdonalds.co.jp/map/14761",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・営業時間・115席・駐車場22台・プレイプレイス",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "mcdonalds-ryokuentoshi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/12417958592",
+   "sourceRecordId": "osm:n12417958592",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSMに住所なし、名称とブランドで照合)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "family_meal"
+ ]
+}

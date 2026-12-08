@@ -1,0 +1,18 @@
+{
+  // Public worker configuration for machi-aruki. Replace name & database_id for your own town.
+  // Local: `npm run dev:worker`.
+  "name": "ryokuen-machi-map",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "../../apps/web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/s/*", "/f/*", "/releases/*", "/", "/list", "/parenting", "/features", "/favorites", "/about", "/report"]
+  },
+  "d1_databases": [
+    { "binding": "REPORTS_DB", "database_name": "ryokuen-machi-map-reports", "database_id": "<YOUR_D1_DATABASE_ID>", "migrations_dir": "../../migrations" }
+  ],
+  "vars": { "SITE_ORIGIN": "" },
+  "observability": { "enabled": false }
+}

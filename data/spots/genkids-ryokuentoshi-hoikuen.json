@@ -1,0 +1,145 @@
+{
+ "spot": {
+  "id": "genkids-ryokuentoshi-hoikuen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "GENKIDS緑園都市保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "kana": "げんきっずりょくえんとしほいくえん",
+  "category": "public",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5207025,
+    35.4390571
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e3"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-1-3 プラード2階",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "phone": {
+   "value": "045-814-5495",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "officialUrl": {
+   "value": "https://list.nihonhoiku.co.jp/nursery/detail/ryokuentoshi/",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "shortNote": {
+   "value": "園庭開放は要予約",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "tagline": {
+   "value": "保育園",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "description": {
+   "value": "緑園都市駅西口側のプラード2階にある認可保育園です。地域の親子向けに予約制の園庭開放や育児講座があり、一時保育も行っています。",
+   "state": "verified",
+   "evidenceIds": [
+    "genkids-ryokuentoshi-hoikuen-e1",
+    "genkids-ryokuentoshi-hoikuen-e2"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [],
+  "assets": [],
+  "mapAssetId": "public.facility.v4",
+  "priority": 30,
+  "minZoom": 16.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "genkids-ryokuentoshi-hoikuen-e1",
+   "sourceType": "official",
+   "url": "https://list.nihonhoiku.co.jp/nursery/detail/ryokuentoshi/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園名・住所・所在階・電話",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "genkids-ryokuentoshi-hoikuen-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/izumi/kosodate_kyoiku/hoiku/hoikujo/ninka/genkidsryokuen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "認可保育所の種別と園庭開放（要予約）の案内",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "genkids-ryokuentoshi-hoikuen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577910927",
+   "sourceRecordId": "osm:n7577910927",
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "GENKIDS緑園都市の入居建物の位置（osm_20261201.json）",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

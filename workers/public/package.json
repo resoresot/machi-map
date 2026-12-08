@@ -1,0 +1,15 @@
+{
+  "name": "@machi/worker-public",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787 --ip 127.0.0.1",
+    "db:migrate:local": "wrangler d1 migrations apply REPORTS_DB --local",
+    "db:migrate:remote": "wrangler d1 migrations apply REPORTS_DB --remote",
+    "reports:pull:local": "wrangler d1 execute REPORTS_DB --local --command \"SELECT id, spot_id, kind, message, state, received_at FROM reports ORDER BY received_at DESC LIMIT 100\""
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "wrangler": "^4.170.0"
+  }
+}

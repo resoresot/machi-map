@@ -1,0 +1,237 @@
+{
+ "spot": {
+  "id": "duemani",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "Duemani（ドゥエ マーニ）",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1",
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "kana": "どぅえまーに",
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.519836,
+    35.437763
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-pos"
+   ],
+   "checkedAt": "2026-12-02",
+   "note": "gsi-address-search:緑園2-9-1"
+  },
+  "positionPrecision": "approx",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園2-9-1",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "phone": {
+   "value": "045-813-8022",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "officialUrl": {
+   "value": "https://www.duemani.jp/",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "hours": {
+   "value": {
+    "text": "ランチ 11:30〜14:00(閉店14:30)、ディナー 18:00〜20:00(閉店22:00)",
+    "closed": "不定休"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1",
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "shortNote": {
+   "value": "駅西口すぐのイタリア料理店",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1",
+    "duemani-e2"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "tagline": {
+   "value": "イタリア料理",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1"
+   ],
+   "checkedAt": "2026-12-02"
+  },
+  "description": {
+   "value": "駅西口から坂を上った、赤い扉のイタリア料理店です。自家製パンやパスタのコースがあり、家族のお祝いにはメッセージプレートも頼めます。子ども用いすがあり、敷地内の駐車場2台は予約できます。",
+   "state": "verified",
+   "evidenceIds": [
+    "duemani-e1",
+    "duemani-e2",
+    "duemani-editorial-menu"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "yes",
+    "evidenceIds": [
+     "duemani-e2"
+    ],
+    "checkedAt": "2026-12-02",
+    "note": "お子様イス3脚あり（公式マップ・詳細ページ記載）"
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "duemani-e2"
+    ],
+    "checkedAt": "2026-12-02",
+    "note": "敷地内2台・予約可（公式記載）"
+   },
+   {
+    "key": "step_free",
+    "value": "yes",
+    "evidenceIds": [
+     "duemani-e2"
+    ],
+    "checkedAt": "2026-12-02",
+    "note": "店内バリアフリー（公式記載）"
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.duemani.v1",
+  "priority": 74,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-02",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "duemani-e1",
+   "sourceType": "official",
+   "url": "https://www.duemani.jp/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式サイトトップページで店名・営業中・概要を確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "duemani-e2",
+   "sourceType": "official",
+   "url": "https://www.duemani.jp/map.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式マップ・詳細ページで住所・電話・営業時間・不定休・駐車場2台・バリアフリー・お子様イス3脚を確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "duemani-pos",
+   "sourceType": "other",
+   "url": "https://msearch.gsi.go.jp/address-search/AddressSearch",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-02",
+   "checkedAt": "2026-12-02",
+   "license": "国土地理院 住所検索API(位置の目安として利用)",
+   "evidenceNote": "gsi-address-search:神奈川県横浜市泉区緑園2-9-1 → 緑園二丁目9番 (街区単位の目安)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "duemani-editorial-menu",
+   "sourceType": "official",
+   "url": "https://www.duemani.jp/menu.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公式メニューで自家製パン、パスタのコース、お祝い用メッセージプレートを確認。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+  "keys-cafe-ryokuentoshi": {
+    "building": "XYSTUS",
+    "floor": 1,
+    "source": "https://www.keycoffee.co.jp/store/keyscafe/",
+    "displayAnchor": {
+      "position": [
+        139.52364,
+        35.439397
+      ],
+      "precision": "approx",
+      "source": "https://arch.hilo-ba.com/buildings/jisutasu-sotetsu-hatakeryokuen-toshi-kyodo-building",
+      "note": "店舗外観と建物の東側区画を対応付けた目安"
+    }
+  },
+  "ryokuentoshi-ekimae-post-office": {
+    "building": "XYSTUS",
+    "floor": 1,
+    "source": "https://blog.sotetsu-re.co.jp/gourmet/yokohama-izumi-mitocha-w026-20210715/"
+  },
+  "mitocha-ryokuentoshi": {
+    "building": "XYSTUS",
+    "floor": 2,
+    "source": "https://blog.sotetsu-re.co.jp/gourmet/yokohama-izumi-mitocha-w026-20210715/"
+  },
+  "pikkoro-hiroba": {
+    "building": "XYSTUS",
+    "floor": 2,
+    "source": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kosodateshien/asobiba/tsudoi/izumi/piccoro.html",
+    "displayAnchor": {
+      "position": [
+        139.5234,
+        35.439324
+      ],
+      "precision": "approx",
+      "source": "https://www.pikkoro-hiroba.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+      "note": "郵便局と同じ棟の2階入口側の目安"
+    }
+  },
+  "ryokuen-kouryu-center": {
+    "building": "緑園地域交流センター",
+    "floor": 2,
+    "source": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/shohiseikatsu/mamoru/20161004084536.files/0035_20181003.pdf#page=32"
+  },
+  "familymart-ryokuentoshi-higashiguchi": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 1,
+    "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/"
+  },
+  "north-plain-farm-ryokuen": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 1,
+    "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+    "displayAnchor": {
+      "position": [
+        139.52287,
+        35.439805
+      ],
+      "precision": "approx",
+      "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+      "note": "1階案内図の駅寄りの区画"
+    }
+  },
+  "sotetsu-rosen-ryokuentoshi": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 1,
+    "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+    "displayAnchor": {
+      "position": [
+        139.523145,
+        35.439909
+      ],
+      "precision": "approx",
+      "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+      "note": "1階案内図の東側売場"
+    }
+  },
+  "anella-cafe-ryokuentoshi": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 1,
+    "source": "https://sotetsu-life.com/shops/rt105/",
+    "displayAnchor": {
+      "position": [
+        139.522845,
+        35.439944
+      ],
+      "precision": "approx",
+      "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+      "note": "1階案内図の北西側区画"
+    }
+  },
+  "hac-drug-sotetsu-life": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 2,
+    "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+    "displayAnchor": {
+      "position": [
+        139.523075,
+        35.439778
+      ],
+      "precision": "approx",
+      "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+      "note": "2階案内図の中央南寄りの区画"
+    }
+  },
+  "watts-with-ryokuentoshi": {
+    "building": "相鉄ライフ緑園都市",
+    "floor": 2,
+    "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+    "displayAnchor": {
+      "position": [
+        139.522992,
+        35.439906
+      ],
+      "precision": "approx",
+      "source": "https://sotetsu-life.com/ryokuentoshi/floor_ryokuentoshi/",
+      "note": "2階案内図の西側区画"
+    }
+  },
+  "lawson-izumi-ryokuen-4": {
+    "building": "緑園アーバンプラザ",
+    "floor": 1,
+    "source": "https://www.lawson.co.jp/company/news/detail/1528842_2504.html"
+  },
+  "bamiyan-ryokuentoshi": {
+    "building": "緑園アーバンプラザ",
+    "floor": 2,
+    "source": "https://store-info.skylark.co.jp/skylark/map/172958/"
+  },
+  "ootoya-yokohama-ryokuentoshi": {
+    "building": "緑園アーバンプラザ",
+    "floor": 2,
+    "source": "https://store.ootoya.com/detail/114742/",
+    "displayAnchor": {
+      "position": [
+        139.5236303,
+        35.4399458
+      ],
+      "precision": "approx",
+      "source": "https://store.ootoya.com/detail/114742/",
+      "note": "緑園アーバンプラザ2階（公式サイト・現地確認）"
+    }
+  },
+  "hearth-brown-minamimakigahara": {
+    "building": "南まきが原ライフ",
+    "floor": 1,
+    "source": "https://sotetsu-life.com/minamimakigahara/floor_minamimakigahara/"
+  },
+  "piglet4-bakery": {
+    "building": "八番館ビル",
+    "floor": 1,
+    "source": "https://www.piglet.or.jp/company/"
+  }
+}

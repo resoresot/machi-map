@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>配置エディタ｜緑園都市のまちマップ</title>
+  <link rel="stylesheet" href="/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="/icon-editor.css">
+  <script type="module" src="/icon-editor-ui.mjs"></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div>
+        <p>緑園都市のまちマップ</p>
+        <h1>配置エディタ</h1>
+      </div>
+      <div class="header-tools">
+        <div class="mode-tabs" role="tablist" aria-label="編集モード">
+          <button type="button" id="tab-icons" role="tab" aria-selected="true" class="mode-tab is-active">アイコン配置</button>
+          <button type="button" id="tab-trees" role="tab" aria-selected="false" class="mode-tab">街路樹調整</button>
+        </div>
+        <div class="aerial-bar" aria-label="航空写真オーバーレイ">
+          <label class="aerial-toggle">
+            <input type="checkbox" id="aerial-toggle">
+            <span>航空写真を重ねる</span>
+          </label>
+          <input type="range" id="aerial-opacity" min="15" max="100" value="65" aria-label="航空写真の不透明度" disabled>
+          <span id="aerial-opacity-label" class="aerial-pct">65%</span>
+        </div>
+      </div>
+    </header>
+    <div class="workspace">
+      <section id="panel-icons" class="search" aria-labelledby="search-label">
+        <label id="search-label" for="search">公開中のスポット</label>
+        <input id="search" type="search" placeholder="名前・よみがなで検索" autocomplete="off" disabled>
+        <p id="search-summary" class="hint" aria-live="polite">公開中のスポットを読み込み中…</p>
+        <div id="results" class="results" aria-label="スポットの検索結果"></div>
+      </section>
+
+      <section id="panel-trees" class="search" aria-labelledby="trees-label" hidden>
+        <label id="trees-label" for="tree-dataset">街路樹データ</label>
+        <select id="tree-dataset" class="tree-select"></select>
+        <p id="tree-summary" class="hint" aria-live="polite">街路樹を読み込み中…</p>
+        <div class="tree-jumps" aria-label="エリア移動">
+          <span class="jump-label">よく使う場所へ移動</span>
+          <div class="jump-buttons">
+            <button type="button" class="secondary jump-btn" data-jump="139.5267,35.4400,19.2">苗場保育園前</button>
+            <button type="button" class="secondary jump-btn" data-jump="139.5245,35.4398,18.2">緑園都市駅前</button>
+            <button type="button" class="secondary jump-btn" data-jump="139.5225,35.4363,18.5">稲荷谷の並木道</button>
+            <button type="button" class="secondary jump-btn" data-jump="139.5233,35.4435,18.2">四季の径</button>
+          </div>
+        </div>
+        <div class="tree-help hint">
+          <strong>操作方法：</strong><br>
+          1. 航空写真をONにして実際の木の位置を確認<br>
+          2. 緑の丸（街路樹）をタップして選択<br>
+          3. 移動先の地図をタップ（または「地図の中央に置く」）で即保存
+        </div>
+      </section>
+
+      <section class="placement" aria-label="位置調整">
+        <div class="map-area">
+          <div id="map" aria-label="配置用の地図"></div>
+          <span class="map-center" aria-hidden="true"></span>
+          <button type="button" id="place-center" class="secondary place-center" hidden>地図の中央に置く</button>
+        </div>
+        <div id="controls-icons" class="controls">
+          <div class="selection">
+            <h2 id="spot-name">スポットを選んでください</h2>
+            <p id="position-note" class="hint">選んだスポットの近くに地図が移動します。</p>
+          </div>
+          <fieldset id="levels" disabled>
+            <legend>高さ</legend>
+            <label><input type="radio" name="level" value="0" checked><span>地盤高</span></label>
+            <label><input type="radio" name="level" value="2"><span>2階</span></label>
+            <label><input type="radio" name="level" value="3"><span>3階</span></label>
+          </fieldset>
+          <div class="actions">
+            <button type="button" id="publish" class="primary" disabled>本番に反映</button>
+            <button type="button" id="reset" class="secondary" hidden>標準配置に戻す</button>
+            <button type="button" id="reload" class="secondary" hidden>公開済みの位置を読み直す</button>
+            <a id="open-public" hidden target="_blank" rel="noopener noreferrer">本番の地図で見る</a>
+          </div>
+          <p id="status" role="status" hidden></p>
+        </div>
+
+        <div id="controls-trees" class="controls controls-trees" hidden>
+          <div class="selection">
+            <h2 id="tree-title">街路樹をタップして選択</h2>
+            <p id="tree-note" class="hint">黄色の枠は保育園の園庭です。航空写真と重ねて調整できます。</p>
+          </div>
+          <div class="actions">
+            <button type="button" id="tree-add-mode" class="secondary">＋ 新しい木を追加</button>
+            <button type="button" id="tree-delete" class="secondary danger" disabled>選択した木を削除</button>
+          </div>
+          <p id="tree-status" role="status" hidden></p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

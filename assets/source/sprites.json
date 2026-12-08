@@ -1,0 +1,962 @@
+[
+ {
+  "id": "shop.cake.v2",
+  "subject": "a small baked-goods & sweets shop. Cream walls, mint-green and white striped awning, a big round cookie and a macaron decoration on the roof, a window with jars of cookies and boxed baked sweets."
+ },
+ {
+  "id": "shop.bakery.v1",
+  "subject": "a small bakery. Warm wooden and cream walls, mustard-yellow and white striped awning, a big golden croissant decoration on the roof, a window with baskets of bread loaves and baguettes, a small bread basket by the door."
+ },
+ {
+  "id": "shop.bakery.v2",
+  "subject": "a small brick bakery with a chimney, terracotta roof, a big round bread loaf decoration on the roof, wooden shelves of bread visible through the window, a wooden bench with a bread basket outside."
+ },
+ {
+  "id": "shop.cafe.v1",
+  "subject": "a small cafe with dark-green and white striped awning, wooden facade, a big coffee cup with latte art decoration on the roof, a tiny terrace with one round table, two chairs and a cream parasol."
+ },
+ {
+  "id": "shop.cafe.v2",
+  "subject": "a cozy wooden cabin-style cafe, warm brown wood walls, sage-green roof, a big steaming mug decoration on the roof, large windows with warm light, a small potted olive tree and a chalkboard stand with no writing."
+ },
+ {
+  "id": "shop.food.wa.v1",
+  "subject": "a small Japanese restaurant: dark grey tiled roof, wooden lattice front, an indigo noren curtain at the entrance WITHOUT any letters, a red paper lantern without letters, a big rice bowl decoration on the roof."
+ },
+ {
+  "id": "shop.food.yo.v1",
+  "subject": "a small family restaurant / Western diner: terracotta roof, cream walls, coral awning, a big plate of spaghetti with a fork decoration on the roof, big friendly windows, flower boxes."
+ },
+ {
+  "id": "shop.food.men.v1",
+  "subject": "a small noodle shop: red-orange roof, cream walls, short red and white curtain WITHOUT letters, a big steaming bowl of noodles decoration on the roof."
+ },
+ {
+  "id": "shop.snack.v1",
+  "subject": "a tiny ice-cream & takeout stand: pastel pink and mint stripes, a big ice cream cone decoration on the roof, a small serving window, a little bench."
+ },
+ {
+  "id": "shop.grocery.v1",
+  "subject": "a neighborhood supermarket, wider low building, light green and cream walls, a big shopping basket with vegetables decoration on the roof, wooden crates of fruits and vegetables outside, two shopping carts. No logo."
+ },
+ {
+  "id": "shop.convenience.v1",
+  "subject": "a small generic convenience store, simple modern box shape, white walls with a pastel sky-blue band (NOT any real brand colors, no logo), glass front with shelves, a rice ball (onigiri) decoration on the roof."
+ },
+ {
+  "id": "shop.pharmacy.v1",
+  "subject": "a small drugstore / pharmacy, white and pale green walls, a soft green plus-cross shaped decoration on the roof, shelves with bottles visible through the glass front."
+ },
+ {
+  "id": "shop.florist.v1",
+  "subject": "a small flower shop, cream walls, lavender awning, many buckets of colorful flowers in front, a big bouquet decoration on the roof, hanging flower baskets."
+ },
+ {
+  "id": "shop.zakka.v1",
+  "subject": "a small gift & lifestyle goods shop, pale blue walls, white trim, a big gift box with a pink ribbon decoration on the roof, a window display with mugs and small goods."
+ },
+ {
+  "id": "public.facility.v1",
+  "subject": "a small community center / public library building, cream walls, blue-grey roof, a stack of colorful books decoration on the roof, a wide entrance with a gentle ramp, a clock above the entrance without numbers."
+ },
+ {
+  "id": "public.toilet.v1",
+  "subject": "a tiny public restroom hut in a park, white and soft green walls, small roof, two doors, a small tree beside it. No signs or pictograms."
+ },
+ {
+  "id": "park.play.v1",
+  "subject": "a single oversized yellow playground slide with a coral-red scalloped roof turret and wooden ladder, no grass base plate, no trees, no people."
+ },
+ {
+  "id": "park.plaza.v1",
+  "subject": "a single oversized warm honey-wood park bench with curved armrests and two tiny pastel pink flower tufts by its legs, no grass base plate, no trees, no people."
+ },
+ {
+  "id": "park.nature.v1",
+  "subject": "a large nature park in a miniature diorama: rolling green hills with forest, a wooden log entrance gate WITHOUT letters, a small pond, a wooden lookout, many trees. No people."
+ },
+ {
+  "id": "walk.path.v1",
+  "subject": "the entrance of a tree-lined pedestrian promenade: a gently curving paved walking path lined with cherry and green trees, low flower beds, a white wooden arch at the entrance WITHOUT letters, a bench. No people."
+ },
+ {
+  "id": "deco.tree.round.v1",
+  "subject": "ONE single round broadleaf tree only (no building), lush green, brown trunk, small grass tuft at the base."
+ },
+ {
+  "id": "deco.tree.tall.v1",
+  "subject": "ONE single tall slender green tree only (no building), like a zelkova, brown trunk, small grass tuft at the base."
+ },
+ {
+  "id": "deco.tree.sakura.v1",
+  "subject": "ONE single cherry blossom tree only (no building), soft pink blossoms, brown trunk, small grass tuft at the base."
+ },
+ {
+  "id": "deco.tree.shrub.v1",
+  "subject": "ONE single small rounded green shrub only (no building), with a few tiny white flowers."
+ },
+ {
+  "id": "deco.tree.xmas.pine.v1",
+  "subject": "Lush vibrant evergreen Christmas pine tree wrapped in warm golden fairy lights, red ribbon, and glowing star"
+ },
+ {
+  "id": "deco.tree.xmas.shrub.v1",
+  "subject": "ONE single small snowy winter evergreen shrub with red holly berries and tiny gold sparkles on a snow-dusted isometric tile base."
+ },
+ {
+  "id": "deco.train.v1",
+  "subject": "a short cute generic commuter train, 2 cars, seen from the same 3/4 angle, soft navy-blue and white body with a thin light-blue stripe, rounded friendly front, NO logos, NO letters, NOT any real railway company's livery, on a tiny piece of track."
+ },
+ {
+  "id": "deco.house.a.v1",
+  "subject": "Small cute Japanese residential house with pastel pink pitched roof"
+ },
+ {
+  "id": "deco.house.b.v1",
+  "subject": "Small cute Japanese residential house with pastel blue-gray pitched roof"
+ },
+ {
+  "id": "deco.house.c.v1",
+  "subject": "Small cute Japanese 2-story residential townhouse with pastel sage roof"
+ },
+ {
+  "id": "deco.mansion.v1",
+  "subject": "Cute mid-rise Japanese condominium apartment building"
+ },
+ {
+  "id": "park.banana.v1",
+  "subject": "a single oversized cute yellow banana-shaped playground slide with wooden play tunnel and ladder, no grass plate, no trees, no people."
+ },
+ {
+  "id": "park.ground.v1",
+  "subject": "a single oversized miniature sandy baseball diamond corner with mint-green backstop fence, cream baseball with red stitching and wooden bat, no trees, no people."
+ },
+ {
+  "id": "park.swing.v1",
+  "subject": "a single oversized cute wooden two-seat playground swing set with coral-red joint caps and seats on gold chains, no grass plate, no trees, no people."
+ },
+ {
+  "id": "park.athletic.v1",
+  "subject": "a single oversized cute wooden forest athletic climbing playground with colorful rock-climbing holds on one side and cream rope net on the other, no grass plate, no trees, no people."
+ },
+ {
+  "id": "landmark.station.xmas.v1",
+  "subject": "Ryokuentoshi Station decorated with warm golden fairy lights, red-ribbon wreath, and glowing Christmas tree"
+ },
+ {
+  "id": "deco.house.xmas.v1",
+  "subject": "Cute Japanese house decorated with warm golden roof fairy lights, red door wreath, glowing amber windows, and mini Christmas tree"
+ },
+ {
+  "id": "deco.mansion.xmas.v1",
+  "subject": "Cute mid-rise Japanese apartment building decorated with warm golden balcony fairy lights, entrance wreath, and mini Christmas tree"
+ },
+ {
+  "id": "shop.cake.xmas.v1",
+  "subject": "Patisserie with giant Japanese strawberry Christmas whole cake and Santa figurine on the roof, golden fairy lights and red wreath"
+ },
+ {
+  "id": "shop.bakery.xmas.v1",
+  "subject": "Bakery with giant croissant and baguette decorated with red ribbon bow, holly, golden fairy lights and door wreath"
+ },
+ {
+  "id": "shop.cafe.xmas.v1",
+  "subject": "Cafe with giant latte cup wearing a red Santa hat, holly leaf, gingerbread cookie, golden fairy lights and wreath"
+ },
+ {
+  "id": "park.play.xmas.v1",
+  "subject": "Yellow playground slide decorated with golden fairy lights along the red roof, Christmas wreath, and red ribbon bow"
+ },
+ {
+  "id": "deco.tree.xmas.hero.v1",
+  "subject": "Majestic storybook Christmas tree landmark with golden star, crimson ribbon garland, warm fairy lights, ornaments, and poinsettia planter ring",
+  "width": 0.9
+ },
+ {
+  "id": "shop.wagashi.v1",
+  "subject": "Traditional Japanese wagashi sweets shop with sage noren curtain and oversized three-color hanami dango, sakura mochi and dorayaki on the roof"
+ },
+ {
+  "id": "shop.beans.v1",
+  "subject": "Single oversized motif of glossy roasted coffee beans overflowing from a craft burlap bean pouch with a wooden scoop (coffee bean roastery, no cup)",
+  "width": 0.82,
+  "fullIcon": true
+ },
+ {
+  "id": "deco.house.a.xmas.v1",
+  "subject": "Pastel-pink-roof Japanese house decorated with warm golden roofline fairy lights, red-bow door wreath, and glowing amber windows"
+ },
+ {
+  "id": "deco.house.b.xmas.v1",
+  "subject": "Pastel blue-gray-roof Japanese house decorated with warm golden roofline fairy lights, red-bow door wreath, and glowing amber windows"
+ },
+ {
+  "id": "deco.house.c.xmas.v1",
+  "subject": "2-story sage-green-roof townhouse decorated with warm golden eaves fairy lights, red-bow door wreath, and glowing amber windows"
+ },
+ {
+  "id": "park.sugodai.v1",
+  "subject": "Ryokuen Sugodai Park iconic red scalloped-roof yellow playhouse with blue table and benches resting on a blue-and-white 12-constellation compass tile disc"
+ },
+ {
+  "id": "park.dome.v1",
+  "subject": "Three smooth hemispherical park jumping mounds from Ryokuen Koyasudani Park: one larger warm terracotta-salmon dome in front flanked by two slightly smaller muted slate-blue domes behind on the left and right"
+ },
+ {
+  "id": "park.hebi.v1",
+  "subject": "Wooden two-seat swing with a wooden snake-pictogram sign standing to its right",
+  "canvasW": 616,
+  "canvasH": 512,
+  "width": 0.94
+ },
+ {
+  "id": "park.sugodai.tall.v1",
+  "subject": "12-constellation compass plaza in front, red-scalloped-roof yellow playhouse behind",
+  "canvasW": 400,
+  "canvasH": 692,
+  "width": 0.94
+ },
+ {
+  "id": "park.kodomo.scene.v1",
+  "subject": "One diorama with a wooden fort and slide, a pond, a barbecue grill with no fire, a wooden lookout, and a cherry hill",
+  "canvasW": 870,
+  "canvasH": 590,
+  "width": 0.94
+ },
+ {
+  "id": "park.banana.curve.v1",
+  "subject": "One yellow banana-shaped playground slide, with the banana fruit's curve forming the slide itself",
+  "canvasW": 640,
+  "canvasH": 480,
+  "width": 0.94
+ },
+ {
+  "id": "park.higashitaya.v1",
+  "subject": "A hilltop weeping cherry and two animal-shaped benches above, with a small train on a track below",
+  "canvasW": 420,
+  "canvasH": 660,
+  "width": 0.94
+ },
+ {
+  "id": "park.kitanoiri.v1",
+  "subject": "An upper flower terrace and a slope leading down to a low toddler slide and a wide-rim sandbox",
+  "canvasW": 430,
+  "canvasH": 680,
+  "width": 0.94
+ },
+ {
+  "id": "park.inaridani.v1",
+  "subject": "A four-seat wooden swing on the left, with a low pond and a small train on the right",
+  "canvasW": 680,
+  "canvasH": 512,
+  "width": 0.94
+ },
+ {
+  "id": "park.tenjin.forest.v1",
+  "subject": "A wooden climbing frame with climbing holds and a rope net, with two round trees beside it",
+  "canvasW": 620,
+  "canvasH": 530,
+  "width": 0.94
+ },
+ {
+  "id": "shop.cafe.v4",
+  "subject": "Warm painted miniature of a steaming ceramic cup with latte art. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.cake.v4",
+  "subject": "Warm painted miniature of a strawberry shortcake with whipped cream. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.bakery.v4",
+  "subject": "Warm painted miniature of a croissant and baguette. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.convenience.v4",
+  "subject": "Warm painted miniature of an onigiri wrapped with a strip of nori. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.food.men.v4",
+  "subject": "Warm painted miniature of a steaming bowl of ramen with chopsticks. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.food.wa.v4",
+  "subject": "Warm painted miniature of a Japanese set meal with rice, miso soup and side dishes. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.food.yo.v4",
+  "subject": "Warm painted miniature of a plate of spaghetti with a fork. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.grocery.v4",
+  "subject": "Warm painted miniature of a small shopping basket full of vegetables. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.pharmacy.v4",
+  "subject": "Warm painted miniature of a green pharmacy cross with a small medicine bottle. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.snack.v4",
+  "subject": "Warm painted miniature of an ice cream cone. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.zakka.v4",
+  "subject": "Warm painted miniature of a gift box tied with a pink ribbon. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "public.facility.v4",
+  "subject": "Warm painted miniature of a stack of colorful books. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "public.post.v4",
+  "subject": "Warm painted miniature of a red Japanese postbox with a white envelope. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.florist.v2",
+  "subject": "Warm painted miniature of a bouquet of colorful flowers. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.wagashi.v2",
+  "subject": "Warm painted miniature of hanami dango, sakura mochi and dorayaki. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.food.soba.v1",
+  "subject": "Warm painted miniature of Japanese flat-cut soba on a serving board with dipping broth and chopsticks. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.cafe.xmas.v2",
+  "subject": "Warm painted miniature of a latte cup with a red Santa hat and a gingerbread cookie. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.cake.xmas.v2",
+  "subject": "Warm painted miniature of a strawberry Christmas cake with a small Santa decoration. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.bakery.xmas.v2",
+  "subject": "Warm painted miniature of a croissant and baguette with a red ribbon and holly. Object only, no building or backdrop.",
+  "fullIcon": true
+ },
+ {
+  "id": "park.inaridani.v2",
+  "subject": "A four-seat wooden swing, a low pond and a small train",
+  "canvasW": 720,
+  "canvasH": 512,
+  "width": 0.94
+ },
+ {
+  "id": "park.higashitaya.v2",
+  "subject": "A weeping cherry and two animal-shaped benches with a small train on a track",
+  "canvasW": 512,
+  "canvasH": 512,
+  "width": 0.94
+ },
+ {
+  "id": "park.kodomo.toride.v1",
+  "subject": "The wooden fort playground and slide at Kodomo Nature Park",
+  "canvasW": 820,
+  "canvasH": 615,
+  "width": 0.94
+ },
+ {
+  "id": "deco.house.a.v2",
+  "subject": "Flat ink line art with solid colors: a white house with a red pitched roof."
+ },
+ {
+  "id": "deco.house.a.xmas.v2",
+  "subject": "Flat ink line art with solid colors: a white house with a red pitched roof, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.house.b.v2",
+  "subject": "Flat ink line art with solid colors: a white house with a blue pitched roof."
+ },
+ {
+  "id": "deco.house.b.xmas.v2",
+  "subject": "Flat ink line art with solid colors: a white house with a blue pitched roof, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.house.c.v2",
+  "subject": "Flat ink line art with solid colors: a white two-story house with a yellow roof."
+ },
+ {
+  "id": "deco.house.c.xmas.v2",
+  "subject": "Flat ink line art with solid colors: a white two-story house with a yellow roof, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.house.brick.v1",
+  "subject": "Flat ink line art with solid colors: a Western brick house with a small turret."
+ },
+ {
+  "id": "deco.house.brick.xmas.v1",
+  "subject": "Flat ink line art with solid colors: a Western brick house with a small turret, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.house.redtile.v1",
+  "subject": "Flat ink line art with solid colors: a white Western house with a red tiled roof and arched windows."
+ },
+ {
+  "id": "deco.house.redtile.xmas.v1",
+  "subject": "Flat ink line art with solid colors: a white Western house with a red tiled roof and arched windows, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.mansion.v2",
+  "subject": "Flat ink line art with solid colors: a white condominium with blue windows and balconies."
+ },
+ {
+  "id": "deco.mansion.xmas.v2",
+  "subject": "Flat ink line art with solid colors: a white condominium with blue windows and balconies, decorated with small warm Christmas lights and a wreath."
+ },
+ {
+  "id": "deco.tree.round.v2",
+  "subject": "Flat ink line art with solid colors: one round broadleaf tree."
+ },
+ {
+  "id": "deco.tree.tall.v2",
+  "subject": "Flat ink line art with solid colors: one tall slender tree."
+ },
+ {
+  "id": "deco.tree.sakura.v2",
+  "subject": "Flat ink line art with solid colors: one cherry blossom tree."
+ },
+ {
+  "id": "deco.tree.shrub.v2",
+  "subject": "Flat ink line art with solid colors: one round low shrub."
+ },
+ {
+  "id": "deco.tree.street.v1",
+  "subject": "Flat ink line art with solid colors: one evenly trimmed street tree with a narrow crown and a visible trunk."
+ },
+ {
+  "id": "deco.tree.xmas.hero.v2",
+  "subject": "Flat ink line art with solid colors: one Christmas tree with simple red ribbons, lights and a golden star.",
+  "width": 0.9
+ },
+ {
+  "id": "deco.sunstage.w1.v1",
+  "subject": "Sun Stage 西の街1番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 480,
+  "canvasH": 464,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.w2.v1",
+  "subject": "Sun Stage 西の街2番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 241,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.w3.v1",
+  "subject": "Sun Stage 西の街3番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 319,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.w4.v1",
+  "subject": "Sun Stage 西の街4番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 257,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.w5.v1",
+  "subject": "Sun Stage 西の街5番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 304,
+  "canvasH": 464,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.w6.v1",
+  "subject": "Sun Stage 西の街6番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 394,
+  "canvasH": 480,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e1.v1",
+  "subject": "Sun Stage 東の街1番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 296,
+  "canvasH": 536,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e2.v1",
+  "subject": "Sun Stage 東の街2番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 431,
+  "canvasH": 488,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e3.v1",
+  "subject": "Sun Stage 東の街3番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 300,
+  "canvasH": 544,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e4.v1",
+  "subject": "Sun Stage 東の街4番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 411,
+  "canvasH": 520,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e5.v1",
+  "subject": "Sun Stage 東の街5番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 416,
+  "canvasH": 496,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e6.v1",
+  "subject": "Sun Stage 東の街6番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 280,
+  "canvasH": 480,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e7.v1",
+  "subject": "Sun Stage 東の街7番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 381,
+  "canvasH": 464,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e8.v1",
+  "subject": "Sun Stage 東の街8番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 313,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e9.v1",
+  "subject": "Sun Stage 東の街9番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 228,
+  "canvasH": 480,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e10.v1",
+  "subject": "Sun Stage 東の街10番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 305,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "deco.sunstage.e11.v1",
+  "subject": "Sun Stage 東の街11番館, a single cream apartment building seen from the south at 52 degrees.",
+  "canvasW": 311,
+  "canvasH": 456,
+  "width": 0.98
+ },
+ {
+  "id": "shop.curry.v1",
+  "subject": "Warm painted miniature of curry and flatbread.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.food.chuka.v1",
+  "subject": "Warm painted miniature of a Chinese meal.",
+  "fullIcon": true
+ },
+ {
+  "id": "public.toys.v1",
+  "subject": "Warm painted miniature of children’s toys.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.cookie.v1",
+  "subject": "Warm painted miniature of cookies.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.bakery.roll.v1",
+  "subject": "Warm painted miniature of bread rolls.",
+  "fullIcon": true
+ },
+ {
+  "id": "park.kodomo.wide.v1",
+  "subject": "Kodomo Nature Park with the wooden fort playground, Oike pond, cherry blossom hill and barbecue area.",
+  "canvasW": 1200,
+  "canvasH": 800,
+  "width": 0.98
+ },
+ {
+  "id": "shop.duemani.v1",
+  "subject": "Duemani red sliding door with a cream frame and a potted olive tree.",
+  "fullIcon": true
+ },
+ {
+  "id": "shop.restaurant-r.v1",
+  "subject": "Restaurant R entrance with a black circular R sign.",
+  "fullIcon": true
+ },
+ {
+  "id": "landmark.station.train.v1",
+  "subject": "Front of a navy Sotetsu train with a short length of rails.",
+  "fullIcon": true
+ },
+ {
+  "id": "deco.house.p01.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 01."
+ },
+ {
+  "id": "deco.house.p01.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 01 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p02.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 02."
+ },
+ {
+  "id": "deco.house.p02.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 02 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p03.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 03."
+ },
+ {
+  "id": "deco.house.p03.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 03 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p04.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 04."
+ },
+ {
+  "id": "deco.house.p04.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 04 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p05.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 05."
+ },
+ {
+  "id": "deco.house.p05.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 05 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p06.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 06."
+ },
+ {
+  "id": "deco.house.p06.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 06 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p07.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 07."
+ },
+ {
+  "id": "deco.house.p07.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 07 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p08.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 08."
+ },
+ {
+  "id": "deco.house.p08.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 08 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p09.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 09."
+ },
+ {
+  "id": "deco.house.p09.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 09 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p10.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 10."
+ },
+ {
+  "id": "deco.house.p10.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 10 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p11.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 11."
+ },
+ {
+  "id": "deco.house.p11.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 11 with Christmas decorations."
+ },
+ {
+  "id": "deco.house.p12.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 12."
+ },
+ {
+  "id": "deco.house.p12.xmas.v1",
+  "subject": "Ink-outline detached house with flat colors, residential pattern 12 with Christmas decorations."
+ },
+ {
+  "id": "deco.retail.life.v1",
+  "subject": "相鉄ライフ緑園都市の建物"
+ },
+ {
+  "id": "deco.retail.plaza.v1",
+  "subject": "緑園アーバンプラザの建物"
+ },
+ {
+  "id": "shop.kfc.chicken.v1",
+  "subject": "赤と白の容器に入った骨付きフライドチキン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.north-plain.soft-coffee.v1",
+  "subject": "牛乳ソフトクリームと深緑のカップのコーヒー",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png",
+  "reference": "https://sotetsu-life.com/shops/rt108/"
+ },
+ {
+  "id": "shop.verdure.chocolate.v1",
+  "subject": "濃い艶の正方形チョコケーキ、立てた薄いチョコとアーモンド",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.cake.v4.png",
+  "reference": "https://shop.cake-cake.net/verdure/select_item.phtml?CATE3_ID=26"
+ },
+ {
+  "id": "shop.hearth.cafe.v1",
+  "subject": "クロワッサンとカップのコーヒー",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.kongari.bread-coffee.v1",
+  "subject": "角食パンと青紫のカップのコーヒー",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.duvert.roof-bread.v1",
+  "subject": "赤茶の急勾配屋根、丸窓、クロワッサンとカレーパン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png",
+  "reference": "https://www.sotetsu.co.jp/life/meiten/restaurants/le-jardin-du-vert/"
+ },
+ {
+  "id": "shop.convenience.seven.v1",
+  "subject": "オレンジ・赤・緑の3色の紙袋とおにぎり",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.convenience.family.v1",
+  "subject": "緑と青の紙包みとチキン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.convenience.lawson.v1",
+  "subject": "青白の縞の袋とクリームロール",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "deco.playground.rail.v1",
+  "subject": "赤と黄色の汽車型遊具。遊具のモチーフを示す絵",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "deco.playground.swing.v1",
+  "subject": "東の街のブランコ。黄橙の梁、白い脚、赤みを帯びた吊り材",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png",
+  "reference": "https://www.homes.co.jp/archive/b-352482/u-1850373/"
+ },
+ {
+  "id": "shop.convenience.seven.v2",
+  "subject": "海苔おにぎりと弁当",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.convenience.family.v2",
+  "subject": "無地の紙に包まれたフライドチキン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.convenience.lawson.v2",
+  "subject": "淡い紫の皿とクリームロール",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png"
+ },
+ {
+  "id": "shop.convenience.lawson.books.v1",
+  "subject": "本とクリームロール",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png",
+  "reference": "https://www.lawson.co.jp/company/news/detail/1528842_2504.html"
+ },
+ {
+  "id": "shop.kfc.chicken.v2",
+  "subject": "無地の皿に載せたフライドチキン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.kfc.chicken.v1.png"
+ },
+ {
+  "id": "shop.convenience.lawson.books.v2",
+  "subject": "ロールケーキを主役に、横に小さな開いた本",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.convenience.lawson.books.v1.png",
+  "reference": "https://www.lawson.co.jp/company/news/detail/1528842_2504.html"
+ },
+ {
+  "id": "shop.verdure.facade-cake.v1",
+  "subject": "ラ・ベルデュールのアーチ形の玄関を大きく描いた黄色い洋館と、横に大きめのチョコレートケーキ",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.duvert.roof-bread.v1.png",
+  "reference": "https://blog.sotetsu-re.co.jp/shopping/sweets/izumiku-patisserie-la-verdure-w008-20200904/"
+ },
+ {
+  "id": "shop.duvert.roof-bread.v2",
+  "subject": "ル・ジャルダン・デュ・ヴェールの急傾斜屋根と丸窓、大きなガラスの玄関、横にクロワッサンと焼きたてのパン",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.duvert.roof-bread.v1.png",
+  "reference": "https://blog.sotetsu-re.co.jp/shopping/bakery/izumiku-le-jardin-du-ver-w014-20201214/"
+ },
+ {
+  "id": "shop.anella.dog-coffee.v1",
+  "subject": "保護犬のふれあいカフェを表す犬と小さなカップ",
+  "fullIcon": true,
+  "sourceTool": "ChatGPT ImageGen",
+  "styleReference": "assets/public/sprites/shop.bakery.v4.png",
+  "reference": "https://wan-time.jp/store/anella-cafe-ryokuentoshi/"
+ },
+ {
+  "id": "shop.anella.dog-cat-coffee.v2",
+  "subject": "地図で顔が分かるように、アプリコット色の犬と灰色のキジトラ猫を並べ、足元に小さなコーヒーカップを添える",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.anella.dog-coffee.v1.png",
+  "reference": "https://wan-time.jp/store/anella-cafe-ryokuentoshi/"
+ },
+ {
+  "id": "shop.food.yakitori.v1",
+  "subject": "青緑色の陶器に盛った焼き鳥とねぎまの二串。串が小さな縮尺でも見える温かい絵本風の地図アイコン",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.food.soba.v1.png",
+  "reference": "https://blog.sotetsu-re.co.jp/shopping/bento/yokohama-ryokuentoshi-torisho-w473-20240326/"
+ },
+ {
+  "id": "shop.hygge.soup-curry.v1",
+  "subject": "HYGGE in Ryokuentoshi: storybook-style vegetable soup curry in a red two-handled casserole, with a small rice side.",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/source/gen/shop.curry.v1/shop.curry.v1.png (style only)",
+  "reference": "https://www.hygge.yokohama/data/about.html"
+ },
+ {
+  "id": "deco.playground.swing-rocker.v2",
+  "subject": "東の街の遊び場、黄橙色の梁と白い脚のブランコ、たわむ黒い座面、隣に青緑色の丸い揺れる遊具",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/deco.playground.swing.v1.png (style only)",
+  "reference": "https://www.homes.co.jp/archive/b-352482/u-1850373/"
+ },
+ {
+  "id": "shop.augusta.soft-gelato.v1",
+  "subject": "瀬谷の牧場直営店のソフトジェラート。透明なカップの下に淡い苺ジェラート、上にミルクソフト。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.north-plain.soft-coffee.v1.png (style only)",
+  "reference": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/nochi/kauaji/ajiwau/tenpo/yts139.html"
+ },
+ {
+  "id": "shop.kyuemontei.kominka-french.v1",
+  "subject": "庭の飛び石・赤い和傘・赤茶の瓦屋根の久右衛門邸と、白皿に盛った里山フレンチと箸。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.verdure.facade-cake.v1.png (style only)",
+  "reference": "https://kyuemon.jp/about/"
+ },
+ {
+  "id": "shop.inohanatei.kominka-washoku.v1",
+  "subject": "灰青の瓦屋根・庭木・開いた赤い野点傘の猪之鼻庭と、黒い器に盛った季節の和のコース料理。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.verdure.facade-cake.v1.png (style only)",
+  "reference": "https://hygge-inohanatei.com/"
+ },
+ {
+  "id": "shop.bosco.pasta.v1",
+  "subject": "南万騎が原のトラットリアのパスタを表す、トマトとバジルを添えたスパゲッティ。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.verdure.facade-cake.v1.png (style only)",
+  "reference": "https://www.sotetsu.co.jp/life/meiten/restaurants/torattoria-bosco/"
+ },
+ {
+  "id": "park.train-lookout.v1",
+  "subject": "四季の径の三角広場。丸い石の花壇と金網の先にある、広場より低い位置の相鉄線と紺色の電車。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/landmark.station.train.v1.png (style only)",
+  "reference": "https://blog.fmyokohama.jp/machikado/2025/03/post-f88d.html"
+ },
+ {
+  "id": "shop.food.bento.v1",
+  "subject": "持ち帰り弁当を表す、梅干しご飯・唐揚げ・玉子焼き・ブロッコリー・プチトマトが入ったお弁当箱とお箸の温かい絵本風地図アイコン。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.food.soba.v1.png (style only)"
+ },
+ {
+  "id": "shop.food.teishoku.v1",
+  "subject": "定食店を表す、木のトレイにのった焼き魚・ご飯・味噌汁・お漬物・お箸の温かい絵本風地図アイコン。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.food.soba.v1.png (style only)"
+ },
+ {
+  "id": "public.pikkoro.v1",
+  "subject": "親と子のつどいの広場を表す、キルトマットの上の積み木・木のおもちゃ電車・開いた絵本の温かい絵本風地図アイコン。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "assets/public/sprites/shop.food.soba.v1.png (style only)"
+ }
+]

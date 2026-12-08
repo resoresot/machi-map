@@ -1,0 +1,37 @@
+{
+ "id": "park-erabi",
+ "regionId": "ryokuentoshi",
+ "kicker": "きょうは どこで遊ぶ？",
+ "title": "公園えらび",
+ "summary": "バナナ遊具やおうち遊具、半円ジャンプ遊具、森のアスレチック、野球もできる大広場、電車が見える高台まで。その日の気分とお子さんの年齢に合わせて公園を選べます。",
+ "spotIds": [
+  "kodomo-shizen-koen",
+  "banana-koen",
+  "ryokuen-sugodai-koen",
+  "shinbashi-tenjin-no-mori-koen",
+  "ryokuen-higashi-koen",
+  "ryokuen-higashitaya-koen",
+  "ryokuen-koyasudani-koen",
+  "ryokuen-inaridani-koen",
+  "ryokuen-shinmeidani-koen"
+ ],
+ "spotNotes": {
+  "kodomo-shizen-koen": "大型遊具「とりでの森」(6〜12歳)・おむつ交換台・駐車場",
+  "banana-koen": "サン・ステージ西の街のバナナ型複合遊具・すべり台",
+  "ryokuen-sugodai-koen": "赤い屋根のおうち型遊具と、12星座タイルの円形広場",
+  "shinbashi-tenjin-no-mori-koen": "林の中のネット＆クライミング遊具・トイレあり",
+  "ryokuen-higashi-koen": "ボール遊びができる広い多目的グラウンド・多目的トイレにおむつ台",
+  "ryokuen-higashitaya-koen": "高台から相鉄線が見える開放的な公園・平均台とすべり台",
+  "ryokuen-koyasudani-koen": "住宅街の中の丘と半円ジャンプ遊具・鬼ごっこ向き",
+  "ryokuen-inaridani-koen": "遊水池そばの低い谷戸にある公園・4連ブランコと大小すべり台",
+  "ryokuen-shinmeidani-koen": "通称「ヘビ公園」・壁打ちできる広い広場と高台の夕焼け"
+ },
+ "assetId": "ui.feature.park.v1",
+ "evidenceIds": [
+  "kodomo-shizen-koen-e1",
+  "kodomo-shizen-koen-e2"
+ ],
+ "checkedAt": "2026-12-01",
+ "publishState": "published",
+ "version": 2
+}

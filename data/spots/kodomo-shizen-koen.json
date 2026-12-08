@@ -1,0 +1,264 @@
+{
+ "spot": {
+  "id": "kodomo-shizen-koen",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "こども自然公園",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": "こどもしぜんこうえん",
+  "category": "park",
+  "tags": [
+   "walk"
+  ],
+  "position": {
+   "value": [
+    139.5347981,
+    35.4507033
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e3"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:w156597519"
+  },
+  "positionPrecision": "area",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区大池町65-1",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-353-1166",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/ko-sizen.html",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "大池と桜山のある大きな公園",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "大型遊具とりでの森",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "大池をぐるりと散歩したり、春は桜山で花見をしたりできる公園です。小学生向けの大型遊具「とりでの森」、入園無料の万騎が原ちびっこ動物園、予約制のバーベキュー広場もあります。",
+   "state": "verified",
+   "evidenceIds": [
+    "kodomo-shizen-koen-e1",
+    "kodomo-shizen-koen-zoo",
+    "kodomo-shizen-koen-bbq"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "conditional",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "園路は周回できるが急な坂道・砂利道あり(ベビーカー可否の明記はない)"
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "no",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "授乳室なしと記載"
+   },
+   {
+    "key": "diaper_change",
+    "value": "yes",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "一般トイレにおむつ交換台あり"
+   },
+   {
+    "key": "toilet",
+    "value": "yes",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "多目的トイレ園内5か所(利用9時〜16時)"
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "大型遊具「とりでの森」(小学生以上6〜12歳向け)、ローラーすべり台"
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "有料駐車場449台(うち車いす用9台はバリアフリー情報に記載)。料金はページに記載なし"
+   },
+   {
+    "key": "step_free",
+    "value": "conditional",
+    "evidenceIds": [
+     "kodomo-shizen-koen-e2"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "園路は未舗装・砂利あり。地形的に急な坂道あり、一部は介助が必要"
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "park.kodomo.wide.v1",
+  "priority": 85,
+  "minZoom": 14.8,
+  "publishState": "published",
+  "version": 3,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "kodomo-shizen-koen-e1",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/ko-sizen.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜市の公園案内。大池・桜山・6〜12歳向けの大型遊具「とりでの森」・バーベキュー広場、所在地・面積・有料駐車場449台・問合せ先を掲載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kodomo-shizen-koen-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/10131.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "多目的トイレ5か所・おむつ交換台・ベビーキープ/ベビーチェア・授乳室なし・急な坂道(2026-10-23更新)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kodomo-shizen-koen-e3",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/156597519",
+   "sourceRecordId": "osm:w156597519",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "公園の面の中心点(入口ではない)。駅から中心まで約1.9km、南端は約1.2km(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kodomo-shizen-koen-zoo",
+   "sourceType": "official",
+   "url": "https://www.hama-midorinokyokai.or.jp/zoo/makigahara/about.php",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "園内にある動物園は入園無料。小動物とのふれあいは事前予約制。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kodomo-shizen-koen-bbq",
+   "sourceType": "official",
+   "url": "https://yokohamagrill.com/kodomosizen/park/index.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-05",
+   "checkedAt": "2026-12-05",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "公園内のバーベキュー広場の利用予約を管理事業者が案内。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "park_walk"
+ ]
+}

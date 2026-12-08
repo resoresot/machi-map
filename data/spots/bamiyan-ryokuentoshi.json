@@ -1,0 +1,208 @@
+{
+ "spot": {
+  "id": "bamiyan-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "バーミヤン 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5234993,
+    35.4397105
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7577910824"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-2-17 緑園アーバンプラザ2階",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "0570-081-500",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://store-info.skylark.co.jp/skylark/map/172958/",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜23:30",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "中華のファミリーレストラン",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "中華ファミレス",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園アーバンプラザ2階の中華ファミリーレストランです。",
+   "state": "verified",
+   "evidenceIds": [
+    "bamiyan-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "yes",
+    "evidenceIds": [
+     "bamiyan-ryokuentoshi-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "店内のトイレにおむつ替え台あり（設置場所の詳細は店舗で確認）"
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "yes",
+    "evidenceIds": [
+     "bamiyan-ryokuentoshi-e1"
+    ],
+    "checkedAt": "2026-12-01",
+    "note": "駐車場あり（身障者用駐車スペースあり）"
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.food.men.v4",
+  "priority": 50,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 5,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-01"
+ },
+ "evidence": [
+  {
+   "id": "bamiyan-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://store-info.skylark.co.jp/skylark/map/172958/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・営業時間",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "bamiyan-ryokuentoshi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577910824",
+   "sourceRecordId": "osm:n7577910824",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "family_meal"
+ ]
+}

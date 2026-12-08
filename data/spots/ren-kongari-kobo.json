@@ -1,0 +1,242 @@
+{
+ "spot": {
+  "id": "ren-kongari-kobo",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "こんがり工房",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e1",
+    "ren-kongari-kobo-e2",
+    "ren-kongari-kobo-e3",
+    "ren-kongari-kobo-e5"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "kana": "こんがりこうぼう",
+  "category": "bakery",
+  "tags": [],
+  "position": {
+   "value": [
+    139.524512,
+    35.449476
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e5"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "osm:w810162036（サポートセンター連の建物中心）"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町59-2",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e2",
+    "ren-kongari-kobo-e3",
+    "ren-kongari-kobo-e5"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": {
+    "text": "平日11:00〜（閉店時刻は要確認）",
+    "closed": "土・日・祝日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e2",
+    "ren-kongari-kobo-e3",
+    "ren-kongari-kobo-e4"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "閉店時刻は相鉄の沿線案内では15:30、取材記事では16:00。"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e1"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "shortNote": {
+   "value": "国産小麦のパンと焼き菓子のお店",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "国産小麦のパン",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "description": {
+   "value": "国産小麦のパンのほか、クッキーやパウンドケーキもあります。同じ建物の「おもちゃ文庫」で遊んだ帰りにも寄れます。地域活動ホーム「サポートセンター連」の1階です。",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-kongari-kobo-e2"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.kongari.bread-coffee.v1",
+  "priority": 54,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 2,
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "ren-kongari-kobo-e1",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "現地確認",
+   "evidenceNote": "地元在住の運営者が実在を確認（2026-12-04）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-kongari-kobo-e2",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/public/yokohama-minamimakigahara-homesupportcenterren-w026-20211101/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産販売の取材記事。連の1階でパン・クッキーを販売。月〜金11:00〜16:00。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-kongari-kobo-e3",
+   "sourceType": "other",
+   "url": "https://cdn.sotetsu.co.jp/media/2019/fun/sanpo/ekikarasanpo_021.pdf#page=7",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄の沿線案内。こんがり工房の所在地と営業時間11:00〜15:30。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-kongari-kobo-e4",
+   "sourceType": "other",
+   "url": "https://www.catv-yokohama.ne.jp/meet/ycv-channel/jimotto/%E3%81%93%E3%82%93%E3%81%8C%E3%82%8A%E5%B7%A5%E6%88%BF/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "横浜ケーブルビジョンの取材記事。11:00開店、土日祝休み。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-kongari-kobo-e5",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/810162036",
+   "sourceRecordId": "osm:w810162036",
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM サポートセンター連の建物中心。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "bread_cafe"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "machi-aruki",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "workers/*"
+  ],
+  "scripts": {
+    "dev": "npm -w apps/web run dev",
+    "dev:admin": "node apps/admin/server.mjs",
+    "dev:icon-editor": "node apps/admin/icon-editor.mjs",
+    "dev:worker": "npm run build && npm -w workers/public run db:migrate:local && npm -w workers/public run dev",
+    "ingest": "python3 -I scripts/ingest_osm.py",
+    "import:staging": "python3 -I scripts/import_staging.py",
+    "build:assets": "python3 scripts/build_assets.py",
+    "build:fonts": "sh -c 'if [ -x .venv-tools/bin/python ]; then .venv-tools/bin/python scripts/build_fonts.py; else python3 scripts/build_fonts.py; fi'",
+    "build:greenery": "python3 -I scripts/build_greenery.py data/raw/osm/green_20261201.json apps/web/public/data/greenery.geojson data/raw/osm/lines_20261201.json",
+    "build:buildings": "python3 -I scripts/build_buildings.py data/raw/osm/buildings_20261202.json apps/web/public/data/buildings.geojson",
+    "build:scenery": "tsx scripts/build-scene-data.ts",
+    "build:style": "node packages/map-style/build-style.mjs",
+    "validate:data": "tsx scripts/release-prepare.ts --no-activate --preview",
+    "release:prepare": "tsx scripts/release-prepare.ts",
+    "release:preview": "tsx scripts/release-prepare.ts --preview",
+    "build:og": "node scripts/build-og.mjs",
+    "typecheck": "tsc -p apps/web && tsc -p workers/public",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build": "npm -w apps/web run build",
+    "release:all": "npm run release:prepare && npm run build:fonts && npm run build && node scripts/build-og.mjs http://127.0.0.1:5318 && npm run build && npm run verify:dist",
+    "publish:fast": "bash scripts/publish.sh fast",
+    "publish:release": "bash scripts/publish.sh release",
+    "check:updates": "node scripts/check-updates.mjs",
+    "check:urls": "node scripts/check-updates.mjs --urls",
+    "verify:dist": "node scripts/verify-dist.mjs && node scripts/verify-dist.mjs --selftest"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@maplibre/geojson-vt": "7.0.1",
+    "@maplibre/vt-pbf": "4.3.3",
+    "@playwright/test": "1.65",
+    "jsdom": "^26.1.0",
+    "tsx": "^4.23.15",
+    "vitest": "^3.2.7"
+  }
+}

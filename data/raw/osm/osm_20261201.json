@@ -1,0 +1,4995 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T11:51:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 823269102,
+  "lat": 35.4298971,
+  "lon": 139.5063488,
+  "tags": {
+    "KSJ2:LIN": "いずみ野線",
+    "KSJ2:RAS": "eb03_5065",
+    "KSJ2:STN": "弥生台",
+    "KSJ2:segment": "eb02_10532",
+    "name": "弥生台",
+    "name:de": "Yayoidai",
+    "name:en": "Yayoidai",
+    "name:ja": "弥生台",
+    "name:ja-Hira": "やよいだい",
+    "name:ja_rm": "Yayoidai",
+    "name:ko": "야요이다이",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SO33",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "website": "https://www.sotetsu.co.jp/train/stations/yayoidai/",
+    "wikidata": "Q8050550",
+    "wikipedia": "ja:弥生台駅"
+  }
+},
+{
+  "type": "node",
+  "id": 823269235,
+  "lat": 35.4523530,
+  "lon": 139.5263770,
+  "tags": {
+    "KSJ2:LIN": "いずみ野線",
+    "KSJ2:RAS": "eb03_5063",
+    "KSJ2:STN": "南万騎が原",
+    "KSJ2:segment": "eb02_10524",
+    "name": "南万騎が原",
+    "name:de": "Makigahara Süd",
+    "name:en": "Minami-Makigahara",
+    "name:ja": "南万騎が原",
+    "name:ja-Hira": "みなみまきがはら",
+    "name:ko": "미나미마키가하라",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SO31",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wikidata": "Q6862945",
+    "wikipedia": "ja:南万騎が原駅"
+  }
+},
+{
+  "type": "node",
+  "id": 823269267,
+  "lat": 35.4394435,
+  "lon": 139.5218816,
+  "tags": {
+    "KSJ2:LIN": "いずみ野線",
+    "KSJ2:RAS": "eb03_5066",
+    "KSJ2:STN": "緑園都市",
+    "KSJ2:segment": "eb02_10528",
+    "name": "緑園都市",
+    "name:de": "Ryokuen-toshi",
+    "name:en": "Ryokuen-toshi",
+    "name:ja": "緑園都市",
+    "name:ja-Hira": "りょくえんとし",
+    "name:ja_rm": "Ryokuen Toshi",
+    "name:ko": "료쿠엔토시",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SO32",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "website": "https://www.sotetsu.co.jp/train/stations/ryokuentoshi/",
+    "wikidata": "Q7385303",
+    "wikipedia": "ja:緑園都市駅"
+  }
+},
+{
+  "type": "node",
+  "id": 1030340594,
+  "lat": 35.4397991,
+  "lon": 139.5230019,
+  "tags": {
+    "alt_name": "そうてつローゼン",
+    "brand": "相鉄ローゼン",
+    "brand:en": "Sotetsu Rosen",
+    "brand:ja": "相鉄ローゼン",
+    "brand:wikidata": "Q11582450",
+    "brand:wikipedia": "ja:相鉄ローゼン",
+    "name": "相鉄ローゼン",
+    "name:en": "Sotetsu Rosen",
+    "name:ja": "相鉄ローゼン",
+    "shop": "supermarket",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1030340617,
+  "lat": 35.4393598,
+  "lon": 139.5216583,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "緑園三丁目",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "branch": "緑園都市駅西口店",
+    "brand": "FamilyMart",
+    "brand:en": "FamilyMart",
+    "brand:ja": "ファミリーマート",
+    "brand:wikidata": "Q11247682",
+    "contact:phone": "+81 45 810 5080",
+    "name": "ファミリーマート",
+    "name:en": "FamilyMart",
+    "name:ja": "ファミリーマート",
+    "name:ja-Hira": "ふぁみりーまーと",
+    "name:ja-Latn": "Famirī Māto",
+    "opening_hours": "24/7",
+    "shop": "convenience",
+    "website": "https://www.family.co.jp/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1030347094,
+  "lat": 35.4372357,
+  "lon": 139.5245891,
+  "tags": {
+    "addr:block_number": "15",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園1丁目",
+    "brand": "7-ELEVEN",
+    "brand:en": "7-ELEVEN",
+    "brand:ja": "セブン-イレブン",
+    "brand:wikidata": "Q259340",
+    "name": "セブン-イレブン",
+    "name:en": "7-Eleven",
+    "name:ja": "セブン-イレブン",
+    "name:ja-Hira": "せぶんいれぶん",
+    "name:ja-Latn": "Sebun Irebun",
+    "official_name:en": "Seven-Eleven",
+    "opening_hours": "24/7",
+    "ref": "162181",
+    "shop": "convenience",
+    "website": "https://www.sej.co.jp/"
+  }
+},
+{
+  "type": "node",
+  "id": 1420813177,
+  "lat": 35.4329050,
+  "lon": 139.5117980,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区新橋町1101-5",
+    "amenity": "kindergarten",
+    "name": "やよい台幼稚園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420814860,
+  "lat": 35.4511095,
+  "lon": 139.5254096,
+  "tags": {
+    "addr:block_number": "36",
+    "addr:city": "横浜市",
+    "addr:housenumber": "10",
+    "addr:postcode": "2410835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "amenity": "post_office",
+    "name": "南万騎が原駅前郵便局",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年　国土交通省",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html",
+    "website": "https://map.japanpost.jp/p/search/dtl/300102264000/?&cond1=2&cond200=1&&his=sw"
+  }
+},
+{
+  "type": "node",
+  "id": 1420817150,
+  "lat": 35.4321270,
+  "lon": 139.5223530,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区岡津町2727",
+    "amenity": "kindergarten",
+    "name": "岡津幼稚園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420822415,
+  "lat": 35.4274310,
+  "lon": 139.5069330,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区弥生台26-4",
+    "amenity": "post_office",
+    "name": "弥生台駅前郵便局",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420823428,
+  "lat": 35.4354600,
+  "lon": 139.5129920,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区新橋町1157",
+    "amenity": "kindergarten",
+    "name": "横浜ルンビニー保育園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420824122,
+  "lat": 35.4520970,
+  "lon": 139.5077150,
+  "tags": {
+    "addr:full": "神奈川県横浜市旭区善部町44-7",
+    "amenity": "kindergarten",
+    "name": "横浜市善部保育園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator": "神奈川県横浜市",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420825095,
+  "lat": 35.4497351,
+  "lon": 139.5242805,
+  "tags": {
+    "addr:block_number": "59",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:postcode": "241-0835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "amenity": "kindergarten",
+    "name": "柏保育園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年　国土交通省",
+    "operator": "横浜市",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html",
+    "website": "https://www.city.yokohama.lg.jp/asahi/kurashi/kosodate_kyoiku/hoiku/hoikuen/kashiwahoikuen.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420825490,
+  "lat": 35.4332080,
+  "lon": 139.5131050,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区新橋町1224",
+    "amenity": "post_office",
+    "name": "横浜新橋郵便局",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420825753,
+  "lat": 35.4474860,
+  "lon": 139.5088260,
+  "tags": {
+    "addr:full": "神奈川県横浜市瀬谷区阿久和南1-3-2",
+    "amenity": "kindergarten",
+    "name": "横浜隼人幼稚園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420831921,
+  "lat": 35.4393240,
+  "lon": 139.5234000,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区緑園4-1-6",
+    "amenity": "post_office",
+    "name": "緑園都市駅前郵便局",
+    "name:ja_rm": "Ryokuen Toshi Ekimae Yūbinkyoku",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1420834521,
+  "lat": 35.4305880,
+  "lon": 139.5054660,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区新橋町812-2",
+    "amenity": "kindergarten",
+    "name": "鳩の森愛の詩あすなろ保育園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1420834531,
+  "lat": 35.4310990,
+  "lon": 139.5067700,
+  "tags": {
+    "addr:full": "神奈川県横浜市泉区弥生台1-8",
+    "amenity": "kindergarten",
+    "name": "鳩の森愛の詩保育園",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年 国土交通省",
+    "operator:type": "private",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1688200856,
+  "lat": 35.4530670,
+  "lon": 139.5368763,
+  "tags": {
+    "amenity": "toilets",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1705471005,
+  "lat": 35.4513104,
+  "lon": 139.5358309,
+  "tags": {
+    "leisure": "park",
+    "name": "こども自然公園",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1726821367,
+  "lat": 35.4504647,
+  "lon": 139.5381518,
+  "tags": {
+    "amenity": "toilets",
+    "entrance": "yes",
+    "source": "Bing,Survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179135,
+  "lat": 35.4273868,
+  "lon": 139.5063848,
+  "tags": {
+    "addr:block_number": "63",
+    "addr:city": "横浜市",
+    "addr:housenumber": "18",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "ネオ21",
+    "shop": "dry_cleaning",
+    "website": "https://www.cleneo.com/store/?id=1288311536-895021"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179136,
+  "lat": 35.4272875,
+  "lon": 139.5065980,
+  "tags": {
+    "addr:block_number": "51",
+    "addr:city": "横浜市",
+    "addr:housenumber": "8",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台",
+    "brand": "au",
+    "brand:ja": "au",
+    "brand:wikidata": "Q307110",
+    "brand:wikipedia": "ja:Au (携帯電話)",
+    "name": "auショップ",
+    "name:en": "au",
+    "name:ja": "auショップ",
+    "operator": "KDDI",
+    "shop": "mobile_phone",
+    "website": "https://www.au.com/aushop/shop.E-01046/"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179137,
+  "lat": 35.4279565,
+  "lon": 139.5051122,
+  "tags": {
+    "name": "中丸酒店",
+    "phone": "811-8258",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179138,
+  "lat": 35.4278713,
+  "lon": 139.5053549,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "ほっともっと 弥生台店",
+    "name:en": "Hotto Motto"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179139,
+  "lat": 35.4278953,
+  "lon": 139.5052906,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "いずみ"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179148,
+  "lat": 35.4295298,
+  "lon": 139.5062721,
+  "tags": {
+    "addr:block_number": "14",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "弥生台",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "branch": "弥生台駅前店",
+    "brand": "FamilyMart",
+    "brand:en": "FamilyMart",
+    "brand:ja": "ファミリーマート",
+    "brand:wikidata": "Q11247682",
+    "contact:phone": "+81 45 813 5526",
+    "name": "ファミリーマート",
+    "name:en": "FamilyMart",
+    "name:ja": "ファミリーマート",
+    "name:ja-Hira": "ふぁみりーまーと",
+    "name:ja-Latn": "Famirī Māto",
+    "operator": "ファミリーマート",
+    "shop": "convenience",
+    "source": "receipt",
+    "website": "https://www.family.co.jp/"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179149,
+  "lat": 35.4290095,
+  "lon": 139.5068718,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "alt_name": "そうてつローゼン",
+    "branch": "弥生台駅前店",
+    "brand": "相鉄ローゼン",
+    "brand:en": "Sotetsu Rosen",
+    "brand:ja": "相鉄ローゼン",
+    "brand:wikidata": "Q11582450",
+    "brand:wikipedia": "ja:相鉄ローゼン",
+    "name": "相鉄ローゼン",
+    "name:en": "Sotetsu Rosen",
+    "name:ja": "相鉄ローゼン",
+    "shop": "supermarket",
+    "website": "https://www.sotetsu.rosen.co.jp/shopdetail?scode=0024"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179150,
+  "lat": 35.4275199,
+  "lon": 139.5067583,
+  "tags": {
+    "branch": "弥生台店",
+    "level": "0",
+    "name": "東洋のクリーニング",
+    "phone": "814-0191",
+    "shop": "dry_cleaning",
+    "website": "https://toyo-laundry.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 1739179151,
+  "lat": 35.4275521,
+  "lon": 139.5067493,
+  "tags": {
+    "level": "1",
+    "name": "Libero Hair",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 2183269097,
+  "lat": 35.4393428,
+  "lon": 139.5230087,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "緑園四丁目",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "branch": "緑園都市駅東口店",
+    "brand": "FamilyMart",
+    "brand:en": "FamilyMart",
+    "brand:ja": "ファミリーマート",
+    "brand:wikidata": "Q11247682",
+    "contact:phone": "+81 45 810 3970",
+    "name": "ファミリーマート",
+    "name:en": "FamilyMart",
+    "name:ja": "ファミリーマート",
+    "name:ja-Hira": "ふぁみりーまーと",
+    "name:ja-Latn": "Famirī Māto",
+    "opening_hours": "24/7",
+    "operator": "ファミリーマート",
+    "ref": "18802",
+    "shop": "convenience",
+    "source": "survey",
+    "website": "https://www.family.co.jp/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 2183429179,
+  "lat": 35.4391361,
+  "lon": 139.5236679,
+  "tags": {
+    "amenity": "bank",
+    "name": "みずほ銀行",
+    "name:en": "Mizuho",
+    "operator": "みずほ銀行"
+  }
+},
+{
+  "type": "node",
+  "id": 2183429180,
+  "lat": 35.4391689,
+  "lon": 139.5239013,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "bank",
+    "branch": "緑園都市支店",
+    "name": "JA横浜",
+    "operator": "JA横浜",
+    "website": "https://ja-yokohama.or.jp/tenpo/ryokuentoshi",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2389056941,
+  "lat": 35.4316440,
+  "lon": 139.5330540,
+  "tags": {
+    "brand": "LAWSON",
+    "brand:en": "LAWSON",
+    "brand:ja": "ローソン",
+    "brand:wikidata": "Q1557223",
+    "name": "ローソン",
+    "name:en": "Lawson",
+    "name:ja": "ローソン",
+    "name:ja-Hira": "ろーそん",
+    "name:ja-Latn": "Rōson",
+    "name:ko": "로손",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 2525309539,
+  "lat": 35.4471970,
+  "lon": 139.5315783,
+  "tags": {
+    "board_type": "notice",
+    "information": "board",
+    "name": "横浜市こども自然公園青少年野外活動センター",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525372664,
+  "lat": 35.4525151,
+  "lon": 139.5353760,
+  "tags": {
+    "board_type": "notice",
+    "information": "board",
+    "name": "こども自然公園野球場利用のご案内",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525372666,
+  "lat": 35.4477716,
+  "lon": 139.5327360,
+  "tags": {
+    "information": "guidepost",
+    "source": "survey; Bing",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525372773,
+  "lat": 35.4509364,
+  "lon": 139.5360426,
+  "tags": {
+    "information": "map",
+    "source": "survey; Bing",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525372785,
+  "lat": 35.4527201,
+  "lon": 139.5360085,
+  "tags": {
+    "information": "map",
+    "source": "survey; Bing",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525488533,
+  "lat": 35.4493832,
+  "lon": 139.5353372,
+  "tags": {
+    "information": "guidepost",
+    "source": "survey; Bing",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2525488783,
+  "lat": 35.4514888,
+  "lon": 139.5364747,
+  "tags": {
+    "information": "guidepost",
+    "source": "survey; Bing",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 2720514540,
+  "lat": 35.4512798,
+  "lon": 139.5186272,
+  "tags": {
+    "brand": "LAWSON",
+    "brand:en": "LAWSON",
+    "brand:ja": "ローソン",
+    "brand:wikidata": "Q1557223",
+    "brand:wikipedia": "ja:ローソン",
+    "name": "ローソン",
+    "name:en": "Lawson",
+    "name:ja": "ローソン",
+    "name:ja-Hira": "ろーそん",
+    "name:ja-Latn": "Rōson",
+    "name:ko": "로손",
+    "opening_hours": "24/7",
+    "shop": "convenience",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2772933708,
+  "lat": 35.4532683,
+  "lon": 139.5389977,
+  "tags": {
+    "amenity": "toilets",
+    "entrance": "yes",
+    "source": "Bing,Survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2802971348,
+  "lat": 35.4296879,
+  "lon": 139.5062909,
+  "tags": {
+    "name": "フローラ",
+    "shop": "florist",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2802971366,
+  "lat": 35.4292026,
+  "lon": 139.5073573,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "bank",
+    "branch": "横浜弥生台支店",
+    "brand": "スルガ銀行",
+    "brand:en": "Suruga Bank",
+    "brand:ja": "スルガ銀行",
+    "brand:wikidata": "Q11313470",
+    "brand:wikipedia": "ja:スルガ銀行",
+    "name": "スルガ銀行",
+    "name:en": "Suruga Bank",
+    "name:ja": "スルガ銀行",
+    "source": "survey",
+    "website": "https://www.e-map.ne.jp/p/suruga/dtl/100209/"
+  }
+},
+{
+  "type": "node",
+  "id": 2802971380,
+  "lat": 35.4260854,
+  "lon": 139.5105124,
+  "tags": {
+    "addr:block_number": "27",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0006",
+    "addr:province": "神奈川県",
+    "addr:quarter": "西が岡",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "branch": "横浜弥生台店",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "タケシタ調剤薬局",
+    "source": "survey",
+    "website": "https://www.takeshita-pharmacy.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2850183993,
+  "lat": 35.4507236,
+  "lon": 139.5341877,
+  "tags": {
+    "amenity": "toilets",
+    "opening_hours": "09:30-16:00",
+    "source": "Bing,Survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2850547336,
+  "lat": 35.4511032,
+  "lon": 139.5345713,
+  "tags": {
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3070008222,
+  "lat": 35.4258098,
+  "lon": 139.5375458,
+  "tags": {
+    "brand": "Tesla Motors",
+    "name": "Tesla",
+    "operator": "Tesla Motors Inc.",
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 3397746294,
+  "lat": 35.4338820,
+  "lon": 139.5343338,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "french",
+    "name": "久右衛門邸",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 3877893257,
+  "lat": 35.4371377,
+  "lon": 139.5115698,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "ramen",
+    "name": "らーめん花樂",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 3877893259,
+  "lat": 35.4369831,
+  "lon": 139.5117707,
+  "tags": {
+    "addr:block_number": "1874",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "猪ノ鼻",
+    "addr:province": "神奈川県",
+    "addr:quarter": "新橋町",
+    "addr:suburb": "泉区",
+    "branch": "泉新橋町店",
+    "brand": "LAWSON",
+    "brand:en": "LAWSON",
+    "brand:ja": "ローソン",
+    "brand:wikidata": "Q1557223",
+    "name": "ローソン",
+    "name:en": "Lawson",
+    "name:ja": "ローソン",
+    "name:ja-Hira": "ろーそん",
+    "name:ja-Latn": "Rōson",
+    "name:ko": "로손",
+    "opening_hours": "24/7",
+    "phone": "+81-45-812-2909",
+    "shop": "convenience",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4244459793,
+  "lat": 35.4280532,
+  "lon": 139.5069466,
+  "tags": {
+    "addr:block_number": "25",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "fast_food",
+    "branch": "弥生台店",
+    "brand": "モスバーガー",
+    "brand:en": "MOS Burger",
+    "brand:ja": "モスバーガー",
+    "brand:wikidata": "Q1204169",
+    "brand:wikipedia": "ja:モスバーガー",
+    "cuisine": "burger",
+    "name": "モスバーガー",
+    "name:en": "MOS Burger",
+    "name:ja": "モスバーガー",
+    "takeaway": "yes",
+    "website": "https://www.mos.jp/shop/detail/04389/"
+  }
+},
+{
+  "type": "node",
+  "id": 4244498890,
+  "lat": 35.4273651,
+  "lon": 139.5070885,
+  "tags": {
+    "level": "0",
+    "name": "新鮮屋",
+    "shop": "greengrocer"
+  }
+},
+{
+  "type": "node",
+  "id": 4244510090,
+  "lat": 35.4265504,
+  "lon": 139.5084475,
+  "tags": {
+    "addr:block_number": "50",
+    "addr:city": "横浜市",
+    "addr:housenumber": "15",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "osteopathy",
+    "level": "0",
+    "name": "羽根田接骨院",
+    "name:ja-Hira": "はねだせっこついん",
+    "website": "http://haneda-jt.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4244510091,
+  "lat": 35.4269268,
+  "lon": 139.5075243,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "焼肉モーリー"
+  }
+},
+{
+  "type": "node",
+  "id": 4247007489,
+  "lat": 35.4268103,
+  "lon": 139.5125572,
+  "tags": {
+    "addr:block_number": "36",
+    "addr:city": "横浜市",
+    "addr:housenumber": "32",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "KYリカー",
+    "shop": "alcohol",
+    "website": "https://www.kakuyasu.co.jp/ky_liquor/yayoidai.html"
+  }
+},
+{
+  "type": "node",
+  "id": 4483783096,
+  "lat": 35.4375557,
+  "lon": 139.5114085,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "猪之鼻庭",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 4594383482,
+  "lat": 35.4264917,
+  "lon": 139.5271672,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle;ramen",
+    "name": "壱鵠堂"
+  }
+},
+{
+  "type": "node",
+  "id": 4594384701,
+  "lat": 35.4255063,
+  "lon": 139.5292659,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "客家楼"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693073,
+  "lat": 35.4515361,
+  "lon": 139.5254906,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693077,
+  "lat": 35.4516939,
+  "lon": 139.5254802,
+  "tags": {
+    "addr:block_number": "127",
+    "addr:city": "横浜市",
+    "addr:postcode": "2410835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "branch": "南万騎が原駅前店",
+    "brand": "ホワイト急便",
+    "brand:en": "White Kyuubin",
+    "brand:ja": "ホワイト急便",
+    "brand:wikidata": "Q11505557",
+    "brand:wikipedia": "ja:日本さわやかグループ",
+    "name": "ホワイト急便",
+    "name:en": "White Kyuubin",
+    "name:ja": "ホワイト急便",
+    "shop": "dry_cleaning",
+    "website": "https://www.white-ex.co.jp/shop/%e5%8d%97%e4%b8%87%e9%a8%8e%e3%81%8c%e5%8e%9f%e9%a7%85%e5%89%8d/"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693081,
+  "lat": 35.4518975,
+  "lon": 139.5251614,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "病児保育サンクリキッズ"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693085,
+  "lat": 35.4517994,
+  "lon": 139.5257295,
+  "tags": {
+    "information": "map",
+    "name": "相鉄ライフ 南まきが原マップ",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693086,
+  "lat": 35.4515810,
+  "lon": 139.5259198,
+  "tags": {
+    "addr:block_number": "130",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "branch": "南まきが原店",
+    "name": "そうてつローゼン",
+    "opening_hours": "06:00-01:30",
+    "shop": "supermarket",
+    "website": "https://www.sotetsu.rosen.co.jp/shopdetail?scode=0016"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693090,
+  "lat": 35.4518125,
+  "lon": 139.5254825,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "ふたば薬局"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693095,
+  "lat": 35.4514122,
+  "lon": 139.5254424,
+  "tags": {
+    "name": "チャンスセンター",
+    "shop": "lottery"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693100,
+  "lat": 35.4514463,
+  "lon": 139.5256055,
+  "tags": {
+    "name": "ハースブラウン",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693104,
+  "lat": 35.4519529,
+  "lon": 139.5255474,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "ハックドラッグ"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693108,
+  "lat": 35.4522061,
+  "lon": 139.5258126,
+  "tags": {
+    "name": "花倉庫",
+    "shop": "florist"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693110,
+  "lat": 35.4514230,
+  "lon": 139.5255045,
+  "tags": {
+    "name": "みなまきラボ",
+    "shop": "photo"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693113,
+  "lat": 35.4519055,
+  "lon": 139.5253952,
+  "tags": {
+    "name": "カームオブグレース",
+    "shop": "beauty"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693120,
+  "lat": 35.4516028,
+  "lon": 139.5256078,
+  "tags": {
+    "name": "DAISO",
+    "shop": "variety_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693427,
+  "lat": 35.4513572,
+  "lon": 139.5259262,
+  "tags": {
+    "amenity": "toilets",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5125693432,
+  "lat": 35.4516064,
+  "lon": 139.5254713,
+  "tags": {
+    "addr:block_number": "127",
+    "addr:city": "横浜市",
+    "addr:postcode": "2410835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "amenity": "fast_food",
+    "branch": "南万騎が原店",
+    "name": "キッチンオリジン",
+    "website": "https://pkg.navitime.co.jp/toshu/spot/detail?code=0000000775"
+  }
+},
+{
+  "type": "node",
+  "id": 5126167366,
+  "lat": 35.4513937,
+  "lon": 139.5241859,
+  "tags": {
+    "information": "map",
+    "name": "柏町市民の森",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5126167367,
+  "lat": 35.4512198,
+  "lon": 139.5240074,
+  "tags": {
+    "information": "map",
+    "name": "柏町市民の森",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5144896140,
+  "lat": 35.4512540,
+  "lon": 139.5241476,
+  "tags": {
+    "information": "board",
+    "name": "横浜の緑と市民の森",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5283261621,
+  "lat": 35.4271864,
+  "lon": 139.5241658,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "ラーメンショップ"
+  }
+},
+{
+  "type": "node",
+  "id": 7157810577,
+  "lat": 35.4511852,
+  "lon": 139.5245304,
+  "tags": {
+    "name": "フロンティア",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 7157810578,
+  "lat": 35.4511609,
+  "lon": 139.5244576,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "ふたば薬局"
+  }
+},
+{
+  "type": "node",
+  "id": 7157810579,
+  "lat": 35.4511178,
+  "lon": 139.5243055,
+  "tags": {
+    "name": "ぴぐれっと",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 7157810580,
+  "lat": 35.4510729,
+  "lon": 139.5241434,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "満月屋"
+  }
+},
+{
+  "type": "node",
+  "id": 7157810583,
+  "lat": 35.4511495,
+  "lon": 139.5252909,
+  "tags": {
+    "name": "Apple’s",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 7157892469,
+  "lat": 35.4505615,
+  "lon": 139.5166341,
+  "tags": {
+    "amenity": "fast_food",
+    "branch": "横浜善部町店",
+    "brand": "すき家",
+    "brand:en": "Sukiya",
+    "brand:ja": "すき家",
+    "brand:wikidata": "Q6137375",
+    "brand:wikipedia": "ja:すき家",
+    "cuisine": "beef_bowl",
+    "name": "すき家",
+    "name:en": "Sukiya",
+    "name:ja": "すき家",
+    "ref": "3549",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7158137361,
+  "lat": 35.4502397,
+  "lon": 139.5157279,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "ラーメンばんだい"
+  }
+},
+{
+  "type": "node",
+  "id": 7363259515,
+  "lat": 35.4513060,
+  "lon": 139.5273396,
+  "tags": {
+    "addr:block_number": "131",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:postcode": "2410835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "branch": "南万騎が原店",
+    "name": "JA横浜ハマッ子直売所",
+    "shop": "supermarket",
+    "website": "https://ja-yokohama.or.jp/tenpo/hk_minami_makigahara"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575464,
+  "lat": 35.4523463,
+  "lon": 139.5216508,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle",
+    "name": "ラーメンヤマト"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575554,
+  "lat": 35.4485473,
+  "lon": 139.5251860,
+  "tags": {
+    "addr:block_number": "7",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:neighbourhood": "7",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園都市店",
+    "brand": "AOKI",
+    "brand:wikidata": "Q11189480",
+    "brand:wikipedia": "ja:AOKIホールディングス",
+    "clothes": "men",
+    "name": "AOKI",
+    "name:ja": "アオキ",
+    "shop": "clothes",
+    "website": "https://www.aoki-style.com/shop/store/0127"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575555,
+  "lat": 35.4482393,
+  "lon": 139.5253504,
+  "tags": {
+    "addr:block_number": "7",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:neighbourhood": "7",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "branch": "横浜緑園都市店",
+    "brand": "リンガーハット",
+    "brand:en": "Ringer Hut",
+    "brand:ja": "リンガーハット",
+    "brand:wikidata": "Q7334856",
+    "brand:wikipedia": "en:Ringer Hut",
+    "cuisine": "japanese",
+    "name": "リンガーハット",
+    "name:en": "Ringer Hut",
+    "name:ja": "リンガーハット",
+    "website": "https://shop.ringerhut.jp/shop/r0435"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575576,
+  "lat": 35.4480275,
+  "lon": 139.5255905,
+  "tags": {
+    "addr:block_number": "7",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "7",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園都市店",
+    "brand": "HARD･OFF",
+    "brand:en": "HARD･OFF",
+    "brand:ja": "ハードオフ",
+    "brand:wikidata": "Q11327274",
+    "brand:wikipedia": "ja:ハードオフコーポレーション",
+    "name": "ハードオフ",
+    "name:en": "Hard Off",
+    "name:ja": "ハードオフ",
+    "shop": "second_hand",
+    "website": "https://www.hardoff.co.jp/shop/kanto/kanagawa/hardoff/201168/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575616,
+  "lat": 35.4467197,
+  "lon": 139.5257890,
+  "tags": {
+    "addr:block_number": "40",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "6",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "緑園都市店",
+    "brand": "業務スーパー",
+    "brand:en": "Gyomu Super",
+    "brand:ja": "業務スーパー",
+    "brand:ja-Latn": "Gyōmu sūpā",
+    "brand:wikidata": "Q11590183",
+    "brand:wikipedia": "ja:神戸物産",
+    "name": "業務スーパー",
+    "name:en": "Gyomu Super",
+    "name:ja": "業務スーパー",
+    "name:ja-Latn": "Gyōmu sūpā",
+    "shop": "supermarket",
+    "website": "https://www.gyomusuper.jp/shop/detail.php?sh_id=1181"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575685,
+  "lat": 35.4449784,
+  "lon": 139.5255359,
+  "tags": {
+    "addr:block_number": "26",
+    "addr:city": "横浜市",
+    "addr:housenumber": "12",
+    "addr:neighbourhood": "6",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "fast_food",
+    "branch": "緑園都市店",
+    "brand": "ほっともっと",
+    "brand:en": "Hotto Motto",
+    "brand:ja": "ほっともっと",
+    "brand:wikidata": "Q10850949",
+    "brand:wikipedia": "ja:ほっともっと",
+    "cuisine": "japanese",
+    "name": "ほっともっと",
+    "name:en": "Hotto Motto",
+    "name:ja": "ほっともっと",
+    "takeaway": "yes",
+    "website": "https://shop.hottomotto.com/map/79286",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575686,
+  "lat": 35.4444854,
+  "lon": 139.5258790,
+  "tags": {
+    "addr:block_number": "30",
+    "addr:city": "横浜市",
+    "addr:neighbourhood": "5",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園都市店",
+    "brand": "セカンドストリート",
+    "brand:en": "2nd STREET",
+    "brand:ja": "セカンドストリート",
+    "brand:wikidata": "Q11314186",
+    "brand:wikipedia": "ja:セカンドストリート",
+    "name": "セカンドストリート",
+    "name:en": "2nd STREET",
+    "name:ja": "セカンドストリート",
+    "shop": "second_hand",
+    "website": "https://www.2ndstreet.jp/shop/details?shopsId=31282",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575705,
+  "lat": 35.4446932,
+  "lon": 139.5254793,
+  "tags": {
+    "branch": "緑園店",
+    "name": "パナステージ エース",
+    "shop": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575718,
+  "lat": 35.4443435,
+  "lon": 139.5256798,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "さくら薬局",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575728,
+  "lat": 35.4440284,
+  "lon": 139.5250587,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "16",
+    "addr:neighbourhood": "6",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "横浜緑園6丁目",
+    "brand": "7-ELEVEN",
+    "brand:en": "7-ELEVEN",
+    "brand:ja": "セブン-イレブン",
+    "brand:wikidata": "Q259340",
+    "name": "セブン-イレブン",
+    "name:en": "7-Eleven",
+    "name:ja": "セブン-イレブン",
+    "name:ja-Hira": "せぶんいれぶん",
+    "name:ja-Latn": "Sebun Irebun",
+    "official_name:en": "Seven-Eleven",
+    "shop": "convenience",
+    "website": "https://www.sej.co.jp/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575759,
+  "lat": 35.4438813,
+  "lon": 139.5255193,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "と～たる亭",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575762,
+  "lat": 35.4437837,
+  "lon": 139.5254719,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "curry",
+    "name": "カフェ&カレー　ヒュッゲ",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574575773,
+  "lat": 35.4433360,
+  "lon": 139.5253119,
+  "tags": {
+    "name": "TRIP",
+    "shop": "hairdresser",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574882363,
+  "lat": 35.4401473,
+  "lon": 139.5265631,
+  "tags": {
+    "addr:block_number": "4",
+    "addr:city": "横浜市",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "kindergarten",
+    "name": "緑園なえば保育園",
+    "operator": "社会福祉法人 いずみ苗場の会",
+    "website": "https://izumi-naeba.net/ryokuen/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932824,
+  "lat": 35.4395416,
+  "lon": 139.5238726,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "8",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "branch": "緑園都市店",
+    "brand": "ガスト",
+    "brand:en": "Gusto",
+    "brand:ja": "ガスト",
+    "brand:wikidata": "Q87724117",
+    "cuisine": "western;japanese",
+    "name": "ガスト",
+    "name:en": "Gusto",
+    "name:ja": "ガスト",
+    "website": "https://store-info.skylark.co.jp/skylark/map/012973",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932825,
+  "lat": 35.4391114,
+  "lon": 139.5233999,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "16",
+    "addr:neighbourhood": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "緑園本店",
+    "name": "Bell Flower",
+    "shop": "florist",
+    "website": "https://bellflower-yokohama.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932828,
+  "lat": 35.4390934,
+  "lon": 139.5235662,
+  "tags": {
+    "name": "髪工房",
+    "shop": "hairdresser",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932885,
+  "lat": 35.4393609,
+  "lon": 139.5219825,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "3",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "相鉄緑園都市駅店",
+    "brand": "QBハウス",
+    "brand:en": "QB HOUSE",
+    "brand:ja": "QBハウス",
+    "brand:wikidata": "Q11297528",
+    "brand:wikipedia": "ja:キュービーネット",
+    "name": "QBハウス",
+    "name:en": "QB HOUSE",
+    "name:ja": "QBハウス",
+    "shop": "hairdresser",
+    "website": "https://www.qbhouse.co.jp/search/detail.php?id=111",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932889,
+  "lat": 35.4394868,
+  "lon": 139.5220450,
+  "tags": {
+    "name": "Flora",
+    "shop": "florist",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7574932941,
+  "lat": 35.4397409,
+  "lon": 139.5224073,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "ice_cream",
+    "branch": "緑園都市そうてつライフ店",
+    "brand": "バスキン・ロビンス",
+    "brand:en": "Baskin-Robbins",
+    "brand:ja": "バスキン・ロビンス",
+    "brand:wikidata": "Q584601",
+    "brand:wikipedia": "ja:バスキン・ロビンス",
+    "cuisine": "ice_cream",
+    "name": "サーティワンアイスクリーム",
+    "name:en": "Baskin-Robbins",
+    "name:ja": "サーティワンアイスクリーム",
+    "website": "https://www.31ice.co.jp/store/index.php?action_public_tenpo_detail=true&view=map&linkcd=2244"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868260,
+  "lat": 35.4439223,
+  "lon": 139.5249662,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle;soba;udon",
+    "name": "手打そば うどん　宮路",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868268,
+  "lat": 35.4435512,
+  "lon": 139.5249772,
+  "tags": {
+    "name": "ツルヤ薬局",
+    "shop": "chemist",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577868282,
+  "lat": 35.4432966,
+  "lon": 139.5247716,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "緑園六丁目",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "name": "ル・ジャルダン・デュ・ベール",
+    "phone": "81-45-306-7272",
+    "shop": "bakery",
+    "website": "https://hitosara.com/contents/sotetsu_meiten/st_00005/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910817,
+  "lat": 35.4403777,
+  "lon": 139.5227107,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "緑園都市",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "セントラルフィットネスクラブ",
+    "website": "https://www.central.co.jp/club/ryokuentoshi/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910820,
+  "lat": 35.4400154,
+  "lon": 139.5238683,
+  "tags": {
+    "name": "PhoNia",
+    "shop": "hairdresser",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910823,
+  "lat": 35.4399642,
+  "lon": 139.5237329,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "branch": "緑園都市店",
+    "cuisine": "steak_house",
+    "name": "ブロンコビリー",
+    "website": "https://www.bronco.co.jp/shop/kanagawa/ryokuentosi_ten/"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910824,
+  "lat": 35.4397105,
+  "lon": 139.5234993,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "branch": "緑園都市店",
+    "brand": "バーミヤン",
+    "brand:en": "Bamiyan",
+    "brand:ja": "バーミヤン",
+    "brand:wikidata": "Q11328598",
+    "brand:wikipedia": "ja:バーミヤン (レストランチェーン)",
+    "cuisine": "chinese",
+    "name": "バーミヤン",
+    "name:en": "Bamiyan",
+    "name:ja": "バーミヤン",
+    "website": "https://store-info.skylark.co.jp/skylark/map/172958",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910825,
+  "lat": 35.4397669,
+  "lon": 139.5235917,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "4",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "branch": "緑園都市店",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "ハックドラッグ",
+    "website": "https://stores.welcia.co.jp/2055D",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910833,
+  "lat": 35.4398928,
+  "lon": 139.5237969,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "4",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "緑園店",
+    "name": "BOOK PORT",
+    "shop": "books",
+    "website": "https://www.bookport.jp/store/store04.html",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910848,
+  "lat": 35.4395498,
+  "lon": 139.5217506,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "3",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "alt_name": "Kentucky Fried Chicken",
+    "amenity": "fast_food",
+    "branch": "緑園都市店",
+    "brand": "KFC",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "takeaway": "yes",
+    "website": "https://www.kfc.co.jp/search/detail/?shop_id=0278"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910853,
+  "lat": 35.4391083,
+  "lon": 139.5215242,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle;soba",
+    "name": "灯",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910884,
+  "lat": 35.4393034,
+  "lon": 139.5207948,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "8",
+    "addr:neighbourhood": "3",
+    "addr:postcode": "245-0002",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "緑園都市支店",
+    "brand": "三井住友銀行",
+    "brand:en": "Sumitomo Mitsui Banking Corporation",
+    "brand:ja": "三井住友銀行",
+    "brand:wikidata": "Q2660418",
+    "brand:wikipedia": "en:Sumitomo Mitsui Banking Corporation",
+    "name": "三井住友銀行",
+    "name:en": "Sumitomo Mitsui Banking Corporation",
+    "name:ja": "三井住友銀行",
+    "short_name:en": "SMBC",
+    "website": "https://www.e-map.ne.jp/smt/smbcbank/inf/2601007200298/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910885,
+  "lat": 35.4393051,
+  "lon": 139.5209727,
+  "tags": {
+    "addr:block_number": "2",
+    "addr:city": "横浜市",
+    "addr:housenumber": "8",
+    "addr:neighbourhood": "3",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "branch": "緑園都市店",
+    "cuisine": "seafood",
+    "name": "魚貝亭",
+    "website": "http://www.gyokaitei.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910886,
+  "lat": 35.4393801,
+  "lon": 139.5210229,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "yakitori;kamameshi",
+    "name": "かどくら商店"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910912,
+  "lat": 35.4391001,
+  "lon": 139.5213746,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "2",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "branch": "緑園都市店",
+    "name": "Ash",
+    "shop": "hairdresser",
+    "website": "https://ash-hair.com/salondata/detail/220/"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910927,
+  "lat": 35.4390571,
+  "lon": 139.5207025,
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:neighbourhood": "2",
+    "addr:province": "神奈川県",
+    "addr:quarter": "緑園",
+    "addr:suburb": "泉区",
+    "amenity": "kindergarten",
+    "name": "GENKIDS緑園都市",
+    "website": "https://www.jp-holdings.co.jp/amenity-life/genkids_top/facility/ryokuen/index.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7577910930,
+  "lat": 35.4390855,
+  "lon": 139.5207553,
+  "tags": {
+    "name": "CLARTE",
+    "shop": "gift"
+  }
+},
+{
+  "type": "node",
+  "id": 7603117548,
+  "lat": 35.4286779,
+  "lon": 139.5069575,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "TSUTAYA BOOK STORE",
+    "shop": "books",
+    "website": "https://store-tsutaya.tsite.jp/storelocator/detail/1783.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7603117549,
+  "lat": 35.4285302,
+  "lon": 139.5070020,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "cafe",
+    "branch": "TSUTAYA BOOKSTORE弥生台店",
+    "brand": "スターバックス",
+    "brand:en": "Starbucks",
+    "brand:ja": "スターバックス",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ja:スターバックス",
+    "cuisine": "coffee_shop",
+    "name": "スターバックス",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "official_name": "スターバックスコーヒー",
+    "official_name:en": "Starbucks Coffee",
+    "official_name:ja": "スターバックスコーヒー",
+    "takeaway": "yes",
+    "website": "https://store.starbucks.co.jp/detail-2138/"
+  }
+},
+{
+  "type": "node",
+  "id": 7603117551,
+  "lat": 35.4287247,
+  "lon": 139.5071818,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "KODOMOG　おとうふ工房いしかわ",
+    "shop": "supermarket",
+    "website": "https://www.otoufu.co.jp/store/5257"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135315,
+  "lat": 35.4276158,
+  "lon": 139.5068145,
+  "tags": {
+    "addr:block_number": "26",
+    "addr:city": "横浜市",
+    "addr:housenumber": "5",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "珈琲園",
+    "website": "https://smy.bz/coffeeen/"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135316,
+  "lat": 35.4278541,
+  "lon": 139.5068942,
+  "tags": {
+    "addr:block_number": "25",
+    "addr:city": "横浜市",
+    "addr:housenumber": "7",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "Le mitron 食パン",
+    "shop": "bakery",
+    "website": "https://shokupan.lemitronpains.com/About/"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135317,
+  "lat": 35.4277647,
+  "lon": 139.5068699,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "弥生台調剤薬局"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135324,
+  "lat": 35.4306797,
+  "lon": 139.5061664,
+  "tags": {
+    "addr:block_number": "812",
+    "addr:city": "横浜市",
+    "addr:housenumber": "26",
+    "addr:postcode": "245-0009",
+    "addr:province": "神奈川県",
+    "addr:quarter": "新橋町",
+    "addr:suburb": "泉区",
+    "amenity": "kindergarten",
+    "name": "あすなろ保育園 ちいさなおうち",
+    "website": "https://www.hatonomori.jp/chiisana_info.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135347,
+  "lat": 35.4298694,
+  "lon": 139.5064620,
+  "tags": {
+    "addr:block_number": "5",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "弥生台",
+    "addr:province": "神奈川県",
+    "addr:suburb": "泉区",
+    "branch": "弥生台駅前サテライト／S店",
+    "brand": "FamilyMart",
+    "brand:en": "FamilyMart",
+    "brand:ja": "ファミリーマート",
+    "brand:wikidata": "Q11247682",
+    "contact:phone": "+81 45 813 5526",
+    "name": "ファミリーマート",
+    "name:en": "FamilyMart",
+    "name:ja": "ファミリーマート",
+    "name:ja-Hira": "ふぁみりーまーと",
+    "name:ja-Latn": "Famirī Māto",
+    "opening_hours": "Mo-Su 06:15-23:00",
+    "shop": "convenience",
+    "website": "https://www.family.co.jp/"
+  }
+},
+{
+  "type": "node",
+  "id": 7603135384,
+  "lat": 35.4296595,
+  "lon": 139.5061320,
+  "tags": {
+    "addr:block_number": "5",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "cuisine": "french",
+    "name": "petale de sakura",
+    "website": "https://petaledesakura.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912449,
+  "lat": 35.4279313,
+  "lon": 139.5066231,
+  "tags": {
+    "addr:block_number": "13",
+    "addr:city": "横浜市",
+    "addr:housenumber": "6",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "弥生台支店",
+    "name": "神奈川銀行",
+    "website": "https://www.kanagawabank.co.jp/public/217.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912450,
+  "lat": 35.4280819,
+  "lon": 139.5066682,
+  "tags": {
+    "name": "リカーショップ かみはら",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912465,
+  "lat": 35.4297358,
+  "lon": 139.5064513,
+  "tags": {
+    "addr:block_number": "5",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台",
+    "name": "Hearth Brown",
+    "shop": "bakery",
+    "website": "https://www.yamazakipan.co.jp/shops/hearthbrown/main.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912468,
+  "lat": 35.4294854,
+  "lon": 139.5072417,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "蒼 -aoi-"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912469,
+  "lat": 35.4290658,
+  "lon": 139.5071262,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "branch": "相鉄ライフやよい台店",
+    "brand": "クリエイトSD",
+    "brand:en": "CreateSD",
+    "brand:ja": "クリエイトSD",
+    "brand:wikidata": "Q11299163",
+    "brand:wikipedia": "ja:クリエイトSDホールディングス",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "クリエイトSD",
+    "name:en": "CreateSD",
+    "name:ja": "クリエイトSD",
+    "website": "https://www.create-sd.co.jp/store/tabid/78/pdid/815/Default.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912470,
+  "lat": 35.4293828,
+  "lon": 139.5073915,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "Ash",
+    "shop": "hairdresser",
+    "website": "https://ash-hair.com/salondata/detail/342/"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912471,
+  "lat": 35.4293327,
+  "lon": 139.5074081,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "相鉄ライフやよい台店",
+    "brand": "キャンドゥ",
+    "brand:en": "CAN DO",
+    "brand:ja": "キャンドゥ",
+    "brand:wikidata": "Q11297367",
+    "brand:wikipedia": "ja:キャンドゥ",
+    "name": "キャンドゥ",
+    "name:en": "CAN DO",
+    "name:ja": "キャンドゥ",
+    "shop": "variety_store",
+    "website": "https://cando-web.co.jp/shopinfo/shop-5315.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912472,
+  "lat": 35.4292805,
+  "lon": 139.5074252,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "相鉄ライフやよい台店",
+    "brand": "カラダファクトリー",
+    "brand:en": "Karada Factory",
+    "brand:ja": "カラダファクトリー",
+    "brand:wikidata": "Q87833239",
+    "name": "カラダファクトリー",
+    "name:en": "Karada Factory",
+    "name:ja": "カラダファクトリー",
+    "shop": "massage",
+    "website": "https://karada39.com/salon/detail.html?id=808"
+  }
+},
+{
+  "type": "node",
+  "id": 7605912473,
+  "lat": 35.4291848,
+  "lon": 139.5074565,
+  "tags": {
+    "addr:block_number": "16",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "相鉄ライフやよい台店",
+    "name": "うさちゃんクリーニング",
+    "shop": "dry_cleaning",
+    "website": "https://www.usachan-shop.jp/121001/"
+  }
+},
+{
+  "type": "node",
+  "id": 7605922594,
+  "lat": 35.4282284,
+  "lon": 139.5066657,
+  "tags": {
+    "name": "Choki Peta",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 7605922596,
+  "lat": 35.4279613,
+  "lon": 139.5069326,
+  "tags": {
+    "addr:block_number": "25",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "name": "鈴花園",
+    "shop": "florist",
+    "website": "https://www.reikaen.co.jp/"
+  }
+},
+{
+  "type": "node",
+  "id": 7605922674,
+  "lat": 35.4274794,
+  "lon": 139.5067974,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle",
+    "name": "横浜ラーメン 弐七家"
+  }
+},
+{
+  "type": "node",
+  "id": 7605922730,
+  "lat": 35.4260458,
+  "lon": 139.5110096,
+  "tags": {
+    "addr:block_number": "27",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0006",
+    "addr:province": "神奈川県",
+    "addr:quarter": "西が岡",
+    "addr:suburb": "泉区",
+    "branch": "弥生台店",
+    "brand": "GEO",
+    "brand:ja": "GEO",
+    "brand:wikidata": "Q5533938",
+    "brand:wikipedia": "ja:ゲオ",
+    "name": "ゲオ",
+    "name:en": "GEO",
+    "name:ja": "ゲオ",
+    "shop": "video",
+    "website": "https://geo-online.co.jp/store/02387/"
+  }
+},
+{
+  "type": "node",
+  "id": 7684176117,
+  "lat": 35.4278126,
+  "lon": 139.5068785,
+  "tags": {
+    "name": "HA RA DA",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 7684176623,
+  "lat": 35.4332176,
+  "lon": 139.5133921,
+  "tags": {
+    "information": "map",
+    "name": "阿久和川まほろばの川案内図",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 7684176669,
+  "lat": 35.4301277,
+  "lon": 139.5136788,
+  "tags": {
+    "addr:block_number": "678",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:postcode": "245-0009",
+    "addr:province": "神奈川県",
+    "addr:quarter": "新橋町",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "branch": "新橋町店",
+    "brand": "スギ薬局",
+    "brand:en": "Sugi Pharmacy",
+    "brand:ja": "スギ薬局",
+    "brand:wikidata": "Q11311460",
+    "brand:wikipedia": "ja:スギ薬局",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "スギ薬局",
+    "name:en": "Sugi Pharmacy",
+    "name:ja": "スギ薬局",
+    "website": "https://www.sugi-net.jp/tenpo/detail/1019.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7684176687,
+  "lat": 35.4293721,
+  "lon": 139.5149696,
+  "tags": {
+    "addr:block_number": "124",
+    "addr:city": "横浜市",
+    "addr:housenumber": "3",
+    "addr:province": "神奈川県",
+    "addr:quarter": "新橋町",
+    "addr:suburb": "泉区",
+    "branch": "横浜新橋町",
+    "brand": "LAWSON",
+    "brand:en": "LAWSON",
+    "brand:ja": "ローソン",
+    "brand:wikidata": "Q1557223",
+    "brand:wikipedia": "ja:ローソン",
+    "name": "ローソン",
+    "name:en": "Lawson",
+    "name:ja": "ローソン",
+    "name:ja-Hira": "ろーそん",
+    "name:ja-Latn": "Rōson",
+    "shop": "convenience",
+    "website": "https://www.e-map.ne.jp/p/lawson/dtl/223651/"
+  }
+},
+{
+  "type": "node",
+  "id": 7684176715,
+  "lat": 35.4276755,
+  "lon": 139.5153302,
+  "tags": {
+    "name": "石田サイクル",
+    "shop": "motorcycle_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 8465543869,
+  "lat": 35.4330076,
+  "lon": 139.5277440,
+  "tags": {
+    "amenity": "cafe",
+    "level": "0",
+    "name": "OHANA Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 8465543904,
+  "lat": 35.4385963,
+  "lon": 139.5217175,
+  "tags": {
+    "level": "1",
+    "name": "Bell Wood",
+    "note": "HAIR MAKE Bell・Wood",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 8465543905,
+  "lat": 35.4386352,
+  "lon": 139.5217186,
+  "tags": {
+    "amenity": "cafe",
+    "level": "0",
+    "name": "サザビー"
+  }
+},
+{
+  "type": "node",
+  "id": 8663691385,
+  "lat": 35.4392851,
+  "lon": 139.5185335,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "みどり薬局"
+  }
+},
+{
+  "type": "node",
+  "id": 8663691409,
+  "lat": 35.4311819,
+  "lon": 139.5175784,
+  "tags": {
+    "amenity": "community_centre",
+    "name": "横浜市新橋コミュニティハウス",
+    "website": "http://nakagawa.o.oo7.jp/shinbashi/index.html"
+  }
+},
+{
+  "type": "node",
+  "id": 8663691412,
+  "lat": 35.4266644,
+  "lon": 139.5121480,
+  "tags": {
+    "level": "1",
+    "name": "弥生台ケンネル",
+    "shop": "pet"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715138,
+  "lat": 35.4263924,
+  "lon": 139.5111053,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "level": "0",
+    "name": "華珍楼"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715139,
+  "lat": 35.4263810,
+  "lon": 139.5110345,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "とまと薬局"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715145,
+  "lat": 35.4260713,
+  "lon": 139.5106502,
+  "tags": {
+    "addr:block_number": "27",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0006",
+    "addr:province": "神奈川県",
+    "addr:quarter": "西が岡",
+    "addr:suburb": "泉区",
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "level": "1",
+    "name": "ポモドーロ",
+    "note": "パスタハウス Pomodoro",
+    "website": "https://italian-pomodoro.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715147,
+  "lat": 35.4263792,
+  "lon": 139.5098152,
+  "tags": {
+    "addr:block_number": "29",
+    "addr:city": "横浜市",
+    "addr:housenumber": "10",
+    "addr:postcode": "245-0008",
+    "addr:province": "神奈川県",
+    "addr:quarter": "弥生台",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "泉山手台薬局",
+    "operator": "日本調剤",
+    "website": "https://www.nicho.co.jp/tenpo/izumiyamatedai/"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715150,
+  "lat": 35.4269459,
+  "lon": 139.5081369,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "okonomiyaki;monjayaki",
+    "level": "0",
+    "name": "DEAR'S",
+    "note": "鉄板&GRILL DEAR'S"
+  }
+},
+{
+  "type": "node",
+  "id": 8663715153,
+  "lat": 35.4272424,
+  "lon": 139.5067210,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "みなみ薬局",
+    "website": "https://smy.bz/minami/"
+  }
+},
+{
+  "type": "node",
+  "id": 9224571743,
+  "lat": 35.4495177,
+  "lon": 139.5114085,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "善部妙蓮寺の曲題目",
+    "operator": "横浜市教育委員会文化財課",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9225542128,
+  "lat": 35.4531215,
+  "lon": 139.5055063,
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "female": "yes",
+    "male": "yes",
+    "toilets:disposal": "flush",
+    "unisex": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9234168351,
+  "lat": 35.4340964,
+  "lon": 139.5161634,
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9236610888,
+  "lat": 35.4333801,
+  "lon": 139.5135268,
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "source": "survey",
+    "toilets:disposal": "flush"
+  }
+},
+{
+  "type": "node",
+  "id": 9236610903,
+  "lat": 35.4330118,
+  "lon": 139.5126345,
+  "tags": {
+    "branch": "横浜泉新橋町店",
+    "brand": "7-ELEVEN",
+    "brand:en": "7-ELEVEN",
+    "brand:ja": "セブン-イレブン",
+    "brand:wikidata": "Q259340",
+    "level": "0",
+    "name": "セブン-イレブン",
+    "name:en": "7-Eleven",
+    "name:ja": "セブン-イレブン",
+    "name:ja-Hira": "せぶんいれぶん",
+    "name:ja-Latn": "Sebun Irebun",
+    "official_name:en": "Seven-Eleven",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+81 45 814 9123",
+    "shop": "convenience",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9249525422,
+  "lat": 35.4534459,
+  "lon": 139.5139499,
+  "tags": {
+    "name": "わだでんき",
+    "shop": "electronics",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9249525424,
+  "lat": 35.4531318,
+  "lon": 139.5141350,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "つかさ",
+    "operator": "つかさ",
+    "source": "survey",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9257632640,
+  "lat": 35.4372630,
+  "lon": 139.5116901,
+  "tags": {
+    "name": "カットサロン パール",
+    "shop": "hairdresser",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9573886718,
+  "lat": 35.4269749,
+  "lon": 139.5245567,
+  "tags": {
+    "information": "guidepost",
+    "name": "新宮前橋",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573886727,
+  "lat": 35.4269470,
+  "lon": 139.5264731,
+  "tags": {
+    "information": "guidepost",
+    "name": "伊勢堰橋",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573886736,
+  "lat": 35.4265498,
+  "lon": 139.5286316,
+  "tags": {
+    "information": "guidepost",
+    "name": "五軒橋",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573886745,
+  "lat": 35.4255056,
+  "lon": 139.5300116,
+  "tags": {
+    "information": "guidepost",
+    "name": "新代橋",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573897224,
+  "lat": 35.4294700,
+  "lon": 139.5136327,
+  "tags": {
+    "information": "map",
+    "name": "阿久和川まほろばの川案内図",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573902335,
+  "lat": 35.4278259,
+  "lon": 139.5173099,
+  "tags": {
+    "information": "map",
+    "name": "阿久和川まほろばの川案内図",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573902336,
+  "lat": 35.4278253,
+  "lon": 139.5172872,
+  "tags": {
+    "information": "map",
+    "name": "区内一周プロムナード",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9573902389,
+  "lat": 35.4279136,
+  "lon": 139.5172597,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452637,
+  "lat": 35.4294375,
+  "lon": 139.5367012,
+  "tags": {
+    "information": "board",
+    "name": "どんぐり広場",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452639,
+  "lat": 35.4294566,
+  "lon": 139.5366833,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452667,
+  "lat": 35.4288608,
+  "lon": 139.5355705,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452669,
+  "lat": 35.4284141,
+  "lon": 139.5357985,
+  "tags": {
+    "name": "チョウガヤト広場",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452672,
+  "lat": 35.4285507,
+  "lon": 139.5357603,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828452673,
+  "lat": 35.4285368,
+  "lon": 139.5357563,
+  "tags": {
+    "hiking": "yes",
+    "information": "map",
+    "name": "名瀬・上矢部市民の森",
+    "operator": "横浜市環境創造局　南部公園緑地事務所",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828474704,
+  "lat": 35.4274082,
+  "lon": 139.5341892,
+  "tags": {
+    "information": "board",
+    "name": "バンショウヤト入口",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828491307,
+  "lat": 35.4291747,
+  "lon": 139.5355598,
+  "tags": {
+    "information": "board",
+    "name": "北入口",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828491308,
+  "lat": 35.4288485,
+  "lon": 139.5354119,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828491309,
+  "lat": 35.4296033,
+  "lon": 139.5369130,
+  "tags": {
+    "hiking": "yes",
+    "information": "map",
+    "name": "名瀬・上矢部市民の森",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828491310,
+  "lat": 35.4296364,
+  "lon": 139.5368871,
+  "tags": {
+    "name": "どんぐり広場",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9828534418,
+  "lat": 35.4284879,
+  "lon": 139.5346237,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先危険　迂回して下さい",
+    "information": "board",
+    "name": "注意",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828534424,
+  "lat": 35.4284917,
+  "lon": 139.5348222,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828534428,
+  "lat": 35.4284510,
+  "lon": 139.5348825,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828534429,
+  "lat": 35.4284163,
+  "lon": 139.5348644,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、市民の森園路ではありません",
+    "information": "board",
+    "name": "注意",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828566524,
+  "lat": 35.4285463,
+  "lon": 139.5343561,
+  "tags": {
+    "name": "頂上広場",
+    "source": "survey",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9828566525,
+  "lat": 35.4285922,
+  "lon": 139.5343954,
+  "tags": {
+    "information": "board",
+    "name": "頂上広場",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828566526,
+  "lat": 35.4285967,
+  "lon": 139.5343763,
+  "tags": {
+    "hiking": "yes",
+    "information": "map",
+    "name": "名瀬・上矢部市民の森",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828566549,
+  "lat": 35.4284922,
+  "lon": 139.5345013,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、崖地あり",
+    "information": "board",
+    "name": "危険",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828724608,
+  "lat": 35.4285635,
+  "lon": 139.5357633,
+  "tags": {
+    "information": "board",
+    "name": "チョウガヤト入口",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828724610,
+  "lat": 35.4289353,
+  "lon": 139.5296489,
+  "tags": {
+    "information": "board",
+    "name": "西入口",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748337,
+  "lat": 35.4292598,
+  "lon": 139.5296239,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、市民の森園路ではありません",
+    "information": "board",
+    "name": "注意",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748343,
+  "lat": 35.4292353,
+  "lon": 139.5296331,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748363,
+  "lat": 35.4277825,
+  "lon": 139.5313407,
+  "tags": {
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748364,
+  "lat": 35.4277639,
+  "lon": 139.5313346,
+  "tags": {
+    "hiking": "yes",
+    "information": "map",
+    "name": "名瀬・上矢部市民の森",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748375,
+  "lat": 35.4277830,
+  "lon": 139.5316713,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、市民の森園路ではありません",
+    "information": "board",
+    "name": "注意",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748378,
+  "lat": 35.4278062,
+  "lon": 139.5316910,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、市民の森園路ではありません",
+    "information": "board",
+    "name": "注意",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748421,
+  "lat": 35.4290097,
+  "lon": 139.5329111,
+  "tags": {
+    "name": "美人が谷戸広場",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748422,
+  "lat": 35.4291610,
+  "lon": 139.5329279,
+  "tags": {
+    "information": "board",
+    "name": "美人が谷戸広場",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748440,
+  "lat": 35.4296301,
+  "lon": 139.5328179,
+  "tags": {
+    "information": "board",
+    "name": "美人が谷戸入口",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748442,
+  "lat": 35.4289965,
+  "lon": 139.5332769,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748458,
+  "lat": 35.4290121,
+  "lon": 139.5339334,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、市民の森園路ではありません",
+    "information": "board",
+    "name": "注意",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748469,
+  "lat": 35.4285373,
+  "lon": 139.5340675,
+  "tags": {
+    "board_type": "notice",
+    "description": "この先、崖地あり",
+    "information": "board",
+    "name": "危険",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9828748471,
+  "lat": 35.4285796,
+  "lon": 139.5339746,
+  "tags": {
+    "hiking": "yes",
+    "information": "guidepost",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10237818571,
+  "lat": 35.4473646,
+  "lon": 139.5259615,
+  "tags": {
+    "name": "メガネストア",
+    "shop": "optician"
+  }
+},
+{
+  "type": "node",
+  "id": 10237818573,
+  "lat": 35.4471832,
+  "lon": 139.5260500,
+  "tags": {
+    "name": "ネオ21",
+    "self_service": "yes",
+    "shop": "laundry",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 10237818574,
+  "lat": 35.4464638,
+  "lon": 139.5259179,
+  "tags": {
+    "name": "手作りクッキー工房piglet",
+    "shop": "pastry",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12417958592,
+  "lat": 35.4461939,
+  "lon": 139.5264275,
+  "tags": {
+    "amenity": "fast_food",
+    "branch": "緑園都市店",
+    "brand": "マクドナルド",
+    "delivery": "yes",
+    "drive_through": "yes",
+    "name": "マクドナルド",
+    "name:en": "McDonald's",
+    "name:ja": "マクドナルド",
+    "name:ja-Hira": "まくどなるど",
+    "name:ja-Latn": "Makudonarudo",
+    "operator": "日本マクドナルド",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14071062501,
+  "lat": 35.4496557,
+  "lon": 139.5141730,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "ramen",
+    "name": "ラーメンショップ 希望ヶ丘店",
+    "name:en": "Ramen Shop Kibogaoka",
+    "opening_hours": "Mo-Su 07:00-20:00"
+  }
+},
+{
+  "type": "way",
+  "id": 125756648,
+  "center": {
+    "lat": 35.4257755,
+    "lon": 139.5105995
+  },
+  "tags": {
+    "highway": "footway",
+    "name": "柏尾通り大山道",
+    "source": "YahooJapan/ALPSMAP"
+  }
+},
+{
+  "type": "way",
+  "id": 156583596,
+  "center": {
+    "lat": 35.4503968,
+    "lon": 139.5386850
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "name": "ふれあい桜橋",
+    "source": "bing,survey"
+  }
+},
+{
+  "type": "way",
+  "id": 156597519,
+  "center": {
+    "lat": 35.4507033,
+    "lon": 139.5347981
+  },
+  "tags": {
+    "leisure": "park",
+    "loc_name": "大池公園",
+    "name": "こども自然公園",
+    "source": "http://www.city.yokohama.lg.jp/asahi/guide/shisetsu/midori/park/kodomoshizen/"
+  }
+},
+{
+  "type": "way",
+  "id": 158316898,
+  "center": {
+    "lat": 35.4520502,
+    "lon": 139.5350418
+  },
+  "tags": {
+    "leisure": "pitch",
+    "source": "bing",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 166701047,
+  "center": {
+    "lat": 35.4425908,
+    "lon": 139.5231776
+  },
+  "tags": {
+    "bicycle": "dismount",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "四季の径",
+    "name:ja-Hira": "しきのみち",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 175369027,
+  "center": {
+    "lat": 35.4256514,
+    "lon": 139.5155485
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "桂坂公園"
+  }
+},
+{
+  "type": "way",
+  "id": 175429049,
+  "center": {
+    "lat": 35.4287845,
+    "lon": 139.5080276
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "弥生台北公園"
+  }
+},
+{
+  "type": "way",
+  "id": 177575694,
+  "center": {
+    "lat": 35.4417083,
+    "lon": 139.5198049
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園子易谷公園",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 238305296,
+  "center": {
+    "lat": 35.4508010,
+    "lon": 139.5133323
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町こなら公園",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245301262,
+  "center": {
+    "lat": 35.4488941,
+    "lon": 139.5336793
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245301263,
+  "center": {
+    "lat": 35.4499844,
+    "lon": 139.5349384
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245301265,
+  "center": {
+    "lat": 35.4483568,
+    "lon": 139.5299503
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245305494,
+  "center": {
+    "lat": 35.4483857,
+    "lon": 139.5321198
+  },
+  "tags": {
+    "name": "ピクニック広場",
+    "source": "survey; Bing",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "way",
+  "id": 245305700,
+  "center": {
+    "lat": 35.4481345,
+    "lon": 139.5305523
+  },
+  "tags": {
+    "leisure": "playground",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245310637,
+  "center": {
+    "lat": 35.4476479,
+    "lon": 139.5317513
+  },
+  "tags": {
+    "name": "こども自然公園青少年野外活動センター",
+    "source": "survey; Bing",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "way",
+  "id": 245319454,
+  "center": {
+    "lat": 35.4496438,
+    "lon": 139.5348660
+  },
+  "tags": {
+    "name": "万騎が原ちびっこ動物園",
+    "source": "survey; Bing",
+    "tourism": "zoo"
+  }
+},
+{
+  "type": "way",
+  "id": 245319455,
+  "center": {
+    "lat": 35.4517543,
+    "lon": 139.5364990
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245319456,
+  "center": {
+    "lat": 35.4527290,
+    "lon": 139.5352640
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245319457,
+  "center": {
+    "lat": 35.4488518,
+    "lon": 139.5338857
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "梅林",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245319573,
+  "center": {
+    "lat": 35.4491720,
+    "lon": 139.5355747
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 245334867,
+  "center": {
+    "lat": 35.4479175,
+    "lon": 139.5334662
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "ドーナツ広場",
+    "source": "survey; Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 272352909,
+  "center": {
+    "lat": 35.4498331,
+    "lon": 139.5379092
+  },
+  "tags": {
+    "leisure": "playground",
+    "name": "とりでの森",
+    "playground": "playhouse",
+    "source": "Bing,Survey"
+  }
+},
+{
+  "type": "way",
+  "id": 272352910,
+  "center": {
+    "lat": 35.4528312,
+    "lon": 139.5382961
+  },
+  "tags": {
+    "name": "バーベキュー広場",
+    "source": "Bing,Survey",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "way",
+  "id": 272352968,
+  "center": {
+    "lat": 35.4491370,
+    "lon": 139.5379174
+  },
+  "tags": {
+    "leisure": "playground",
+    "source": "Bing,Survey"
+  }
+},
+{
+  "type": "way",
+  "id": 279260796,
+  "center": {
+    "lat": 35.4261548,
+    "lon": 139.5271204
+  },
+  "tags": {
+    "addr:block_number": "146",
+    "addr:city": "横浜市",
+    "addr:housenumber": "2",
+    "addr:postcode": "245-0003",
+    "addr:province": "神奈川県",
+    "addr:quarter": "岡津町",
+    "addr:suburb": "泉区",
+    "alt_name:en": "Hamazushi",
+    "amenity": "fast_food",
+    "brand": "はま寿司",
+    "brand:en": "HAMA-SUSHI",
+    "brand:ja": "はま寿司",
+    "brand:wikidata": "Q17220385",
+    "brand:wikipedia": "ja:はま寿司",
+    "building": "yes",
+    "cuisine": "sushi",
+    "landuse": "retail",
+    "name": "はま寿司",
+    "name:en": "Hamasushi",
+    "name:ja": "はま寿司",
+    "takeaway": "yes",
+    "website": "https://maps.hamazushi.com/jp/detail/5174.html"
+  }
+},
+{
+  "type": "way",
+  "id": 279260799,
+  "center": {
+    "lat": 35.4253954,
+    "lon": 139.5268661
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "branch": "岡津店",
+    "brand": "サンドラッグ",
+    "brand:en": "Sundrug",
+    "brand:ja": "サンドラッグ",
+    "brand:wikidata": "Q11305867",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "landuse": "retail",
+    "name": "サンドラッグ",
+    "name:en": "Sundrug",
+    "name:ja": "サンドラッグ"
+  }
+},
+{
+  "type": "way",
+  "id": 279484431,
+  "center": {
+    "lat": 35.4263793,
+    "lon": 139.5276227
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "brand": "ジョナサン",
+    "brand:en": "Jonathan's",
+    "brand:ja": "ジョナサン",
+    "brand:wikidata": "Q11310628",
+    "building": "yes",
+    "cuisine": "italian;japanese",
+    "landuse": "retail",
+    "name": "ジョナサン",
+    "name:en": "Jonathan's",
+    "name:ja": "ジョナサン",
+    "name:ja_rm": "jonasan",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 279484439,
+  "center": {
+    "lat": 35.4257622,
+    "lon": 139.5276978
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "せんざん焼肉倶楽部"
+  }
+},
+{
+  "type": "way",
+  "id": 282460558,
+  "center": {
+    "lat": 35.4529124,
+    "lon": 139.5311187
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "万騎ヶ原第十公園",
+    "source": "Bing 2007-04"
+  }
+},
+{
+  "type": "way",
+  "id": 282460581,
+  "center": {
+    "lat": 35.4529748,
+    "lon": 139.5309095
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "万騎が原第十公園",
+    "source": "Bing 2007-04"
+  }
+},
+{
+  "type": "way",
+  "id": 283292148,
+  "center": {
+    "lat": 35.4410882,
+    "lon": 139.5314022
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "名瀬町 第三公園"
+  }
+},
+{
+  "type": "way",
+  "id": 289989570,
+  "center": {
+    "lat": 35.4280252,
+    "lon": 139.5161611
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "branch": "弥生台店",
+    "landuse": "retail",
+    "name": "藍屋"
+  }
+},
+{
+  "type": "way",
+  "id": 289989572,
+  "center": {
+    "lat": 35.4263062,
+    "lon": 139.5127695
+  },
+  "tags": {
+    "branch": "横浜西が岡店",
+    "brand": "いなげや",
+    "brand:en": "Inageya",
+    "brand:ja": "いなげや",
+    "brand:wikidata": "Q17193392",
+    "brand:wikipedia": "ja:いなげや",
+    "landuse": "retail",
+    "name": "いなげや",
+    "name:en": "Inageya",
+    "name:ja": "いなげや",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 296963701,
+  "center": {
+    "lat": 35.4252262,
+    "lon": 139.5285864
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "上矢部あおぞら公園"
+  }
+},
+{
+  "type": "way",
+  "id": 298219587,
+  "center": {
+    "lat": 35.4305726,
+    "lon": 139.5242421
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "岡津公園"
+  }
+},
+{
+  "type": "way",
+  "id": 298236946,
+  "center": {
+    "lat": 35.4267534,
+    "lon": 139.5269800
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "源吉兆庵",
+    "shop": "confectionery"
+  }
+},
+{
+  "type": "way",
+  "id": 298241965,
+  "center": {
+    "lat": 35.4254413,
+    "lon": 139.5239498
+  },
+  "tags": {
+    "branch": "岡津店",
+    "landuse": "retail",
+    "name": "スーパー TAIGA",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 298241981,
+  "center": {
+    "lat": 35.4265108,
+    "lon": 139.5137459
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "西が岡公園"
+  }
+},
+{
+  "type": "way",
+  "id": 332424756,
+  "center": {
+    "lat": 35.4395380,
+    "lon": 139.5269052
+  },
+  "tags": {
+    "leisure": "playground",
+    "source": "Bing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 332653029,
+  "center": {
+    "lat": 35.4395533,
+    "lon": 139.5270794
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園東公園",
+    "source": "Bing;survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 342225880,
+  "center": {
+    "lat": 35.4377499,
+    "lon": 139.5253618
+  },
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "highway": "footway",
+    "horse": "no",
+    "name": "フェリス女学院大学緑園キャンアパ内歩道",
+    "surface": "paved",
+    "width": "２−５m"
+  }
+},
+{
+  "type": "way",
+  "id": 489064955,
+  "center": {
+    "lat": 35.4302465,
+    "lon": 139.5062155
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "弥生台駅前公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 499830565,
+  "center": {
+    "lat": 35.4419566,
+    "lon": 139.5048902
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "阿久和 大久保原公園"
+  }
+},
+{
+  "type": "way",
+  "id": 501341511,
+  "center": {
+    "lat": 35.4527496,
+    "lon": 139.5258381
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "柏町北公園"
+  }
+},
+{
+  "type": "way",
+  "id": 501341910,
+  "center": {
+    "lat": 35.4508576,
+    "lon": 139.5256854
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "柏葉谷公園"
+  }
+},
+{
+  "type": "way",
+  "id": 501343356,
+  "center": {
+    "lat": 35.4490912,
+    "lon": 139.5237202
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "須郷谷公園"
+  }
+},
+{
+  "type": "way",
+  "id": 501345116,
+  "center": {
+    "lat": 35.4418930,
+    "lon": 139.5288239
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園北ノ入公園",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 503005060,
+  "center": {
+    "lat": 35.4278647,
+    "lon": 139.5099136
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "弥生台東公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 503133981,
+  "center": {
+    "lat": 35.4256422,
+    "lon": 139.5303020
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "大上なかよし公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505070110,
+  "center": {
+    "lat": 35.4491580,
+    "lon": 139.5071674
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "阿久和東公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505550332,
+  "center": {
+    "lat": 35.4512022,
+    "lon": 139.5075438
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "阿久和東第三公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505551215,
+  "center": {
+    "lat": 35.4496914,
+    "lon": 139.5052251
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "阿久和東第二公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505958545,
+  "center": {
+    "lat": 35.4370840,
+    "lon": 139.5198183
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園東田谷公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505959149,
+  "center": {
+    "lat": 35.4450932,
+    "lon": 139.5239075
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園須郷台公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505959695,
+  "center": {
+    "lat": 35.4398402,
+    "lon": 139.5166643
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園神明谷公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505959871,
+  "center": {
+    "lat": 35.4368804,
+    "lon": 139.5228503
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "緑園稲荷谷公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 505962000,
+  "center": {
+    "lat": 35.4264935,
+    "lon": 139.5063724
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "弥生台南公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506153918,
+  "center": {
+    "lat": 35.4307435,
+    "lon": 139.5175769
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋宮古公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506154655,
+  "center": {
+    "lat": 35.4391722,
+    "lon": 139.5136265
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋神明谷公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 506155387,
+  "center": {
+    "lat": 35.4375747,
+    "lon": 139.5137040
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋神明谷第二公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 506155998,
+  "center": {
+    "lat": 35.4346168,
+    "lon": 139.5146911
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋第一公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506156630,
+  "center": {
+    "lat": 35.4345188,
+    "lon": 139.5078551
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "順礼坂公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506159092,
+  "center": {
+    "lat": 35.4363712,
+    "lon": 139.5112675
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋順礼坂公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506160413,
+  "center": {
+    "lat": 35.4367894,
+    "lon": 139.5081043
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋小谷公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 506427052,
+  "center": {
+    "lat": 35.4285091,
+    "lon": 139.5228072
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "岡津鷹匠町公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506430782,
+  "center": {
+    "lat": 35.4338743,
+    "lon": 139.5179466
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "岡津第一公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 506431457,
+  "center": {
+    "lat": 35.4340406,
+    "lon": 139.5171729
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "岡津清治ケ谷公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506438518,
+  "center": {
+    "lat": 35.4326998,
+    "lon": 139.5271025
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "岡津宮ノ谷公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 506455241,
+  "center": {
+    "lat": 35.4346897,
+    "lon": 139.5054850
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "泉新橋公園",
+    "source": "bing2017"
+  }
+},
+{
+  "type": "way",
+  "id": 506846191,
+  "center": {
+    "lat": 35.4302527,
+    "lon": 139.5118852
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "給田町公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 508182437,
+  "center": {
+    "lat": 35.4399060,
+    "lon": 139.5319708
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "名瀬町第一公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 508183370,
+  "center": {
+    "lat": 35.4395863,
+    "lon": 139.5339165
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "名瀬町第二公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 508203207,
+  "center": {
+    "lat": 35.4503281,
+    "lon": 139.5203260
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町南公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509518957,
+  "center": {
+    "lat": 35.4507426,
+    "lon": 139.5221292
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "柏町丸山公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509563556,
+  "center": {
+    "lat": 35.4507303,
+    "lon": 139.5147662
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509564456,
+  "center": {
+    "lat": 35.4510948,
+    "lon": 139.5128200
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町第一公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509565151,
+  "center": {
+    "lat": 35.4526841,
+    "lon": 139.5093349
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町第二公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509577823,
+  "center": {
+    "lat": 35.4530190,
+    "lon": 139.5200801
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町第三公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509578328,
+  "center": {
+    "lat": 35.4524172,
+    "lon": 139.5207170
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町第四公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509580185,
+  "center": {
+    "lat": 35.4517845,
+    "lon": 139.5138370
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "善部町第五公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 509730591,
+  "center": {
+    "lat": 35.4534608,
+    "lon": 139.5117980
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "中ノ原公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 527183202,
+  "center": {
+    "lat": 35.4520884,
+    "lon": 139.5258975
+  },
+  "tags": {
+    "area": "yes",
+    "highway": "pedestrian",
+    "name": "みなみまき みんなのひろば"
+  }
+},
+{
+  "type": "way",
+  "id": 686117740,
+  "center": {
+    "lat": 35.4266599,
+    "lon": 139.5234925
+  },
+  "tags": {
+    "building": "yes",
+    "name": "タイヤセレクト岡津店",
+    "shop": "tyres"
+  }
+},
+{
+  "type": "way",
+  "id": 774635322,
+  "center": {
+    "lat": 35.4477556,
+    "lon": 139.5076039
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "branch": "三ツ境店",
+    "brand": "ドミノ",
+    "brand:en": "Domino's",
+    "brand:ja": "ドミノ",
+    "brand:wikidata": "Q839466",
+    "brand:wikipedia": "ja:ドミノ・ピザ",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "ドミノ",
+    "name:en": "Domino's",
+    "name:ja": "ドミノ",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 787532581,
+  "center": {
+    "lat": 35.4511155,
+    "lon": 139.5253998
+  },
+  "tags": {
+    "amenity": "post_office",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 787532651,
+  "center": {
+    "lat": 35.4512486,
+    "lon": 139.5279759
+  },
+  "tags": {
+    "addr:block_number": "135",
+    "addr:city": "横浜市",
+    "addr:housenumber": "8",
+    "addr:postcode": "2410835",
+    "addr:province": "神奈川県",
+    "addr:quarter": "柏町",
+    "addr:suburb": "旭区",
+    "branch": "南まきが原ほうさい殿",
+    "building": "yes",
+    "name": "葬儀の板橋",
+    "shop": "funeral_directors",
+    "website": "https://pkg.navitime.co.jp/toshu/spot/detail?code=0000000775"
+  }
+},
+{
+  "type": "way",
+  "id": 802351507,
+  "center": {
+    "lat": 35.4526452,
+    "lon": 139.5149275
+  },
+  "tags": {
+    "leisure": "playground",
+    "name": "南希望が丘中央会 子どもの遊び場",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 810162021,
+  "center": {
+    "lat": 35.4529695,
+    "lon": 139.5213461
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "name": "善部歩道橋"
+  }
+},
+{
+  "type": "way",
+  "id": 810162035,
+  "center": {
+    "lat": 35.4497208,
+    "lon": 139.5242794
+  },
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 810204682,
+  "center": {
+    "lat": 35.4401240,
+    "lon": 139.5266741
+  },
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 810480562,
+  "center": {
+    "lat": 35.4408686,
+    "lon": 139.5225852
+  },
+  "tags": {
+    "bicycle": "dismount",
+    "foot": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "四季の径",
+    "name:ja-Hira": "しきのみち",
+    "oneway": "no",
+    "sidewalk": "both"
+  }
+},
+{
+  "type": "way",
+  "id": 823020307,
+  "center": {
+    "lat": 35.4332128,
+    "lon": 139.5131147
+  },
+  "tags": {
+    "amenity": "post_office",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 823020335,
+  "center": {
+    "lat": 35.4259078,
+    "lon": 139.5141847
+  },
+  "tags": {
+    "addr:block_number": "4",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:province": "神奈川県",
+    "addr:quarter": "桂坂",
+    "addr:suburb": "泉区",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "中川地区センター",
+    "operator": "横浜市",
+    "website": "https://cgi.city.yokohama.lg.jp/shimin/chikucenter/center.php?d=c02100"
+  }
+},
+{
+  "type": "way",
+  "id": 828597153,
+  "center": {
+    "lat": 35.4426778,
+    "lon": 139.5145141
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 828597154,
+  "center": {
+    "lat": 35.4425090,
+    "lon": 139.5135879
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 828597156,
+  "center": {
+    "lat": 35.4433284,
+    "lon": 139.5119222
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 828597157,
+  "center": {
+    "lat": 35.4434253,
+    "lon": 139.5117136
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 828597158,
+  "center": {
+    "lat": 35.4434087,
+    "lon": 139.5115038
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 828597159,
+  "center": {
+    "lat": 35.4441962,
+    "lon": 139.5118141
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 828597160,
+  "center": {
+    "lat": 35.4443044,
+    "lon": 139.5126772
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "baseball"
+  }
+},
+{
+  "type": "way",
+  "id": 999085990,
+  "center": {
+    "lat": 35.4529972,
+    "lon": 139.5056473
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "阿久和富士見小金台公園",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1000388580,
+  "center": {
+    "lat": 35.4337970,
+    "lon": 139.5153974
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "新橋天神の森公園"
+  }
+},
+{
+  "type": "way",
+  "id": 1000657169,
+  "center": {
+    "lat": 35.4338811,
+    "lon": 139.5163089
+  },
+  "tags": {
+    "leisure": "playground",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1002704258,
+  "center": {
+    "lat": 35.4520743,
+    "lon": 139.5076813
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "source": "GSImaps/ort"
+  }
+},
+{
+  "type": "way",
+  "id": 1039723179,
+  "center": {
+    "lat": 35.4332749,
+    "lon": 139.5132454
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "憩いのまほろば"
+  }
+},
+{
+  "type": "way",
+  "id": 1039723180,
+  "center": {
+    "lat": 35.4309739,
+    "lon": 139.5128709
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "ふれあいのまほろば"
+  }
+},
+{
+  "type": "way",
+  "id": 1039723181,
+  "center": {
+    "lat": 35.4292134,
+    "lon": 139.5137836
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "出会いのまほろば"
+  }
+},
+{
+  "type": "way",
+  "id": 1039723182,
+  "center": {
+    "lat": 35.4274841,
+    "lon": 139.5191112
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "古えのまほろば"
+  }
+},
+{
+  "type": "way",
+  "id": 1039723189,
+  "center": {
+    "lat": 35.4278125,
+    "lon": 139.5178646
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "集いのまほろば"
+  }
+},
+{
+  "type": "way",
+  "id": 1127484383,
+  "center": {
+    "lat": 35.4261646,
+    "lon": 139.5114820
+  },
+  "tags": {
+    "addr:block_number": "3",
+    "addr:city": "横浜市",
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "1",
+    "addr:postcode": "245-0006",
+    "addr:province": "神奈川県",
+    "addr:quarter": "西が岡",
+    "addr:suburb": "泉区",
+    "amenity": "pharmacy",
+    "branch": "泉西が岡店",
+    "brand": "スギ薬局",
+    "brand:en": "Sugi Pharmacy",
+    "brand:ja": "スギ薬局",
+    "brand:wikidata": "Q11311460",
+    "brand:wikipedia": "ja:スギ薬局",
+    "building": "retail",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "スギ薬局",
+    "name:en": "Sugi Pharmacy",
+    "name:ja": "スギ薬局",
+    "website": "https://www.sugi-net.jp/tenpo/detail/433.html"
+  }
+},
+{
+  "type": "way",
+  "id": 1129257431,
+  "center": {
+    "lat": 35.4255092,
+    "lon": 139.5154655
+  },
+  "tags": {
+    "highway": "footway",
+    "name": "柏尾通り大山道",
+    "source": "aerial imagery"
+  }
+},
+{
+  "type": "way",
+  "id": 1214071425,
+  "center": {
+    "lat": 35.4432238,
+    "lon": 139.5136359
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "神明台スポーツ施設"
+  }
+},
+{
+  "type": "way",
+  "id": 1290031837,
+  "center": {
+    "lat": 35.4258258,
+    "lon": 139.5388120
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "上矢部羽沢第二公園",
+    "source": "GSI ortho"
+  }
+},
+{
+  "type": "way",
+  "id": 1290033129,
+  "center": {
+    "lat": 35.4259277,
+    "lon": 139.5392324
+  },
+  "tags": {
+    "leisure": "park",
+    "source": "Bing"
+  }
+}
+
+  ]
+}

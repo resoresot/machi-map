@@ -1,0 +1,9 @@
+# Python dependencies for scripts/build_assets.py, scripts/cut_sprite.py, scripts/build_fonts.py
+Pillow>=10.0.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+fonttools>=4.50.0
+brotli>=1.1.0
+
+# Optional: only needed when regenerating residential house infill with scripts/build_houses.py
+scipy>=1.13.0

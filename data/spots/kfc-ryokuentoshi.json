@@ -1,0 +1,215 @@
+{
+ "spot": {
+  "id": "kfc-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ケンタッキーフライドチキン 緑園都市店",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "food",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5217506,
+    35.4395498
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "osm:n7577910848"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園3-1-1",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "070-3318-1245",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://search.kfc.co.jp/map/278",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜21:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅前のフライドチキン店",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "フライドチキン",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "緑園都市駅の改札を出て左にあるフライドチキン店です。電車の帰りにチキンを持ち帰れます。ネット注文の配達にも対応しています。",
+   "state": "verified",
+   "evidenceIds": [
+    "kfc-ryokuentoshi-e1",
+    "kfc-ryokuentoshi-editorial-e-gate"
+   ],
+   "checkedAt": "2026-12-06"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.kfc.chicken.v2",
+  "priority": 45,
+  "minZoom": 15.9,
+  "publishState": "published",
+  "version": 7,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-06"
+ },
+ "evidence": [
+  {
+   "id": "kfc-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://search.kfc.co.jp/map/278",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "名称・住所・電話・10:00-21:00・2026/8/18〜9/2工事休業のお知らせ",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kfc-ryokuentoshi-e2",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/node/7577910848",
+   "sourceRecordId": "osm:n7577910848",
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "位置(OSMのwebsiteが同店舗ID 0278)(OSM原本 osm_20261201.json / ODbL)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "kfc-ryokuentoshi-editorial-e-gate",
+   "sourceType": "other",
+   "url": "https://www.e-aidem.com/aps/01_AE0930575112_detail.htm",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-06",
+   "checkedAt": "2026-12-06",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "店舗運営会社の求人で改札左を確認。配達は既存の公式店舗ページに掲載。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "family_meal"
+ ]
+}

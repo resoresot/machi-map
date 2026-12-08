@@ -1,0 +1,224 @@
+{
+ "spot": {
+  "id": "watts-with-ryokuentoshi",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "ワッツウィズ 相鉄ライフ緑園都市",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "kana": null,
+  "category": "shop",
+  "tags": [],
+  "position": {
+   "value": [
+    139.5230019,
+    35.4397991
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-pos"
+   ],
+   "checkedAt": "2026-12-01",
+   "note": "相鉄ライフ緑園都市フロアガイド2F(同じ建物のOSM位置 n1030340594)"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市泉区緑園4-1-2 相鉄ライフ緑園都市2F",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "phone": {
+   "value": "045-810-3951",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "officialUrl": {
+   "value": "https://sotetsu-life.com/shops/rt214/",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "hours": {
+   "value": {
+    "text": "10:00〜20:00",
+    "closed": "相鉄ライフ全館休業日"
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "shortNote": {
+   "value": "駅直結の100円ショップ",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "tagline": {
+   "value": "100円ショップ",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "description": {
+   "value": "駅直結の相鉄ライフ緑園都市2階にある100円ショップです。",
+   "state": "verified",
+   "evidenceIds": [
+    "watts-with-ryokuentoshi-e1",
+    "watts-with-ryokuentoshi-e2"
+   ],
+   "checkedAt": "2026-12-01"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "shop.zakka.v4",
+  "priority": 25,
+  "minZoom": 16.4,
+  "publishState": "withdrawn",
+  "publishNote": "掲載対象外",
+  "version": 6,
+  "createdAt": "2026-12-01",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "watts-with-ryokuentoshi-e1",
+   "sourceType": "official",
+   "url": "https://sotetsu-life.com/shops/rt214/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "2F・100円ショップ・電話・10:00-20:00",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "watts-with-ryokuentoshi-e2",
+   "sourceType": "official",
+   "url": "https://store.family.co.jp/points/18802",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄ライフの所在地 緑園4-1-2",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "watts-with-ryokuentoshi-pos",
+   "sourceType": "osm",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-01",
+   "checkedAt": "2026-12-01",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "相鉄ライフ緑園都市フロアガイド2F(同じ建物のOSM位置 n1030340594)",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": [
+  "daily"
+ ]
+}

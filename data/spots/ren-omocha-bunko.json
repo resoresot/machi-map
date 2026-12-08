@@ -1,0 +1,258 @@
+{
+ "spot": {
+  "id": "ren-omocha-bunko",
+  "regionId": "ryokuentoshi",
+  "name": {
+   "value": "おもちゃ文庫",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e1",
+    "ren-omocha-bunko-e2",
+    "ren-omocha-bunko-e6"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "kana": "おもちゃぶんこ",
+  "category": "public",
+  "tags": [
+   "park"
+  ],
+  "position": {
+   "value": [
+    139.524512,
+    35.449476
+   ],
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e6"
+   ],
+   "checkedAt": "2026-12-04",
+   "note": "osm:w810162036（サポートセンター連の建物中心）"
+  },
+  "positionPrecision": "building",
+  "entrance": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "address": {
+   "value": "横浜市旭区柏町59-2",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e2",
+    "ren-omocha-bunko-e6"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "phone": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "officialUrl": {
+   "value": null,
+   "state": "unverified",
+   "evidenceIds": [],
+   "checkedAt": null
+  },
+  "hours": {
+   "value": {
+    "text": "平日10:00〜16:00",
+    "closed": null
+   },
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e4"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "businessState": {
+   "value": "operating",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e1"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "shortNote": {
+   "value": "雨の日も無料で遊べる部屋",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e2",
+    "ren-omocha-bunko-e3",
+    "ren-omocha-bunko-e4"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "tagline": {
+   "value": "おもちゃと絵本",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e2",
+    "ren-omocha-bunko-e3",
+    "ren-omocha-bunko-e4"
+   ],
+   "checkedAt": "2026-12-04"
+  },
+  "description": {
+   "value": "雨の日にも親子で遊べる、サポートセンター連の室内のひろば。小さな子と保護者がおもちゃや絵本で無料で遊べます。一度に入れるのは3組まで。帰りに同じ建物のこんがり工房でパンも買えます。",
+   "state": "verified",
+   "evidenceIds": [
+    "ren-omocha-bunko-e2",
+    "ren-omocha-bunko-e3",
+    "ren-omocha-bunko-e4"
+   ],
+   "checkedAt": "2026-12-05"
+  },
+  "amenities": [
+   {
+    "key": "stroller",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "highchair",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "kids_menu",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "nursing_room",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "diaper_change",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "toilet",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "playground",
+    "value": "yes",
+    "evidenceIds": [
+     "ren-omocha-bunko-e2"
+    ],
+    "checkedAt": "2026-12-04",
+    "note": "室内でおもちゃや絵本で遊べます。"
+   },
+   {
+    "key": "parking",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "step_free",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   },
+   {
+    "key": "shade",
+    "value": "unknown",
+    "evidenceIds": [],
+    "checkedAt": null
+   }
+  ],
+  "assets": [],
+  "mapAssetId": "public.toys.v1",
+  "priority": 68,
+  "minZoom": 15.4,
+  "publishState": "published",
+  "version": 1,
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-05"
+ },
+ "evidence": [
+  {
+   "id": "ren-omocha-bunko-e1",
+   "sourceType": "field",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "現地確認",
+   "evidenceNote": "地元在住の運営者が実在を確認（2026-12-04）。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-omocha-bunko-e2",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/asahi/kosodate_kyoiku/kosodateshien/sonotanokoukyou.html",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "旭区がサポートセンター連の所在地とおもちゃや絵本で遊べるスペースを案内。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-omocha-bunko-e3",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/public/yokohama-minamimakigahara-homesupportcenterren-w026-20211101/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "相鉄不動産販売の取材記事。小さな子ども連れの利用と通常利用時は同時に3組までとの案内。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-omocha-bunko-e4",
+   "sourceType": "owner",
+   "url": null,
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "運営者提供の利用案内（2026-12-04）。保護者同伴で無料、平日10:00〜16:00。開室時間と料金は提供情報による。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-omocha-bunko-e5",
+   "sourceType": "municipal",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/tshokan/asahi/event/asa_dokusyo.files/0048_20260925.pdf#page=8",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "事実の確認のみ(文章・画像は転載しない)",
+   "evidenceNote": "旭図書館の2026年秋の案内に、おもちゃ文庫の乳幼児と保護者向けのおはなし会を掲載。定員8組はこの催しのもの。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ren-omocha-bunko-e6",
+   "sourceType": "osm",
+   "url": "https://www.openstreetmap.org/way/810162036",
+   "sourceRecordId": "osm:w810162036",
+   "retrievedAt": "2026-12-04",
+   "checkedAt": "2026-12-04",
+   "license": "ODbL-1.0 (© OpenStreetMap contributors)",
+   "evidenceNote": "OSM サポートセンター連の建物中心。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  }
+ ],
+ "featureHint": []
+}
