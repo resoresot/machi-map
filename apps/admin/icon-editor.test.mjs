@@ -110,3 +110,45 @@ test('restores the standard position only when the previously saved placement st
   assert.deepEqual(JSON.parse(response.body), { placement: null });
   assert.equal(JSON.parse((await send('/api/editor-state')).body).spots[0].placement, null);
 });
+
+test('local loopback mode works without Tailscale and rejects proxied or cross-origin requests', async (t) => {
+  let saved;
+  const server = makeIconEditorServer({
+    origin: 'http://127.0.0.1:5329',
+    publicOrigin: 'http://127.0.0.1:8787',
+    readPublicRelease: async () => ({
+      region: { center: [139.52, 35.44], sourceBounds: [139.5, 35.42, 139.54, 35.46] },
+      spots: [spot], assets: [],
+    }),
+    readFloors: async () => ({}),
+    readPublishedPlacements: async () => saved ? [saved] : [],
+    publishPlacement: async ({ expected, ...placement }) => {
+      saved = placement.level === null ? undefined : placement;
+      return saved ?? null;
+    },
+  });
+  server.listen(0, '127.0.0.1');
+  await once(server, 'listening');
+  t.after(() => server.close());
+  const localHeaders = { host: '127.0.0.1:5329' };
+  const send = (path, headers = localHeaders, body) => {
+    const content = body === undefined ? '' : JSON.stringify(body);
+    return new Promise((resolve, reject) => {
+      const req = request({
+        hostname: '127.0.0.1', port: server.address().port, path, method: content ? 'POST' : 'GET',
+        headers: content ? { 'content-type': 'application/json', ...headers, 'content-length': Buffer.byteLength(content) } : headers,
+      }, (res) => {
+        let value = '';
+        res.setEncoding('utf8').on('data', (chunk) => { value += chunk; });
+        res.on('end', () => resolve({ status: res.statusCode, headers: res.headers, body: value }));
+      });
+      req.on('error', reject);
+      req.end(content);
+    });
+  };
+  assert.equal((await send('/api/editor-state', localHeaders)).status, 200);
+  assert.equal((await send('/api/editor-state', { host: 'evil.example:5329' })).status, 403);
+  assert.equal((await send('/api/editor-state', { ...localHeaders, 'x-forwarded-host': '127.0.0.1:5329' })).status, 403);
+  assert.equal((await send('/api/placements', { ...localHeaders, origin: 'https://evil.example' }, draft)).status, 403);
+  assert.equal((await send('/api/placements', { ...localHeaders, origin: 'http://127.0.0.1:5329' }, draft)).status, 200);
+});

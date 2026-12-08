@@ -64,7 +64,9 @@ npm run dev:worker       # build → ローカルD1にmigration → wrangler dev
 
 ### 地図の絵の位置を調整する
 
-`npm run dev:icon-editor` は、位置編集専用の画面を `127.0.0.1:5329` で起動します。`EDITOR_ORIGIN` に Tailscale Serve の HTTPS オリジン、`EDITOR_TAILSCALE_LOGIN` に編集を許可する本人のログイン名、`EDITOR_PUBLIC_ORIGIN` に公開マップの HTTPS オリジンを設定します。入口は既存の管理画面と分け、Tailscale Serve を使って本人だけに開きます。
+`npm run dev:icon-editor` は、位置編集専用の画面をローカル（`http://127.0.0.1:5329`）で起動します。`EDITOR_PUBLIC_ORIGIN` に公開マップの URL（省略時はローカルの `http://127.0.0.1:8787`）を指定すれば、特別なツールなしで自分の PC のブラウザからそのまま位置調整できます（プロキシ経由のアクセスは既定で拒否されます）。
+
+任意でスマホなど別端末からアクセスしたい場合のみ、Tailscale Serve を併用して `EDITOR_ORIGIN`（HTTPS オリジン）と `EDITOR_TAILSCALE_LOGIN`（許可するログイン名）を設定できます。
 
 スポットを検索し、地図上で絵の位置を選んだ後、地盤高・2階・3階を選びます。「本番に反映」で保存した配置は、公開マップを開き直すと反映されます。案内先の住所・経路座標はスポットの原データを使います。公開側は現在掲載中のスポットの配置を読み取り専用で配信します。
 

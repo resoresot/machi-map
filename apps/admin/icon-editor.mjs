@@ -23,9 +23,12 @@ const TREE_DATASETS = new Map([
   ['station', { label: '駅前の木', file: appFile('../../packages/map-style/station-trees.json'), kind: 'geojson' }],
 ]);
 
-function httpsOrigin(value, label) {
+function parseOrigin(value, label, { allowLoopbackHttp = false } = {}) {
   const url = new URL(value);
-  if (url.protocol !== 'https:' || url.origin !== value) throw new Error(`${label} requires an exact HTTPS origin`);
+  const isLoopback = url.protocol === 'http:' && (url.hostname === LOOPBACK || url.hostname === 'localhost');
+  if (url.origin !== value || (url.protocol !== 'https:' && !(allowLoopbackHttp && isLoopback))) {
+    throw new Error(`${label} requires an exact HTTPS origin${allowLoopbackHttp ? ' or loopback HTTP origin' : ''}`);
+  }
   return url;
 }
 
@@ -44,12 +47,16 @@ async function loadPublicRelease(publicOrigin) {
 
 function isOwnerRequest(req, origin, tailscaleLogin) {
   const headers = req.headersDistinct;
-  const hasAlias = Object.keys(headers).some((name) => /^tailscale-(?:user-|app-capabilities)/.test(name.replaceAll('_', '-')) && name.includes('_'));
   const exact = (name, value) => headers[name]?.length === 1 && headers[name][0] === value;
-  return req.socket.remoteAddress === LOOPBACK && !hasAlias &&
-    exact('host', origin.host) && exact('x-forwarded-host', origin.host) &&
-    exact('x-forwarded-proto', 'https') && exact('tailscale-user-login', tailscaleLogin) &&
-    (req.method === 'GET' && !headers.origin || exact('origin', origin.origin));
+  const sameOrigin = req.method === 'GET' && !headers.origin || exact('origin', origin.origin);
+  if (req.socket.remoteAddress !== LOOPBACK || !exact('host', origin.host) || !sameOrigin) return false;
+  if (!tailscaleLogin) {
+    // Local loopback mode: refuse proxied requests so it cannot be accidentally exposed without auth.
+    return !headers['x-forwarded-host'] && !headers['x-forwarded-for'] && !headers['x-forwarded-proto'];
+  }
+  const hasAlias = Object.keys(headers).some((name) => /^tailscale-(?:user-|app-capabilities)/.test(name.replaceAll('_', '-')) && name.includes('_'));
+  return !hasAlias && exact('x-forwarded-host', origin.host) &&
+    exact('x-forwarded-proto', 'https') && exact('tailscale-user-login', tailscaleLogin);
 }
 
 function isPosition(value) {
@@ -163,12 +170,15 @@ async function readBody(req) {
 }
 
 export function makeIconEditorServer({
-  origin, tailscaleLogin, publicOrigin, readPublishedPlacements, publishPlacement,
+  origin = `http://${LOOPBACK}:${PORT}`, tailscaleLogin = '', publicOrigin = `http://${LOOPBACK}:8787`,
+  readPublishedPlacements, publishPlacement,
   readPublicRelease = () => loadPublicRelease(publicOrigin), readFloors = readFloorData,
 }) {
-  const url = httpsOrigin(origin, 'EDITOR_ORIGIN');
-  httpsOrigin(publicOrigin, 'EDITOR_PUBLIC_ORIGIN');
-  if (!tailscaleLogin || !/^[^\s,]+$/.test(tailscaleLogin)) throw new Error('EDITOR_TAILSCALE_LOGIN is required');
+  const remoteMode = Boolean(tailscaleLogin);
+  if (remoteMode && !/^[^\s,]+$/.test(tailscaleLogin)) throw new Error('EDITOR_TAILSCALE_LOGIN is invalid');
+  const url = parseOrigin(origin, 'EDITOR_ORIGIN', { allowLoopbackHttp: !remoteMode });
+  if (!remoteMode && url.protocol !== 'http:') throw new Error('Local mode requires a loopback HTTP EDITOR_ORIGIN');
+  parseOrigin(publicOrigin, 'EDITOR_PUBLIC_ORIGIN', { allowLoopbackHttp: true });
   const headers = {
     'cache-control': 'no-store',
     'content-security-policy': `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tiles.openfreemap.org https://cyberjapandata.gsi.go.jp; img-src 'self' data: blob: ${publicOrigin} https://cyberjapandata.gsi.go.jp; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'`,
@@ -247,11 +257,17 @@ export function makeIconEditorServer({
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { readPublishedPlacements, publishPlacement } = await import('./icon-placement-publish.mjs');
+  const tailscaleLogin = process.env.EDITOR_TAILSCALE_LOGIN || '';
+  const origin = process.env.EDITOR_ORIGIN || `http://${LOOPBACK}:${PORT}`;
+  const publicOrigin = process.env.EDITOR_PUBLIC_ORIGIN || `http://${LOOPBACK}:8787`;
   makeIconEditorServer({
-    origin: process.env.EDITOR_ORIGIN,
-    tailscaleLogin: process.env.EDITOR_TAILSCALE_LOGIN,
-    publicOrigin: process.env.EDITOR_PUBLIC_ORIGIN,
+    origin,
+    tailscaleLogin,
+    publicOrigin,
     readPublishedPlacements,
     publishPlacement,
-  }).listen(PORT, LOOPBACK, () => console.log(`Icon editor listening on ${LOOPBACK}:${PORT}`));
+  }).listen(PORT, LOOPBACK, () => {
+    const mode = tailscaleLogin ? `tailscale (${origin})` : `local (${origin})`;
+    console.log(`Icon editor listening on ${LOOPBACK}:${PORT} [${mode}]`);
+  });
 }
