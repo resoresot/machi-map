@@ -1,6 +1,6 @@
 import { useRef, useSyncExternalStore } from 'react';
 import { AMENITY_LABEL, CATEGORY_LABEL, type PublicSpot, type Release } from '@machi/domain';
-import { seasonalArtwork } from '../lib/assets';
+import { spotArtwork } from '../lib/assets';
 import { THEME } from '../lib/catalog';
 import { formatJaDate } from '../lib/civil-date';
 import { favorites } from '../lib/favorites';
@@ -38,7 +38,7 @@ export function SpotDetail({ spot, release, season = 'normal', onShare, onToast,
   const titleRef = useRef<HTMLHeadingElement>(null);
   const fav = useFavorite(spot.id);
   const theme = THEME[spot.category];
-  const asset = seasonalArtwork(release, spot.mapAssetId, season);
+  const asset = spotArtwork(release, spot, season);
   const artRatio = asset && asset.width > 0 && asset.height > 0 ? `${asset.width} / ${asset.height}` : undefined;
   const fromStation = distanceM(release.region.center, spot.position);
   const shown = spot.amenities.filter((a) => a.value !== 'no' || a.key === 'toilet' || a.key === 'parking');

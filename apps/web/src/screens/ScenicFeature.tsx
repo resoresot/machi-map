@@ -1,5 +1,5 @@
 import type { PublicFeature, PublicSpot, Release } from '@machi/domain';
-import { withBase } from '../lib/base';
+import { scenicSpotImage } from '../lib/assets';
 import { formatJaDate } from '../lib/civil-date';
 import { directionsUrl } from '../lib/routing';
 import { IBack, IMap, IPin, IShare } from '../components/icons';
@@ -75,7 +75,7 @@ export function ScenicFeature({ feature, release, onBack, onShare, onOpenSpot }:
           return (
             <section className="scenic-feature-scene" key={spot.id} aria-labelledby={`scenic-title-${spot.id}`}>
               <figure className="scenic-photo">
-                <img src={withBase(`/images/scenic/${spot.id}.webp`)} alt={`${spot.name}の眺め`} loading={idx === 0 ? 'eager' : 'lazy'} width={960} height={600} />
+                <img src={scenicSpotImage(spot.id)} alt={`${spot.name}の眺め`} loading={idx === 0 ? 'eager' : 'lazy'} width={960} height={600} />
               </figure>
               <div className="scenic-feature-copy">
                 {scene && <p className="scenic-sub">{scene.sub}</p>}
