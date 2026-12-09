@@ -9,10 +9,10 @@ import type { FeatureCollection } from 'geojson';
 import { floors as floorData } from '../lib/spot-floors';
 import sunStageGrounds from '../../../../packages/map-style/sunstage-grounds.json';
 import { fitSpritePadding, iconScale, KODOMO_SPOT_ID, mapSpotName, spriteAnchorY, spriteBounds, spriteCssPx, spriteSize, WIDE_KODOMO_ASSET } from './bubbles';
-import { assetById } from '../lib/assets';
+import { assetById, seasonalArtwork } from '../lib/assets';
 import { withBase } from '../lib/base';
 import { inBounds } from '../lib/geo';
-import { seasonalAssetId, type SeasonMode } from '../lib/season';
+import { type SeasonMode } from '../lib/season';
 import { addSceneryImage, availableScenery, availableTreeImage, LEGACY_SCENERY_IDS, HERO_TREE_ID, HERO_TREE_SCALE, RESIDENTIAL_TREE_SIZE, SCENERY_IDS, sceneryIconSize, STREET_TREE_ID, STREET_TREE_SCALE, TREE_IDS, TREE_SCALE, WINTER_TREE_IDS } from './scenery';
 import { buildBuildingMesh, type CampusFootprints } from './building-mesh';
 import { BUILDINGS_LAYER_ID, BuildingsLayer } from './buildings-layer';
@@ -119,7 +119,7 @@ function spotAssetId(release: Release, spot: PublicSpot): string {
 
 function overlayAsset(release: Release, spot: PublicSpot, season: SeasonMode) {
   const base = spotAssetId(release, spot);
-  return assetById(release, seasonalAssetId(base, season)) ?? assetById(release, base);
+  return seasonalArtwork(release, base, season);
 }
 
 export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref) {

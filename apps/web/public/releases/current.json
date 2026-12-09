@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "releaseId": "20261208-a27e77cea0",
+ "releaseId": "20261209-07c5ce2b0b",
  "regionId": "ryokuentoshi",
- "publishedAt": "2026-12-08T03:58:52.087Z",
- "snapshotPath": "releases/20261208-a27e77cea0/release.json",
- "snapshotSha256": "c113c51d9bbb390a30155aec6f14095c78df9a6dc2f0ea72575700c33568c179",
+ "publishedAt": "2026-12-09T11:26:44.595Z",
+ "snapshotPath": "releases/20261209-07c5ce2b0b/release.json",
+ "snapshotSha256": "3467098e33368068e2548a29829763510ab4d20177e403c58a42e82c5815994d",
  "counts": {
   "spots": 73,
   "features": 4,

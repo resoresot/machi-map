@@ -940,6 +940,7 @@
  },
  {
   "id": "shop.food.bento.v1",
+  "whiteMatte": true,
   "subject": "持ち帰り弁当を表す、梅干しご飯・唐揚げ・玉子焼き・ブロッコリー・プチトマトが入ったお弁当箱とお箸の温かい絵本風地図アイコン。",
   "fullIcon": true,
   "sourceTool": "OpenAI ImageGen",
@@ -947,6 +948,7 @@
  },
  {
   "id": "shop.food.teishoku.v1",
+  "whiteMatte": true,
   "subject": "定食店を表す、木のトレイにのった焼き魚・ご飯・味噌汁・お漬物・お箸の温かい絵本風地図アイコン。",
   "fullIcon": true,
   "sourceTool": "OpenAI ImageGen",
@@ -954,6 +956,7 @@
  },
  {
   "id": "public.pikkoro.v1",
+  "whiteMatte": true,
   "subject": "親と子のつどいの広場を表す、キルトマットの上の積み木・木のおもちゃ電車・開いた絵本の温かい絵本風地図アイコン。",
   "fullIcon": true,
   "sourceTool": "OpenAI ImageGen",

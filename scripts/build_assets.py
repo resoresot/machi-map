@@ -83,6 +83,21 @@ def visible_box(image):
     return box
 
 
+def clear_white_matte(image):
+    import cv2
+    import numpy as np
+
+    pixels = np.array(image.convert('RGBA'))
+    rgb_min = pixels[..., :3].min(axis=2)
+    rgb_max = pixels[..., :3].max(axis=2)
+    matte = (pixels[..., 3] < 96) | ((rgb_min >= 230) & (rgb_max - rgb_min <= 19))
+    # Clear only the outer connected region. White rice and highlights within the drawing remain opaque.
+    boundary = np.pad(matte.astype(np.uint8), 1, constant_values=1)
+    cv2.floodFill(boundary, None, (0, 0), 2, flags=4)
+    pixels[boundary[1:-1, 1:-1] == 2, 3] = 0
+    return Image.fromarray(pixels, 'RGBA')
+
+
 def small_icon(image, item):
     left, top, right, bottom = visible_box(image)
     if not item.get('fullIcon'):
@@ -112,7 +127,13 @@ def draw_asset(item, source, sprites, web):
             args.append('--no-shadow')
         if aid.startswith('deco.retail.'):
             args.append('--no-upscale')
-        result = subprocess.run(args, capture_output=True, text=True, check=True)
+        with tempfile.TemporaryDirectory() as temp:
+            if item.get('whiteMatte'):
+                cut_source = Path(temp) / 'cut-source.png'
+                with Image.open(source) as original:
+                    clear_white_matte(original).save(cut_source)
+                args[2] = str(cut_source)
+            result = subprocess.run(args, capture_output=True, text=True, check=True)
         meta = json.loads(result.stdout.strip().splitlines()[-1])
         if meta['magentaPixels'] > 200 or any(meta['corners']):
             print('WARN key quality', aid, meta['magentaPixels'], meta['corners'])
@@ -153,6 +174,7 @@ def rights(item, source, approved):
             'conversation': None,
             'conversationNote': None if 'sourceTool' in item else 'genimage logs the same conversation URL for every run (2026-12-01); not a reliable per-image record',
             'original': str(source.relative_to(ROOT)),
+            **({'matte': 'white-border-v1'} if item.get('whiteMatte') else {}),
             'prompt': item.get('subject'),
             'styleBlock': 'assets/source/style_block.txt',
             'reference': item.get('styleReference', 'assets/source/refs/mock_left_map.png (style only)' if aid == 'shop.cake.v1'
@@ -182,10 +204,12 @@ def winter_art(records, sprites, web, previous):
         cached = previous.get(aid)
         framing = 'painted-area-v1' if base in spot_ids else None
         reference_sha = by_id[base]['sha256'] if framing else None
+        matte = by_id.get(base, {}).get('source', {}).get('matte')
         sprite_files = [f'{aid}{suffix}' for suffix in ('.png', '@128.webp', '@256.webp', '@icon.png')]
         if (cached and cached['sha256'] == digest and cached['source']['tool'] == 'OpenAI ImageGen'
                 and cached['source'].get('framing') == framing
                 and cached['source'].get('referenceSha256') == reference_sha
+                and cached['source'].get('matte') == matte
                 and all((PUB / name).is_file() for name in sprite_files)):
             for name in sprite_files:
                 os.link(PUB / name, sprites / name)
@@ -208,7 +232,8 @@ def winter_art(records, sprites, web, previous):
         with Image.open(source) as artwork:
             if artwork.mode != 'RGBA' or artwork.getchannel('A').getextrema()[0] > 32:
                 raise ValueError(f'new Christmas artwork has no transparency: {base}')
-            crop = artwork.crop(visible_box(artwork))
+            image = clear_white_matte(artwork) if matte else artwork
+            crop = image.crop(visible_box(image))
             width, height = box[2] - box[0], box[3] - box[1]
             if framing:
                 # A narrower Christmas composition should not shrink in both directions.
@@ -240,6 +265,7 @@ def winter_art(records, sprites, web, previous):
             'source': {
                 'tool': 'OpenAI ImageGen', 'original': str(source.relative_to(ROOT)),
                 'reference': normal_reference, 'promptSet': 'assets/source/christmas-redraw/prompts.json',
+                **({'matte': matte} if matte else {}),
                 **({'framing': framing, 'referenceSha256': reference_sha} if framing else {}),
             },
             'sha256': digest,
@@ -310,7 +336,11 @@ def build(only_winter=False):
                     records.append(record)
         else:
             if PUB.exists():
-                shutil.copytree(PUB, sprites, copy_function=os.link)
+                rebuilt_files = [f'{aid}{suffix}' for aid in rebuilt_ids
+                                 for suffix in ('.png', '@128.webp', '@256.webp', '@icon.png')]
+                if (SRC / 'christmas-redraw').exists():
+                    rebuilt_files.extend(('*.christmas.*', '*.christmas@*'))
+                shutil.copytree(PUB, sprites, copy_function=os.link, ignore=shutil.ignore_patterns(*rebuilt_files))
             else:
                 sprites.mkdir()
             records = [r for r in existing_manifest if not r['id'].endswith('.christmas') and r['id'] not in rebuilt_ids]

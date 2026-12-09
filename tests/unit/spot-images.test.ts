@@ -1,7 +1,39 @@
+import { readFileSync } from 'node:fs';
+import sharp from 'sharp';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { loadSpotImages } from '../../apps/web/src/map/spot-images';
 
 afterEach(() => vi.useRealTimers());
+
+const whiteMatteSpots = ['public.pikkoro.v1', 'shop.food.teishoku.v1', 'shop.food.bento.v1'];
+
+it.each(whiteMatteSpots)('publishes both seasons of %s without a rectangular matte', async (id) => {
+  const { assets } = JSON.parse(readFileSync('assets/rights/manifest.json', 'utf8'));
+  for (const edition of [id, `${id}.christmas`]) {
+    const asset = assets.find((candidate: { id: string }) => candidate.id === edition);
+    expect(asset, edition).toBeDefined();
+    for (const url of [asset.url, asset.url2x, asset.detailUrl, asset.iconUrl]) {
+      const { data, info } = await sharp(`apps/web/public${url}`).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+      let left = info.width;
+      let right = -1;
+      let top = info.height;
+      let bottom = -1;
+      let painted = 0;
+      for (let y = 0; y < info.height; y++) {
+        for (let x = 0; x < info.width; x++) {
+          if (data[(y * info.width + x) * 4 + 3] < 240) continue;
+          left = Math.min(left, x);
+          right = Math.max(right, x);
+          top = Math.min(top, y);
+          bottom = Math.max(bottom, y);
+          painted++;
+        }
+      }
+      expect(painted, url).toBeGreaterThan(0);
+      expect(painted / ((right - left + 1) * (bottom - top + 1)), url).toBeLessThan(0.92);
+    }
+  }
+});
 
 describe('map artwork loading', () => {
   it('retries a dropped shop image with backoff before starting scenery and refreshes after registration', async () => {

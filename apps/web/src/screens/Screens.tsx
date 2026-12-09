@@ -1,7 +1,6 @@
 import { lazy, Suspense, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { CATEGORY_LABEL, normalizeForSearch, type PublicFeature, type PublicSpot, type Release } from '@machi/domain';
-import { assetById, seasonalArtwork } from '../lib/assets';
-import { withBase } from '../lib/base';
+import { assetById, scenicSpotImage, spotArtwork } from '../lib/assets';
 import { formatJaDate } from '../lib/civil-date';
 import { AMENITY_FILTERS, GROUPS, matchesAmenities, matchesGroup, type AmenityFilterKey, type GroupId } from '../lib/catalog';
 import { favorites } from '../lib/favorites';
@@ -29,7 +28,7 @@ export function Page({ title, onBack, children, className = '', art }: { title: 
 }
 
 export function SpotRow({ s, release, season, onOpen, extra, note, amenityNote }: { s: PublicSpot; release: Release; season: SeasonMode; onOpen: () => void; extra?: ReactNode; note?: string | null; amenityNote?: string | null }) {
-  const a = seasonalArtwork(release, s.mapAssetId, season);
+  const a = spotArtwork(release, s, season);
   return (
     <li className="spot-row">
       <button type="button" className="spot-row-main" onClick={onOpen}>
@@ -55,7 +54,7 @@ export function FeaturesScreen({ release, season, nav }: { release: Release; sea
       <ul className="feature-cards">
         {release.features.map((f) => {
           const a = assetById(release, f.assetId);
-          const coverUrl = f.id === 'scenic-spots' ? withBase('/images/scenic/shiki-train-plaza.webp') : a?.detailUrl;
+          const coverUrl = f.id === 'scenic-spots' ? scenicSpotImage('shiki-train-plaza') : a?.detailUrl;
           return (
             <li key={f.id}>
               <button type="button" className="feature-card" onClick={() => nav(`/f/${f.id}`)}>
@@ -76,7 +75,7 @@ export function FeaturesScreen({ release, season, nav }: { release: Release; sea
 }
 
 function CoverCollage({ f, release, season }: { f: PublicFeature; release: Release; season: SeasonMode }) {
-  return <span className="collage">{f.spotIds.slice(0, 3).map((id) => { const s = release.spots.find((x) => x.id === id); const a = s && seasonalArtwork(release, s.mapAssetId, season); return a ? <img key={id} src={a.url2x} alt="" /> : null; })}</span>;
+  return <span className="collage">{f.spotIds.slice(0, 3).map((id) => { const s = release.spots.find((x) => x.id === id); const a = s && spotArtwork(release, s, season); return a ? <img key={id} src={a.url2x} alt="" /> : null; })}</span>;
 }
 
 export function FeatureScreen({ id, release, season, nav, onShowOnMap, onShowCourse, onOpenSpot, onShare }: { id: string; release: Release; season: SeasonMode; nav: Nav; onShowOnMap: (f: PublicFeature) => void; onShowCourse?: (spotIds: string[], title: string) => void; onOpenSpot?: (id: string, feature: PublicFeature) => void; onShare: (f: PublicFeature) => void }) {

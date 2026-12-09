@@ -1,5 +1,5 @@
 import type { PublicFeature, PublicSpot, Release } from '@machi/domain';
-import { assetById, seasonalArtwork } from '../lib/assets';
+import { assetById, spotArtwork } from '../lib/assets';
 import { formatJaDate } from '../lib/civil-date';
 import type { SeasonMode } from '../lib/season';
 import { IBack, IMap, IShare } from '../components/icons';
@@ -280,7 +280,7 @@ function SpotGuideCard({ item, index, spot, release, season, onOpenSpot }: {
   season: SeasonMode;
   onOpenSpot: (id: string) => void;
 }) {
-  const art = seasonalArtwork(release, spot.mapAssetId, season);
+  const art = spotArtwork(release, spot, season);
   return (
     <li className="fg-stop">
       {typeof index === 'number' && <span className="fg-step-num" aria-hidden="true">{index + 1}</span>}
