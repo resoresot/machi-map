@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 're
 import { IClose } from './icons';
 
 export type SheetState = 'peek' | 'half' | 'full';
-const RATIO: Record<SheetState, number> = { peek: 0.34, half: 0.62, full: 0.92 };
+const MAX_RATIO: Record<SheetState, number> = { peek: 0.46, half: 0.62, full: 0.92 };
 const SHEET_STATES = ['peek', 'half', 'full'] as const;
 type Gesture = {
   pointerId: number;
@@ -27,7 +27,6 @@ export function BottomSheet({ open, wide, onClose, onHeight, children, label, re
     onStateChange?.(val);
   };
   const [drag, setDrag] = useState<number | null>(null);
-  const [measuredPeek, setMeasuredPeek] = useState(0);
   const start = useRef<Gesture | null>(null);
   const ref = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
@@ -36,23 +35,20 @@ export function BottomSheet({ open, wide, onClose, onHeight, children, label, re
   useEffect(() => { setState('peek'); bodyRef.current?.scrollTo({ top: 0 }); }, [resetKey]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { start.current = null; setDrag(null); }, [open, wide, resetKey]);
   const avail = vh - 64; // above bottom nav
-  const maxPeek = Math.round(avail * 0.46);
-  const isAutoPeek = !wide && state === 'peek' && drag == null;
-  const fixedH = drag ?? Math.round(avail * RATIO[state]);
+  const maxHeight = Math.round(avail * MAX_RATIO[state]);
   useLayoutEffect(() => {
     if (!open || wide) { onHeight(0); return; }
-    if (!isAutoPeek) { onHeight(Math.min(fixedH, Math.round(avail * RATIO.half))); return; }
     const el = ref.current;
     if (!el) return;
     const report = () => {
-      const mh = Math.min(Math.round(el.getBoundingClientRect().height), maxPeek);
-      if (mh > 0) { setMeasuredPeek(mh); onHeight(mh); }
+      // Leave a usable map area for camera padding even when the sheet is expanded.
+      onHeight(Math.min(el.offsetHeight, Math.round(avail * MAX_RATIO.half)));
     };
     report();
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(report) : null;
     ro?.observe(el);
     return () => ro?.disconnect();
-  }, [open, wide, isAutoPeek, fixedH, avail, maxPeek, onHeight, resetKey]);
+  }, [open, wide, avail, maxHeight, drag, onHeight, resetKey]);
   useEffect(() => {
     if (!open) return;
     const f = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -62,12 +58,11 @@ export function BottomSheet({ open, wide, onClose, onHeight, children, label, re
   useEffect(() => { if (open) ref.current?.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true }); }, [open, resetKey]);
 
   if (!open) return null;
-  const currentH = isAutoPeek ? (measuredPeek || Math.round(ref.current?.getBoundingClientRect().height ?? 210)) : fixedH;
   const onDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (wide || start.current || !e.isPrimary || e.button !== 0 || !(e.target instanceof Element)) return;
     if (e.target.closest('a, input, textarea, select, .sheet-close, .fav-btn, button:not(.sheet-handle)')) return;
     start.current = {
-      pointerId: e.pointerId, y: e.clientY, h: currentH, lastY: e.clientY,
+      pointerId: e.pointerId, y: e.clientY, h: e.currentTarget.offsetHeight, lastY: e.clientY,
       fromHandle: !!e.target.closest('.sheet-handle'), mode: 'pending',
     };
   };
@@ -115,9 +110,7 @@ export function BottomSheet({ open, wide, onClose, onHeight, children, label, re
   };
   const sheetStyle: React.CSSProperties | undefined = wide
     ? style
-    : isAutoPeek
-      ? { ...style, height: 'auto', maxHeight: maxPeek }
-      : { ...style, height: fixedH };
+    : drag == null ? { ...style, maxHeight } : { ...style, height: drag };
   return (
     <div ref={ref} className={`sheet${wide ? ' is-wide' : ''}${drag != null ? ' is-dragging' : ''} st-${state}`} style={sheetStyle} role="dialog" aria-modal="false" aria-label={label}
       onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onCancel}

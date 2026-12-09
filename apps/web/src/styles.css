@@ -120,8 +120,8 @@ img { user-select: none; -webkit-user-drag: none; }
 .sheet-handle { position: relative; flex: none; height: 22px; border: 0; background: none; display: grid; place-items: center; touch-action: none; cursor: grab; margin-top: 14px; }
 .sheet-handle span { width: 42px; height: 4px; border-radius: 4px; background: #D9CCB8; }
 .sheet-close { position: absolute; top: 34px; right: 12px; z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); color: var(--muted); display: grid; place-items: center; box-shadow: var(--shadow); }
-.sheet-body { position: relative; z-index: 1; flex: 1; background: var(--paper); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
-.sheet.is-wide { top: calc(var(--header-h) + env(safe-area-inset-top)); bottom: 0; left: auto; right: 0; width: 420px; border-radius: 26px 0 0 0; }
+.sheet-body { position: relative; z-index: 1; flex: 1 1 auto; min-height: 0; background: var(--paper); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.sheet.is-wide { top: calc(var(--header-h) + env(safe-area-inset-top)); bottom: auto; left: auto; right: 0; width: 420px; max-height: calc(100dvh - var(--header-h) - env(safe-area-inset-top)); border-radius: 26px 0 0 26px; }
 .sheet.is-wide .sheet-body { padding-top: 26px; }
 .sheet.is-wide .sheet-close { top: 24px; }
 
@@ -288,7 +288,6 @@ img { user-select: none; -webkit-user-drag: none; }
   .bottom-nav button.is-on { background: #fff; box-shadow: var(--shadow); }
   .app { grid-template-rows: auto 1fr; }
   .page-layer.is-wide { bottom: 0; }
-  .sheet.is-wide { bottom: 0; }
   .feature-cover { max-height: 132px; }
   .toast { bottom: 24px; }
 }
@@ -341,7 +340,6 @@ img { user-select: none; -webkit-user-drag: none; }
 .peek-go { background: #B9434D; color: #fff; }
 .peek-more, .peek-share { border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); }
 .peek-share { flex: 0 0 40px; }
-.detail { padding-bottom: 16px; }
 
 /* ---------------- seasonal theme: Christmas mode ---------------- */
 .brand-garland { position: absolute; top: env(safe-area-inset-top); left: 0; right: 0; width: 100%; height: 24px; pointer-events: none; z-index: 3; }

@@ -4,6 +4,59 @@ import { expect, mapState, noGeoPrompt, shot, waitMapSettled } from './helpers';
 const STATION: [number, number] = [139.5218816, 35.4394435];
 
 test.describe('地図トップ', () => {
+  test('詳細パネルは本文の高さに収まり、画面を越える本文はスクロールして末尾の操作まで届く @core', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 784 });
+    await page.goto('/s/familymart-ryokuentoshi-higashiguchi?season=christmas');
+    const sheet = page.getByRole('dialog', { name: 'ファミリーマート 緑園都市駅東口店の詳細' });
+    await expect(sheet).toBeVisible();
+    await sheet.getByRole('button', { name: '詳しく見る' }).click();
+    const body = sheet.locator('.sheet-body');
+    const desc = body.locator('.detail-desc');
+    await expect(desc).toBeVisible();
+    await expect(sheet).toHaveClass(/\bst-full\b/);
+    await expect(sheet.getByRole('link', { name: /ルート案内/ })).toBeVisible();
+    await expect(sheet.getByRole('link', { name: '電話' })).toBeVisible();
+    await expect(sheet.getByRole('button', { name: '共有' })).toBeVisible();
+
+    const ctaBottomGap = () => sheet.evaluate((el) => {
+      const actions = [...el.querySelectorAll('.cta-bar a, .cta-bar button')];
+      const lastBottom = Math.max(...actions.map((node) => node.getBoundingClientRect().bottom));
+      return Math.round(el.getBoundingClientRect().bottom - lastBottom);
+    });
+    await expect.poll(ctaBottomGap).toBeGreaterThanOrEqual(0);
+    await expect.poll(ctaBottomGap).toBeLessThanOrEqual(20);
+    await expect.poll(() => body.evaluate((el) => el.scrollHeight - el.clientHeight)).toBeLessThanOrEqual(2);
+
+    await page.setViewportSize({ width: 360, height: 540 });
+    await desc.evaluate((el) => { el.textContent = (el.textContent ?? '').repeat(14); });
+    await expect.poll(() => body.evaluate((el) => el.scrollHeight - el.clientHeight)).toBeGreaterThan(150);
+    await body.evaluate((el) => el.scrollTo({ top: el.scrollHeight }));
+    await expect.poll(() => body.evaluate((el) => el.scrollTop)).toBeGreaterThan(100);
+    const ctaInSheet = await sheet.evaluate((el) => {
+      const s = el.getBoundingClientRect();
+      const c = el.querySelector('.cta-bar')!.getBoundingClientRect();
+      return c.top >= s.top && c.bottom <= s.bottom + 1;
+    });
+    expect(ctaInSheet).toBe(true);
+
+    const fullH = (await sheet.boundingBox())!.height;
+    await sheet.locator('.sheet-handle').click();
+    await expect(sheet).toHaveClass(/\bst-half\b/);
+    await expect.poll(async () => (await sheet.boundingBox())!.height).toBeLessThan(fullH - 40);
+    await sheet.locator('.sheet-handle').click();
+    await expect(sheet).toHaveClass(/\bst-full\b/);
+
+    await sheet.getByRole('button', { name: '閉じる' }).click();
+    await expect(sheet).toHaveCount(0);
+    await expect(page).toHaveURL(/\/$/);
+
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto('/s/familymart-ryokuentoshi-higashiguchi?season=christmas');
+    await expect(desc).toBeVisible();
+    await expect.poll(ctaBottomGap).toBeGreaterThanOrEqual(0);
+    await expect.poll(ctaBottomGap).toBeLessThanOrEqual(20);
+  });
+
   test('T01 初期表示: 駅中心・ズーム約16・傾き・位置許可を求めない @layout @core', async ({ page }, info) => {
     await noGeoPrompt(page);
     await page.goto('/');
