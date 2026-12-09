@@ -227,6 +227,35 @@ test.describe('特集・検索・情報', () => {
     await expect(page).toHaveURL(/\/f\/oyatsu$/);
   });
 
+  test('東田谷公園前の絶景ピンは絶景特集から開いた時だけ公園ピンと並ぶ @core', async ({ page }) => {
+    const parkId = 'ryokuen-higashitaya-koen';
+    const park = page.locator(`[data-map-spot="${parkId}"] img`);
+    const viewpoint = page.locator(`[data-scenic-viewpoint="${parkId}"]`);
+    await page.goto('/f/scenic-spots?season=normal');
+    await page.locator(`section[aria-labelledby="scenic-title-${parkId}"]`)
+      .getByRole('button', { name: 'マップで見る' }).click();
+    await expect(page).toHaveURL(new RegExp(`/s/${parkId}$`));
+    await waitMapSettled(page);
+    await expect(park).toHaveAttribute('src', /park\.higashitaya\.v2\.256/);
+    await expect(viewpoint.getByRole('img')).toHaveAttribute('src', /scenic\.ryokuen-higashitaya-koen\.v1\.256/);
+    await expect(viewpoint).toBeInViewport();
+    await expect.poll(async () => (await mapState(page)).center[0]).toBeCloseTo(139.520232, 5);
+    const parkBox = (await park.boundingBox())!;
+    const viewBox = (await viewpoint.boundingBox())!;
+    expect(viewBox.x - parkBox.x).toBeGreaterThan(38);
+    const detail = page.getByRole('dialog', { name: '緑園東田谷公園の詳細' });
+    await viewpoint.click();
+    await expect(viewpoint).toBeVisible();
+    await expect(detail.locator('.media-art img')).toHaveAttribute('src', /\/images\/scenic\//);
+    await detail.getByRole('button', { name: '特集「絶景スポット」に戻る', exact: false }).click();
+    await expect(viewpoint).toHaveCount(0);
+    await expect(page.locator('.scenic-feature-scene')).toHaveCount(4);
+    await page.goto(`/s/${parkId}?season=normal`);
+    await expect(park).toHaveAttribute('src', /park\.higashitaya\.v2\.256/);
+    await expect(detail.locator('.media-art img')).toHaveAttribute('src', /park\.higashitaya\.v2\.512/);
+    await expect(viewpoint).toHaveCount(0);
+  });
+
   test('T06 検索: 読み・カテゴリで見つかり、0件を案内 @core', async ({ page }) => {
     await page.goto('/list');
     const box = page.getByRole('searchbox');

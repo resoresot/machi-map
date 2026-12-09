@@ -10,6 +10,7 @@ import { navigate, useRoute } from './lib/router';
 import { COURSE_SPOT_LIMIT } from './lib/router-parse';
 import { ALWAYS_VISIBLE, AMENITY_FILTERS, GROUPS, THEME, matchesAmenities, matchesGroup, type AmenityFilterKey, type GroupId } from './lib/catalog';
 import { assetById } from './lib/assets';
+import { HIGASHITAYA_VIEWPOINT, SCENIC_FEATURE_ID } from './lib/scenic-viewpoint';
 import { shareLink } from './lib/share';
 import { withBase } from './lib/base';
 import type { Venue } from './parenting/programs';
@@ -115,6 +116,9 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
 
   const selectedId = route.name === 'map' ? route.spotId : null;
   const selected = selectedId ? spotsById.get(selectedId) ?? null : null;
+  const scenicViewpoint = selected?.id === HIGASHITAYA_VIEWPOINT.spotId
+    && returnFeature?.spotId === selectedId && returnFeature.id === SCENIC_FEATURE_ID
+    && assetById(release, HIGASHITAYA_VIEWPOINT.assetId) ? HIGASHITAYA_VIEWPOINT : null;
   const goneSpot = route.name === 'map' && !!route.spotId && !selected;
   const returnList = placeListOrigin?.spotId === selectedId ? placeListOrigin.list : null;
   const placeListTitleRef = useRef<HTMLParagraphElement>(null);
@@ -222,12 +226,16 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
 
   const lastFocused = useRef<string | null>(null);
   useEffect(() => {
-    if (!mapReady || !selectedId || !selected || lastFocused.current === selectedId) return;
+    const focusKey = scenicViewpoint?.assetId ?? selectedId;
+    if (!mapReady || !selectedId || !selected || lastFocused.current === focusKey) return;
     if (!wide && sheetH === 0) return; // wait until the sheet has a height so the spot lands in the visible part
-    lastFocused.current = selectedId;
+    lastFocused.current = focusKey;
     mapRef.current?.focusSpot(selectedId);
-  }, [selectedId, selected, mapReady, sheetH, wide]);
+  }, [selectedId, selected, scenicViewpoint, mapReady, sheetH, wide]);
   useEffect(() => { if (!selectedId) lastFocused.current = null; }, [selectedId]);
+  useEffect(() => {
+    if (returnFeature && returnFeature.spotId !== selectedId) setReturnFeature(null);
+  }, [selectedId, returnFeature]);
 
   useEffect(() => {
     const titles: Record<string, string> = { features: '特集', parenting: '子育て', 'parenting-map': '子育ての会場', favorites: 'お気に入り', list: 'さがす', about: 'このマップについて', report: '訂正・掲載のご連絡' };
@@ -236,6 +244,10 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
   }, [route, selected, release]);
 
   const onSelect = useCallback((id: string | null, opts?: { direct?: boolean }) => {
+    if (scenicViewpoint && id === scenicViewpoint.spotId) {
+      setReturnFeature(null);
+      return;
+    }
     if (id !== selectedId) { setPlaceListOrigin(null); setReturnFeature(null); }
     if (id) {
       const s = spotsById.get(id);
@@ -251,7 +263,7 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
         else navigate(mapPath);
       }
     }
-  }, [route, spotsById, release, visibleMapIds, selectedId, courseFilter, mapPath]);
+  }, [route, spotsById, release, visibleMapIds, selectedId, courseFilter, mapPath, scenicViewpoint]);
 
   const selectCategory = (id: GroupId) => {
     setPendingFit(null);
@@ -449,7 +461,9 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
         {!mapFailed ? (
           mapMounted && (
             <Suspense fallback={null}>
-              <MapView ref={mapRef} release={release} visibleIds={visibleMapIds} selectedId={selectedId} parentingVenue={parentingMap ? parentingVenue : null} bottomPadding={wide ? 0 : sheetH} rightPadding={rightPad} categoryFiltered={categoryFiltered} season={season} initial2D={is2D} hidden={isMapHidden}
+              <MapView ref={mapRef} release={release} visibleIds={visibleMapIds} selectedId={selectedId}
+                scenicViewpoint={scenicViewpoint} parentingVenue={parentingMap ? parentingVenue : null}
+                bottomPadding={wide ? 0 : sheetH} rightPadding={rightPad} categoryFiltered={categoryFiltered} season={season} initial2D={is2D} hidden={isMapHidden}
                 onSelect={onSelect} onSelectMany={(ids) => {
                   const all = new Set<string>(ids);
                   for (const id of ids) {

@@ -10,6 +10,7 @@ import { z } from 'zod';
 import { Evidence, Feature, Manifest, Release, Spot, type PublicAsset, type PublicFeature, type PublicSpot } from '../packages/domain/src/index.ts';
 import { GROUPS } from '../apps/web/src/lib/catalog.ts';
 import { XMAS_ASSET_MAP } from '../apps/web/src/lib/season.ts';
+import { HIGASHITAYA_VIEWPOINT, SCENIC_FEATURE_ID } from '../apps/web/src/lib/scenic-viewpoint.ts';
 import { HOUSE_ASSET_IDS } from '../apps/web/src/map/houses.ts';
 import { WINTER_SHIKI_IDS } from '../apps/web/src/map/shiki-corridor.ts';
 import { SCENERY_IDS, WINTER_TREE_IDS } from '../apps/web/src/map/scenery.ts';
@@ -148,6 +149,9 @@ const used = new Set<string>([...published.map((s) => s.mapAssetId), ...features
   ...SCENERY_IDS, ...WINTER_TREE_IDS, ...WINTER_SHIKI_IDS, ...HOUSE_ASSET_IDS, ...Object.values(XMAS_ASSET_MAP), ...GROUPS.flatMap(({ icon }) => icon ? [icon] : []),
   'deco.tree.xmas.pine.v1', 'deco.tree.xmas.shrub.v1', 'deco.train.v1',
   'ui.header.town.v1', 'ui.header.town.christmas.v1', 'ui.empty.favorites.v1', 'ui.icon.v1']);
+if (features.some((f) => f.id === SCENIC_FEATURE_ID && f.spotIds.includes(HIGASHITAYA_VIEWPOINT.spotId))) {
+  used.add(HIGASHITAYA_VIEWPOINT.assetId);
+}
 const assets: PublicAsset[] = [];
 for (const id of used) {
   const a = assetMap.get(id);

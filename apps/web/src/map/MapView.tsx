@@ -10,6 +10,7 @@ import { floors as floorData } from '../lib/spot-floors';
 import sunStageGrounds from '../../../../packages/map-style/sunstage-grounds.json';
 import { fitSpritePadding, iconScale, KODOMO_SPOT_ID, mapSpotName, spriteAnchorY, spriteBounds, spriteCssPx, spriteSize, WIDE_KODOMO_ASSET } from './bubbles';
 import { assetById, seasonalArtwork } from '../lib/assets';
+import type { HIGASHITAYA_VIEWPOINT } from '../lib/scenic-viewpoint';
 import { withBase } from '../lib/base';
 import { inBounds } from '../lib/geo';
 import { type SeasonMode } from '../lib/season';
@@ -64,6 +65,7 @@ type Props = {
   initial2D?: boolean;
   hidden?: boolean;
   parentingVenue?: ParentingVenue | null;
+  scenicViewpoint?: typeof HIGASHITAYA_VIEWPOINT | null;
   onSelect: (id: string | null, opts?: { direct?: boolean }) => void;
   onSelectMany?: (ids: string[]) => void;
   onUserLocation?: (position: [number, number] | null) => void;
@@ -123,7 +125,8 @@ function overlayAsset(release: Release, spot: PublicSpot, season: SeasonMode) {
 }
 
 export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref) {
-  const { release, visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season, hidden: mapHidden = false, parentingVenue, onSelect, onSelectMany, onMapError, onReady, onOutside, onUserLocation, onBearingChange } = props;
+  const { release, visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season, hidden: mapHidden = false,
+    parentingVenue, scenicViewpoint, onSelect, onSelectMany, onMapError, onReady, onOutside, onUserLocation, onBearingChange } = props;
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const buildingsRef = useRef<BuildingsLayer | null>(null);
@@ -135,8 +138,10 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
   const is2D = useRef(Boolean(props.initial2D));
   const spotsById = useRef(new Map<string, PublicSpot>());
   spotsById.current = new Map(release.spots.map((s) => [s.id, s]));
-  const live = useRef({ visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season, mapHidden, parentingVenue, onSelect, onSelectMany, onOutside, onBearingChange });
-  live.current = { visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season, mapHidden, parentingVenue, onSelect, onSelectMany, onOutside, onBearingChange };
+  const live = useRef({ visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season,
+    mapHidden, parentingVenue, scenicViewpoint, onSelect, onSelectMany, onOutside, onBearingChange });
+  live.current = { visibleIds, selectedId, bottomPadding, rightPadding, categoryFiltered, season,
+    mapHidden, parentingVenue, scenicViewpoint, onSelect, onSelectMany, onOutside, onBearingChange };
   const meRef = useRef<[number, number] | null>(null);
   const relayoutRef = useRef<() => void>(() => {});
   const captureOverlaysRef = useRef<() => void>(() => {});
@@ -284,7 +289,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       const zoom = map.getZoom();
       const centered = usesClosePin(spot);
       const assetId = overlayAsset(release, spot, season)?.id ?? spotAssetId(release, spot);
-      const selected = spot.id === selectedId;
+      const selected = spot.id === selectedId && !live.current.scenicViewpoint;
       const scale = iconScale(spot.id, spot.category, assetId, zoom);
       const spriteScale = scale * (selected && !centered ? SELECTED_SPRITE_SCALE : 1);
       const diameter = spriteCssPx(zoom);
@@ -664,7 +669,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
   useEffect(() => {
     if (selectedId) facilityRef.current = null;
     relayoutRef.current();
-  }, [visibleIds, selectedId, categoryFiltered, ready]);
+  }, [visibleIds, selectedId, scenicViewpoint, categoryFiltered, ready]);
   useEffect(() => { if (ready) { applySeasonRef.current(season); relayoutRef.current(); } }, [season, ready]);
   useEffect(() => { relayoutRef.current(); }, [bottomPadding, rightPadding]);
   useLayoutEffect(() => {
@@ -708,13 +713,34 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
     if (!mapHidden) relayoutRef.current();
   }, [mapHidden]);
 
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || mapHidden || !scenicViewpoint) return;
+    const asset = assetById(release, scenicViewpoint.assetId);
+    if (!asset) return;
+    const element = document.createElement('div');
+    element.className = 'scenic-viewpoint-pin';
+    element.dataset.scenicViewpoint = scenicViewpoint.spotId;
+    element.addEventListener('click', (event) => event.stopPropagation());
+    const img = document.createElement('img');
+    img.src = asset.url2x;
+    img.alt = scenicViewpoint.name;
+    img.draggable = false;
+    element.append(img);
+    const marker = new maplibregl.Marker({ element, anchor: 'bottom' })
+      .setLngLat(scenicViewpoint.position).addTo(map);
+    return () => { marker.remove(); };
+  }, [ready, mapHidden, release, scenicViewpoint]);
+
   useImperativeHandle(ref, () => {
     const pad = () => ({ top: live.current.categoryFiltered ? 68 : 30, left: 0, right: live.current.rightPadding, bottom: live.current.bottomPadding });
     const h: MapHandle = {
       focusSpot(id, opts) {
         const map = mapRef.current; const s = spotsById.current.get(id); if (!map || !s) return;
-        const zoom = Math.max(map.getZoom(), s.minZoom + 0.3, 16.3);
-        const position = focusPositionRef.current(s);
+        const viewpoint = live.current.scenicViewpoint;
+        const scenicPosition = viewpoint?.spotId === id ? viewpoint.position : undefined;
+        const zoom = scenicPosition ? 17.7 : Math.max(map.getZoom(), s.minZoom + 0.3, 16.3);
+        const position = scenicPosition ?? focusPositionRef.current(s);
         const padding = pad();
         if (opts?.animate === false || reduceMotion()) {
           map.jumpTo({ center: position, zoom, padding });
@@ -828,7 +854,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         {pins.map(({ id, x, y, building, centered, w, h, keyboard }) => {
           const spot = spotsById.current.get(id)!;
           const asset = overlayAsset(release, spot, season);
-          const selected = id === selectedId;
+          const selected = id === selectedId && !scenicViewpoint;
           const target = Math.max(SEPARATE_SPOT_TOUCH_PX, Math.min(w, h));
           const anchorY = centered ? 0.5 : spriteAnchorY(id, asset?.id);
           const offsetY = selected && !centered ? selectedSpriteOffset(id, h) : 0;

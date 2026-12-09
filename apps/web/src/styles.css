@@ -405,6 +405,8 @@ img { user-select: none; -webkit-user-drag: none; }
 }
 .shop-artwork { position: absolute; left: 0; top: 0; display: block; flex: none; pointer-events: none; }
 .shop-artwork img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.scenic-viewpoint-pin { width: 56px; height: 56px; }
+.scenic-viewpoint-pin img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 0 3px #ee8f88); }
 .facility-tag {
   position: absolute; top: 0; left: 0; z-index: 3; transform: translate(-50%, calc(-100% - 6px));
   display: flex; align-items: center; gap: 6px; width: max-content; max-width: 250px;

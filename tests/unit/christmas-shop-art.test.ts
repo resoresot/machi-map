@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { seasonalAssetId } from '../../apps/web/src/lib/season';
+import { HIGASHITAYA_VIEWPOINT } from '../../apps/web/src/lib/scenic-viewpoint';
 import { ICON_BOUNDS } from '../../apps/web/src/map/bubbles';
 import winterSpots from '../../assets/source/winter-spots.json';
 
@@ -15,7 +16,7 @@ describe('Christmas illustrations', () => {
     for (const { id, mapAssetId } of release.spots) {
       expect(seasonalAssetId(mapAssetId, 'normal')).toBe(mapAssetId);
       const winter = seasonalAssetId(mapAssetId, 'christmas');
-      if (scenic.has(id)) {
+      if (scenic.has(id) && id !== HIGASHITAYA_VIEWPOINT.spotId) {
         expect(mapAssetId).toBe(`scenic.${id}.v1`);
         expect(winter).toBe(mapAssetId);
       } else {
@@ -23,6 +24,7 @@ describe('Christmas illustrations', () => {
       }
       expect(release.assets.find((asset: { id: string }) => asset.id === winter)?.url2x, winter).toBeTruthy();
     }
+    expect(release.assets.some((asset: { id: string }) => asset.id === HIGASHITAYA_VIEWPOINT.assetId)).toBe(true);
   });
 
   it('keeps the painted footprint of seasonal spot artwork close to its ordinary size', () => {
