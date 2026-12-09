@@ -961,5 +961,33 @@
   "fullIcon": true,
   "sourceTool": "OpenAI ImageGen",
   "styleReference": "assets/public/sprites/shop.food.soba.v1.png (style only)"
+ },
+ {
+  "id": "scenic.shiki-train-plaza.v1",
+  "subject": "絶景スポットの元絵を地図ピン用に切り抜き。丸い石の花壇と大きな木、広場の向こうを走る小さな青い電車。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "apps/web/public/images/scenic/shiki-train-plaza.webp"
+ },
+ {
+  "id": "scenic.inaridani-tree-lined-street.v1",
+  "subject": "絶景スポットの元絵を地図ピン用に切り抜き。緑の並木と横断歩道、赤い舗装のある坂道と瓦屋根の家。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "apps/web/public/images/scenic/inaridani-tree-lined-street.webp"
+ },
+ {
+  "id": "scenic.shiki-north-entrance.v1",
+  "subject": "絶景スポットの元絵を地図ピン用に切り抜き。黄緑の木々の間をゆるく曲がる、中央に明るい舗装が入った緑道。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "apps/web/public/images/scenic/shiki-north-entrance.webp"
+ },
+ {
+  "id": "scenic.ryokuen-higashitaya-koen.v1",
+  "subject": "絶景スポットの元絵を地図ピン用に切り抜き。坂・白いガードレールと金網、桜越しに見える集合住宅と丘。",
+  "fullIcon": true,
+  "sourceTool": "OpenAI ImageGen",
+  "styleReference": "apps/web/public/images/scenic/ryokuen-higashitaya-koen.webp"
  }
 ]

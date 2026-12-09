@@ -7,14 +7,20 @@ import winterSpots from '../../assets/source/winter-spots.json';
 const read = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
 
 describe('Christmas illustrations', () => {
-  it('uses authored seasonal variants for all published spot illustrations', () => {
+  it('keeps scenic map pins consistent with the feature and uses seasonal variants for the other spots', () => {
     const root = 'apps/web/public/';
     const current = read(root + 'releases/current.json');
     const release = read(root + current.snapshotPath);
-    for (const { mapAssetId } of release.spots) {
+    const scenic = new Set(read('data/features/scenic-spots.json').spotIds);
+    for (const { id, mapAssetId } of release.spots) {
       expect(seasonalAssetId(mapAssetId, 'normal')).toBe(mapAssetId);
       const winter = seasonalAssetId(mapAssetId, 'christmas');
-      expect(winter, mapAssetId).not.toBe(mapAssetId);
+      if (scenic.has(id)) {
+        expect(mapAssetId).toBe(`scenic.${id}.v1`);
+        expect(winter).toBe(mapAssetId);
+      } else {
+        expect(winter, mapAssetId).not.toBe(mapAssetId);
+      }
       expect(release.assets.find((asset: { id: string }) => asset.id === winter)?.url2x, winter).toBeTruthy();
     }
   });

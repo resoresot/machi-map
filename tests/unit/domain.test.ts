@@ -88,7 +88,10 @@ describe('December map artwork', () => {
     ['sake-to-itasoba-tomoshibi', 'shop.food.soba.v1'],
     ['banana-koen', 'park.banana.v1'],
     ['ryokuen-inaridani-koen', 'park.inaridani.v2'],
-    ['ryokuen-higashitaya-koen', 'park.higashitaya.v2'],
+    ['ryokuen-higashitaya-koen', 'scenic.ryokuen-higashitaya-koen.v1'],
+    ['inaridani-tree-lined-street', 'scenic.inaridani-tree-lined-street.v1'],
+    ['shiki-north-entrance', 'scenic.shiki-north-entrance.v1'],
+    ['shiki-train-plaza', 'scenic.shiki-train-plaza.v1'],
     ['kodomo-shizen-koen', 'park.kodomo.wide.v1'],
   ])('assigns %s its published artwork', (spotId, id) => {
     expect(readJson('data/assign.json').sprite[spotId]).toBe(id);

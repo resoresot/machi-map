@@ -59,6 +59,10 @@ type IconBounds = readonly [width: number, height: number, left: number, top: nu
 // Before the new art is built, its full canvas reserves space conservatively.
 // scripts/measure_icons.py --write replaces these bounds from the built masters.
 export const ICON_BOUNDS: Readonly<Record<string, IconBounds>> = {
+  'scenic.inaridani-tree-lined-street.v1': [512, 512, 36, 64, 476, 512],
+  'scenic.ryokuen-higashitaya-koen.v1': [512, 512, 36, 171, 476, 512],
+  'scenic.shiki-north-entrance.v1': [512, 512, 36, 61, 476, 512],
+  'scenic.shiki-train-plaza.v1': [512, 512, 36, 36, 476, 512],
   'shop.kfc.chicken.v1': [512, 512, 36, 89, 476, 502],
   'shop.north-plain.soft-coffee.v1': [512, 512, 87, 27, 436, 512],
   'shop.verdure.chocolate.v1': [512, 512, 73, 27, 442, 512],
