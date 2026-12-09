@@ -1,4 +1,4 @@
-# CLAUDE.md — machi-aruki（まち歩きマップ）
+# CLAUDE.md — machi-map（まちマップ）
 
 このリポジトリは、実際の地図（OpenStreetMap + MapLibre GL JS + 自前WebGL2レイヤー）の上に手描き風のスポットとミニチュア3D建物を重ねて見せる、地域向けまち歩きマップの実装です（現在は「緑園都市のまちマップ」として稼働中）。
 

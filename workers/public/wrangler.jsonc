@@ -1,5 +1,5 @@
 {
-  // Public worker configuration for machi-aruki. Replace name & database_id for your own town.
+  // Public worker configuration for machi-map. Replace name & database_id for your own town.
   // Local: `npm run dev:worker`.
   "name": "ryokuen-machi-map",
   "main": "src/index.ts",

@@ -1,4 +1,4 @@
-# AGENTS.md — machi-aruki（まち歩きマップ）
+# AGENTS.md — machi-map（まちマップ）
 
 このリポジトリを開くすべてのAIエージェント（Codex / Claude Code 等）向けの基本ガイドです。
 

@@ -29,7 +29,7 @@ query = f"""[out:json][timeout:90];
 );
 out center tags;"""
 ENDPOINT = 'https://overpass-api.de/api/interpreter'
-UA = 'machi-aruki-ingest/1.0 (low-frequency local research)'
+UA = 'machi-map-ingest/1.0 (low-frequency local research)'
 
 def fetch():
     delay = 10
