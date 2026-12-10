@@ -66,7 +66,7 @@
    "checkedAt": null
   },
   "shortNote": {
-   "value": "ブランコ・砂場・丸い揺れる遊具",
+   "value": "ブランコ・砂場・丸い遊具",
    "state": "verified",
    "evidenceIds": [
     "sunstage-east-swing-e1"
@@ -80,13 +80,12 @@
    "checkedAt": null
   },
   "description": {
-   "value": "サン・ステージ東の街の敷地内の遊び場です。砂場のそばにブランコがあり、青と緑の丸い揺れる遊具もあります。現地で見た方によると、ブランコは座面が柔らかいタイプです。",
+   "value": "サン・ステージ緑園都市 東の街にある遊び場です。ブランコのそばに砂場があり、青と緑の丸い遊具もあります。",
    "state": "verified",
    "evidenceIds": [
-    "sunstage-east-swing-e1",
-    "sunstage-east-swing-e3"
+    "sunstage-east-swing-e1"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -103,9 +102,9 @@
   "priority": 49,
   "minZoom": 15.6,
   "publishState": "published",
-  "version": 2,
+  "version": 3,
   "createdAt": "2026-12-05",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

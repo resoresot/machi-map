@@ -21,8 +21,8 @@ it('supports the East playground nickname and equipment description with their r
   const { spot, evidence } = JSON.parse(readFileSync('data/spots/sunstage-east-swing.json', 'utf8'));
   expect(spot.name.value).toBe('ブランコ公園（東の街）');
   expect(spot.name.note).toContain('物件資料での呼称');
-  expect(spot.description.value).toContain('青と緑の丸い揺れる遊具');
-  expect(spot.description.value).toContain('現地で見た方によると');
+  expect(spot.description.value).toContain('青と緑の丸い遊具');
+  expect(spot.description.value).not.toContain('座面');
   const descriptionSources = evidence.filter(({ id }: { id: string }) => spot.description.evidenceIds.includes(id));
-  expect(descriptionSources.map(({ sourceType }: { sourceType: string }) => sourceType)).toEqual(['other', 'field']);
+  expect(descriptionSources.map(({ sourceType }: { sourceType: string }) => sourceType)).toEqual(['other']);
 });

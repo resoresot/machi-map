@@ -86,13 +86,13 @@
    "checkedAt": "2026-12-05"
   },
   "description": {
-   "value": "緑園4丁目にある認可保育園の本園です。地域の親子向けに園庭を開放しています。園の行事がない土曜の午前は、予約なしで親子で遊べます。",
+   "value": "緑園4丁目にある認可保育園の本園です。園の行事がない土曜の午前中には、地域の親子に園庭を開放しています。",
    "state": "verified",
    "evidenceIds": [
     "ryokuen-naeba-hoikuen-e1",
     "ryokuen-naeba-hoikuen-e2"
    ],
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [],
   "assets": [],
@@ -100,9 +100,9 @@
   "priority": 30,
   "minZoom": 16.4,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-05",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

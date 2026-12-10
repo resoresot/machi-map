@@ -126,7 +126,7 @@
    "checkedAt": "2026-12-01"
   },
   "description": {
-   "value": "野菜たっぷりのスープカレーが看板。ハンバーグと小学生以下向けのキッズプレートもあり、家族でそれぞれ食べたいものを選べます。店裏の駐車場から入口までは階段が4段ほどあります。",
+   "value": "野菜たっぷりのスープカレーが看板。小学生以下向けのキッズプレートもあります。ベビーカーや車いすで入店できます。店裏の駐車場から入口までは階段が4段ほどあります。",
    "state": "verified",
    "evidenceIds": [
     "cafe-curry-hygge-e1",
@@ -134,9 +134,10 @@
     "cafe-curry-hygge-e3",
     "cafe-curry-hygge-e4",
     "cafe-curry-hygge-e6",
-    "cafe-curry-hygge-e7"
+    "cafe-curry-hygge-e7",
+    "cafe-curry-hygge-store-access"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -214,9 +215,9 @@
   "priority": 75,
   "minZoom": 15.4,
   "publishState": "published",
-  "version": 6,
+  "version": 7,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {
@@ -300,6 +301,18 @@
    "checkedAt": "2026-12-05",
    "license": "事実の確認のみ(文章・画像は転載しない)",
    "evidenceNote": "相鉄沿線の取材記事でスープカレーとハンバーグを確認",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "cafe-curry-hygge-store-access",
+   "sourceType": "other",
+   "url": "https://cdn.sotetsu.co.jp/media/2025/kawaraban/book/292.pdf#page=38",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-10",
+   "checkedAt": "2026-12-10",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "車いすやベビーカーでの入店・店内移動に配慮した設計を相鉄が取材。",
    "rawHash": null,
    "rightsStatus": "allowed"
   }

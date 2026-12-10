@@ -3,16 +3,16 @@
   "id": "shiki-train-plaza",
   "regionId": "ryokuentoshi",
   "name": {
-   "value": "電車広場（三角広場）",
+   "value": "三角広場（電車広場）",
    "state": "verified",
    "evidenceIds": [
     "shiki-train-plaza-e1",
     "shiki-train-plaza-e2",
     "shiki-train-plaza-e3"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
-  "kana": "でんしゃひろば",
+  "kana": "さんかくひろば でんしゃひろば",
   "category": "walk",
   "tags": [],
   "position": {
@@ -88,14 +88,14 @@
    "checkedAt": "2026-12-05"
   },
   "description": {
-   "value": "四季の径にある三角広場です。広場から南の駅の方を向くと、緑園都市駅と相鉄線の電車が見えます。",
+   "value": "四季の径にある三角形の広場です。フェンス際から南の緑園都市駅を向くと、ホームに出入りする相鉄線の電車が正面に見えます。",
    "state": "verified",
    "evidenceIds": [
     "shiki-train-plaza-e1",
     "shiki-train-plaza-e2",
     "shiki-train-plaza-e3"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [],
   "assets": [],
@@ -103,9 +103,9 @@
   "priority": 24,
   "minZoom": 16.8,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-05",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

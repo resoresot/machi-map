@@ -63,7 +63,7 @@ const GUIDES: Record<string, GuideContent> = {
           {
             spotId: 'shiki-train-plaza',
             tag: 'ひと休み',
-            headline: '電車広場（三角広場）で相鉄線を見送る',
+            headline: '三角広場（電車広場）で相鉄線を見送る',
             body: '坂を上り切った先にある三角広場。フェンス越しに駅へ出入りする電車を正面から眺められる、子どもにも大人気の休憩スポットです。',
           },
           {
@@ -158,9 +158,9 @@ const GUIDES: Record<string, GuideContent> = {
         items: [
           {
             spotId: 'ryokuen-higashi-koen',
-            tag: '多目的グラウンド・おむつ台',
-            headline: 'ボール遊びができる広い多目的グラウンド',
-            body: '団体予約のない時間にのびのびボール遊びができます。多目的トイレにおむつ交換台もあります。',
+            tag: '多目的グラウンド',
+            headline: 'フェンスで囲まれた広い多目的グラウンド',
+            body: '広いグラウンドをフェンスが囲み、外側にはベンチがあります。',
           },
           {
             spotId: 'ryokuen-koyasudani-koen',

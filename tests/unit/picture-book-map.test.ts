@@ -250,5 +250,6 @@ describe('picture-book map', () => {
     expect(hasAmenity(spot('cafe', [{ key: 'toilet', value: 'conditional' }]), 'toilet')).toBe(false);
     expect(hasAmenity(spot('bakery', [{ key: 'toilet', value: 'conditional' }]), 'toilet')).toBe(false);
     expect(hasAmenity(spot('food', [{ key: 'diaper_change', value: 'yes' }]), 'diaper_change')).toBe(true);
+    expect(hasAmenity(spot('park', [{ key: 'diaper_change', value: 'conditional' }]), 'diaper_change')).toBe(false);
   });
 });

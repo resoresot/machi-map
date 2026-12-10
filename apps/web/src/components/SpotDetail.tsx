@@ -1,7 +1,7 @@
 import { useRef, useSyncExternalStore } from 'react';
 import { AMENITY_LABEL, CATEGORY_LABEL, type PublicSpot, type Release } from '@machi/domain';
 import { spotArtwork } from '../lib/assets';
-import { SCENIC_FEATURE_ID } from '../lib/scenic-viewpoint';
+import { HIGASHITAYA_VIEWPOINT, SCENIC_FEATURE_ID } from '../lib/scenic-viewpoint';
 import { THEME } from '../lib/catalog';
 import { formatJaDate } from '../lib/civil-date';
 import { favorites } from '../lib/favorites';
@@ -15,9 +15,9 @@ import { AmenityIcon, IClock, IEdit, IExternal, IHeart, IPhone, IPin, IShare } f
 const VALUE_LABEL = { yes: 'あり', no: 'なし', conditional: '条件あり' } as const;
 const CHILD_AMENITY_KEYS = new Set(['diaper_change', 'nursing_room', 'stroller', 'playground', 'highchair', 'kids_menu']);
 
-function AmenityChip({ amenity }: { amenity: PublicSpot['amenities'][number] }) {
+function AmenityChip({ amenity, labelOverride }: { amenity: PublicSpot['amenities'][number]; labelOverride?: string }) {
   const { key, value, note } = amenity;
-  const label = value === 'yes' ? AMENITY_LABEL[key] : `${AMENITY_LABEL[key]}：${VALUE_LABEL[value]}`;
+  const label = labelOverride ?? (value === 'yes' ? AMENITY_LABEL[key] : `${AMENITY_LABEL[key]}：${VALUE_LABEL[value]}`);
   return (
     <li className={`q-am v-${value}`} title={note ?? label}>
       <AmenityIcon k={key} size={15} />
@@ -44,11 +44,13 @@ export function SpotDetail({ spot, release, season = 'normal', onShare, onToast,
   const fromStation = distanceM(release.region.center, spot.position);
   const shown = spot.amenities.filter((a) => a.value !== 'no' || a.key === 'toilet' || a.key === 'parking');
   const childAmenities = shown.filter((a) => CHILD_AMENITY_KEYS.has(a.key) && (a.value === 'yes' || a.value === 'conditional'));
+  const hasReceptionElevator = spot.id === 'ryokuen-kouryu-center';
   const otherAmenities = shown.filter((a) => !CHILD_AMENITY_KEYS.has(a.key));
   const toiletAmenity = shown.find((a) => a.key === 'toilet' && (a.value === 'yes' || a.value === 'conditional'));
   const diaperAmenity = shown.find((a) => a.key === 'diaper_change' && (a.value === 'yes' || a.value === 'conditional'));
   const toiletDetails = [toiletAmenity?.note, diaperAmenity?.note].filter((n): n is string => !!n);
-  const extraNotes = shown.filter((a) => a.note && a.key !== 'toilet' && a.key !== 'diaper_change');
+  const extraNotes = shown.filter((a) => a.note && a.key !== 'toilet' && a.key !== 'diaper_change'
+    && !(hasReceptionElevator && a.key === 'step_free'));
   const site = safeHttpUrl(spot.officialUrl);
   const checkedDate = spot.checkedAt?.slice(0, 10);
   const name = mapSpotName(spot.id, spot.name);
@@ -58,7 +60,12 @@ export function SpotDetail({ spot, release, season = 'normal', onShare, onToast,
   const title = nameSuffix && name.endsWith(nameSuffix) ? <>{name.slice(0, -nameSuffix.length)}<br />{nameSuffix}</> : name;
   const tel = telHref(spot.phone);
   const precise = spot.positionPrecision !== 'approx';
-  const goUrl = precise ? directionsUrl(spot) : `https://www.google.com/maps/search/?${new URLSearchParams({ api: '1', query: `${spot.name} ${spot.address ?? ''}`.trim() })}`;
+  const isScenicViewpoint = returnFeature?.id === SCENIC_FEATURE_ID && spot.id === HIGASHITAYA_VIEWPOINT.spotId;
+  const goUrl = isScenicViewpoint
+    ? directionsUrl({ entrance: null, position: HIGASHITAYA_VIEWPOINT.position })
+    : precise
+      ? directionsUrl(spot)
+      : `https://www.google.com/maps/search/?${new URLSearchParams({ api: '1', query: `${spot.name} ${spot.address ?? ''}`.trim() })}`;
   const isStation = spot.category === 'station';
   const isPlace = spot.category === 'park' || spot.category === 'walk' || isStation;
   const toggleFav = () => { const on = favorites.toggle(spot.id); onToast(on ? (favorites.persistent() ? 'お気に入りに保存しました' : 'この画面を閉じるまで保存します(端末に保存できませんでした)') : 'お気に入りから外しました'); };
@@ -140,7 +147,9 @@ export function SpotDetail({ spot, release, season = 'normal', onShare, onToast,
 
         {otherAmenities.length > 0 && (
           <ul className="quick" aria-label="設備">
-            {otherAmenities.map((a) => <AmenityChip key={a.key} amenity={a} />)}
+            {otherAmenities.map((a) => (
+              <AmenityChip key={a.key} amenity={a} labelOverride={hasReceptionElevator && a.key === 'step_free' ? 'エレベーター（受付に連絡）' : undefined} />
+            ))}
           </ul>
         )}
         {toiletDetails.length > 0 && (

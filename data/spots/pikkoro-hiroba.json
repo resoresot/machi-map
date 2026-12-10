@@ -94,12 +94,13 @@
    "checkedAt": "2026-12-03"
   },
   "description": {
-   "value": "駅東口のデッキから行けるジスタスの2階。0〜3歳を中心に、親子でおもちゃ遊びをしたり、スタッフに子育ての相談をしたりできるひろばです。雨の日の外出先にも。登録制の一時預かりもあります。",
+   "value": "緑園都市駅東口側、ジスタスの2階にある親子の遊び場です。0〜3歳を中心に、おもちゃで遊んだり、スタッフに子育ての相談をしたりできます。ベビーカーの置き場所は2階のエレベーター前です。一時預かりもあります。",
    "state": "verified",
    "evidenceIds": [
-    "pikkoro-hiroba-e1"
+    "pikkoro-hiroba-e1",
+    "pikkoro-hiroba-stroller-access"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -168,9 +169,9 @@
   "priority": 68,
   "minZoom": 15.2,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-03",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {
@@ -194,6 +195,18 @@
    "checkedAt": "2026-12-03",
    "license": "事実の確認のみ(文章・画像は転載しない)",
    "evidenceNote": "横浜市公式ページ: 泉区緑園4-1-6・月水木金および隔週土10:00〜15:00・一時預かりあり",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "pikkoro-hiroba-stroller-access",
+   "sourceType": "other",
+   "url": "https://blog.sotetsu-re.co.jp/education/early-childhood/yokohama-ryokuentoshi-pikkorohiroba-w654-20250217/",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-10",
+   "checkedAt": "2026-12-10",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "2階エレベーター前にベビーカーを置く案内。",
    "rawHash": null,
    "rightsStatus": "allowed"
   }

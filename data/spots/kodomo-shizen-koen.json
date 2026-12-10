@@ -95,14 +95,14 @@
    "checkedAt": "2026-12-01"
   },
   "description": {
-   "value": "大池をぐるりと散歩したり、春は桜山で花見をしたりできる公園です。小学生向けの大型遊具「とりでの森」、入園無料の万騎が原ちびっこ動物園、予約制のバーベキュー広場もあります。",
+   "value": "大池の周りを散歩でき、春は桜山で花見が楽しめます。小学生向けの大型遊具「とりでの森」や、入園無料の万騎が原ちびっこ動物園もあります。「小動物とのふれあい」は事前予約制です。園路には急な坂や砂利道があります。",
    "state": "verified",
    "evidenceIds": [
     "kodomo-shizen-koen-e1",
     "kodomo-shizen-koen-zoo",
     "kodomo-shizen-koen-bbq"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -192,9 +192,9 @@
   "priority": 85,
   "minZoom": 14.8,
   "publishState": "published",
-  "version": 3,
+  "version": 4,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

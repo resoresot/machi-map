@@ -20,7 +20,7 @@
   "banana-koen": "サン・ステージ西の街のバナナ型複合遊具・すべり台",
   "ryokuen-sugodai-koen": "赤い屋根のおうち型遊具と、12星座タイルの円形広場",
   "shinbashi-tenjin-no-mori-koen": "林の中のネット＆クライミング遊具・トイレあり",
-  "ryokuen-higashi-koen": "ボール遊びができる広い多目的グラウンド・多目的トイレにおむつ台",
+  "ryokuen-higashi-koen": "フェンスで囲まれた広い多目的グラウンド",
   "ryokuen-higashitaya-koen": "高台から相鉄線が見える開放的な公園・平均台とすべり台",
   "ryokuen-koyasudani-koen": "住宅街の中の丘と半円ジャンプ遊具・鬼ごっこ向き",
   "ryokuen-inaridani-koen": "遊水池そばの低い谷戸にある公園・4連ブランコと大小すべり台",
@@ -31,7 +31,7 @@
   "kodomo-shizen-koen-e1",
   "kodomo-shizen-koen-e2"
  ],
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-10",
  "publishState": "published",
  "version": 2
 }

@@ -90,15 +90,16 @@
    "checkedAt": "2026-12-03"
   },
   "description": {
-   "value": "約1haの敷地に、フェンスで囲まれた約4,000㎡の多目的グラウンドがあります。団体予約のない時間はボール遊びやかけっこに。園内にはおむつ交換台付きの多目的トイレと男性トイレがあります。",
+   "value": "フェンスで囲まれた広い多目的グラウンドがある公園です。園内の多目的トイレは閉まっていることがあります。中におむつ交換台があります。",
    "state": "verified",
    "evidenceIds": [
     "ryokuen-higashi-koen-e1",
     "ryokuen-higashi-koen-e5",
     "ryokuen-higashi-koen-e6",
-    "ryokuen-higashi-koen-editorial-e-area"
+    "ryokuen-higashi-koen-editorial-e-area",
+    "ryokuen-higashi-koen-toilet-access"
    ],
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -127,22 +128,24 @@
    },
    {
     "key": "diaper_change",
-    "value": "yes",
+    "value": "conditional",
     "evidenceIds": [
-     "ryokuen-higashi-koen-e6"
+     "ryokuen-higashi-koen-e6",
+     "ryokuen-higashi-koen-toilet-access"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-10",
     "note": "多目的トイレ内におむつ交換台あり"
    },
    {
     "key": "toilet",
-    "value": "yes",
+    "value": "conditional",
     "evidenceIds": [
      "ryokuen-higashi-koen-e4",
-     "ryokuen-higashi-koen-e6"
+     "ryokuen-higashi-koen-e6",
+     "ryokuen-higashi-koen-toilet-access"
     ],
-    "checkedAt": "2026-12-03",
-    "note": "多目的トイレと男性トイレあり（女性専用個室なし）"
+    "checkedAt": "2026-12-10",
+    "note": "多目的トイレと男性トイレがあります。トイレは閉まっていることがあります。"
    },
    {
     "key": "playground",
@@ -174,9 +177,9 @@
   "priority": 50,
   "minZoom": 15.4,
   "publishState": "published",
-  "version": 4,
+  "version": 5,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {
@@ -260,6 +263,18 @@
    "checkedAt": "2026-12-06",
    "license": "事実の確認のみ(文章・画像は転載しない)",
    "evidenceNote": "県の調査票に緑園東公園の多目的広場は4,000㎡と記載。市の一覧では公園全体が10,001㎡。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "ryokuen-higashi-koen-toilet-access",
+   "sourceType": "other",
+   "url": "https://www.kodomoto.info/spots/141160YXSR",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-10",
+   "checkedAt": "2026-12-10",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "2019年の記事に野球やサッカーの団体利用時に開錠との記述。現行の開放時間は未確認。",
    "rawHash": null,
    "rightsStatus": "allowed"
   }

@@ -96,7 +96,7 @@
    "checkedAt": "2026-12-04"
   },
   "description": {
-   "value": "駅東口側のジスタス2階、ピッコロひろばの向かいにあるインド・ネパール料理店です。カレーとナンでお昼にしたい日や、夕飯を持ち帰りたい日に。持ち帰りのカレーは甘口も選べます。",
+   "value": "緑園都市駅東口側のジスタス2階、ピッコロひろばの向かいにあるインド・ネパール料理店です。カレーとナンは持ち帰りもできます。",
    "state": "verified",
    "evidenceIds": [
     "mitocha-ryokuentoshi-e1",
@@ -104,7 +104,7 @@
     "mitocha-ryokuentoshi-e3",
     "mitocha-ryokuentoshi-editorial-food"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -173,9 +173,9 @@
   "priority": 60,
   "minZoom": 15.4,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

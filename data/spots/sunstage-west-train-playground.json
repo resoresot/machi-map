@@ -3,14 +3,14 @@
   "id": "sunstage-west-train-playground",
   "regionId": "ryokuentoshi",
   "name": {
-   "value": "汽車ぽっぽ公園",
+   "value": "汽車ぽっぽ公園（西の街）",
    "state": "verified",
    "evidenceIds": [
     "sunstage-west-train-playground-e1"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
-  "kana": "きしゃぽっぽこうえん",
+  "kana": "きしゃぽっぽこうえん にしのまち",
   "category": "park",
   "tags": [],
   "position": {
@@ -79,12 +79,12 @@
    "checkedAt": null
   },
   "description": {
-   "value": "サン・ステージ西の街、バナナ公園の南の線路寄りにある小さな遊び場です。汽車の遊具と鉄棒があり、そばの東屋でひと休みできます。",
+   "value": "サン・ステージ緑園都市 西の街にある、汽車の遊具が目印の小さな広場です。鉄棒があり、そばの東屋でひと休みできます。",
    "state": "verified",
    "evidenceIds": [
     "sunstage-west-train-playground-e1"
    ],
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -101,9 +101,9 @@
   "priority": 49,
   "minZoom": 15.6,
   "publishState": "published",
-  "version": 2,
+  "version": 3,
   "createdAt": "2026-12-05",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

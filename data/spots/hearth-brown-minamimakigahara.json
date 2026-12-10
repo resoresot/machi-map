@@ -37,14 +37,15 @@
    "checkedAt": null
   },
   "address": {
-   "value": "南まきが原ライフ1階(番地は未確認)",
+   "value": "横浜市旭区柏町127 相鉄ライフ南まきが原1階",
    "state": "verified",
    "evidenceIds": [
     "hearth-brown-minamimakigahara-e1",
     "hearth-brown-minamimakigahara-e2",
-    "hearth-brown-minamimakigahara-e4"
+    "hearth-brown-minamimakigahara-e4",
+    "hearth-brown-minamimakigahara-mall-address"
    ],
-   "checkedAt": "2026-12-01"
+   "checkedAt": "2026-12-10"
   },
   "phone": {
    "value": "045-461-9611",
@@ -193,9 +194,9 @@
   "priority": 40,
   "minZoom": 15.9,
   "publishState": "published",
-  "version": 7,
+  "version": 8,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {
@@ -255,6 +256,18 @@
    "checkedAt": "2026-12-06",
    "license": "事実の確認のみ(文章・画像は転載しない)",
    "evidenceNote": "相鉄不動産の店舗取材でイートイン、コーヒーを確認。相鉄ライフの店舗案内で1階、朝7時からの営業を照合。",
+   "rawHash": null,
+   "rightsStatus": "allowed"
+  },
+  {
+   "id": "hearth-brown-minamimakigahara-mall-address",
+   "sourceType": "official",
+   "url": "https://sotetsu-urban.jp/cms/wp-content/uploads/2024/03/20160421_01.pdf",
+   "sourceRecordId": null,
+   "retrievedAt": "2026-12-10",
+   "checkedAt": "2026-12-10",
+   "license": "事実の確認のみ（写真・文章は転載しない）",
+   "evidenceNote": "出店先の相鉄ライフ南まきが原の所在地は旭区柏町127。",
    "rawHash": null,
    "rightsStatus": "allowed"
   }

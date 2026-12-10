@@ -66,7 +66,7 @@
   },
   "hours": {
    "value": {
-    "text": "9:00〜21:00",
+    "text": "9:00〜21:00（18時からの利用がない日は18:00閉館）",
     "closed": "月曜、年末年始、お盆時期"
    },
    "state": "verified",
@@ -75,7 +75,7 @@
     "ryokuen-kouryu-center-e2",
     "ryokuen-kouryu-center-e3"
    ],
-   "checkedAt": "2026-12-01"
+   "checkedAt": "2026-12-10"
   },
   "businessState": {
    "value": "operating",
@@ -108,14 +108,14 @@
    "checkedAt": "2026-12-01"
   },
   "description": {
-   "value": "フェリス女学院大学と消防署の間にある建物の2階です。ホールや会議室、調理室があり、緑園周辺の5人以上の登録グループが利用できます。エレベーターは受付に連絡して利用できます。",
+   "value": "フェリス女学院大学と消防署の間にある建物の2階です。ホールや会議室、調理室があります。正面入口には階段があります。地下からエレベーターを使うときは、「花の生活館」入口横のインターホンで受付を呼べます。",
    "state": "verified",
    "evidenceIds": [
     "ryokuen-kouryu-center-e1",
     "ryokuen-kouryu-center-e2",
     "ryokuen-kouryu-center-e3"
    ],
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -175,8 +175,8 @@
     "evidenceIds": [
      "ryokuen-kouryu-center-e3"
     ],
-    "checkedAt": "2026-12-01",
-    "note": "施設は建物の2階。公式トップに「交流センター入口の階段」の写真。「利用のしおり」に「エレベーターの利用 ご利用のご希望がありましたら、受付へお申し出ください。地下からのご利用の際は、地下「花の生活館入り口」横のインターホンから受付へご連絡下さい。」"
+    "checkedAt": "2026-12-10",
+    "note": "地下の「花の生活館」入口横のインターホンで受付に連絡できます。"
    },
    {
     "key": "shade",
@@ -190,9 +190,9 @@
   "priority": 15,
   "minZoom": 16.4,
   "publishState": "published",
-  "version": 6,
+  "version": 7,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

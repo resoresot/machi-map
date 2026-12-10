@@ -85,12 +85,12 @@
    "checkedAt": "2026-12-03"
   },
   "description": {
-   "value": "四季の径を散歩する途中で、バナナ型の遊具に寄り道。すべり台やスイング遊具があり、メタセコイアの木陰でもひと休みできます。サン・ステージ西の街の公開空地なので、住民の暮らしに配慮して遊びましょう。",
+   "value": "サン・ステージ緑園都市 西の街にある、バナナ型の遊具が目印の遊び場です。四季の径からすぐで、大きなメタセコイアの木陰でひと休みできます。",
    "state": "verified",
    "evidenceIds": [
     "banana-koen-e1"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -162,9 +162,9 @@
   "priority": 62,
   "minZoom": 15.6,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-03",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

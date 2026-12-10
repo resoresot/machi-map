@@ -89,13 +89,13 @@
    "checkedAt": "2026-12-05"
   },
   "description": {
-   "value": "南万騎が原駅東口近くの町中華。チャーハンや餃子のほか、唐揚げ定食やカツカレーもあります。麺だけで済ませたい日も、ごはんものをしっかり食べたい日も立ち寄れます。",
+   "value": "南万騎が原駅東口近くの町中華です。チャーハンや餃子のほか、ごはんものや麺料理もそろいます。",
    "state": "verified",
    "evidenceIds": [
     "fukuhou-minamimakigahara-directory",
     "fukuhou-minamimakigahara-editorial-menu"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [],
   "assets": [],
@@ -103,9 +103,9 @@
   "priority": 64,
   "minZoom": 15.3,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-05",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

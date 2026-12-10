@@ -38,8 +38,8 @@ export function hasAmenity(s: PublicSpot, key: AmenityFilterKey): boolean {
     return PUBLIC_TOILET_CATEGORIES.has(s.category) &&
       s.amenities.some((a) => a.key === 'toilet' && a.value === 'yes');
   }
-  if (key === 'step_free') {
-    return s.amenities.some((a) => a.key === 'step_free' && a.value === 'yes');
+  if (key === 'step_free' || key === 'diaper_change') {
+    return s.amenities.some((a) => a.key === key && a.value === 'yes');
   }
   return s.amenities.some((a) => a.key === key && (a.value === 'yes' || a.value === 'conditional'));
 }

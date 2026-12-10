@@ -612,9 +612,9 @@ test('公園アイコンにWCバッジを重ねず、詳細画面でトイレの
   await expect(page.locator('.park-toilet-badge')).toHaveCount(0);
   await page.goto('/s/ryokuen-higashi-koen');
   const sheet = page.locator('.sheet');
-  await expect(sheet.locator('.peek-toilet')).toContainText('多目的トイレと男性トイレあり');
+  await expect(sheet.locator('.peek-toilet')).toContainText('トイレは閉まっていることがあります。');
   await sheet.getByRole('button', { name: '詳しく見る' }).click();
-  await expect(sheet.locator('.toilet-guide')).toContainText('多目的トイレと男性トイレあり');
+  await expect(sheet.locator('.toilet-guide')).toContainText('トイレは閉まっていることがあります。');
   await expect(sheet.locator('.toilet-guide')).toContainText('多目的トイレ内におむつ交換台あり');
 });
 
@@ -769,7 +769,7 @@ test('こども自然公園の画像は中心より下も選択できて台座�
 
 test('西の街の汽車と東の街のブランコはそれぞれ地図から開ける @core', async ({ page }) => {
   for (const place of [
-    { id: 'sunstage-west-train-playground', title: '汽車ぽっぽ公園', center: [139.52323, 35.44142], art: /deco\.playground\.rail/ },
+    { id: 'sunstage-west-train-playground', title: '汽車ぽっぽ公園（西の街）', center: [139.52323, 35.44142], art: /deco\.playground\.rail/ },
     { id: 'sunstage-east-swing', title: 'ブランコ公園（東の街）', center: [139.525128, 35.44233], art: /deco\.playground\.swing/ },
   ]) {
     await page.goto('/?season=christmas');

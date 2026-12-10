@@ -2,6 +2,7 @@ import type { PublicFeature, PublicSpot, Release } from '@machi/domain';
 import { scenicSpotImage } from '../lib/assets';
 import { formatJaDate } from '../lib/civil-date';
 import { directionsUrl } from '../lib/routing';
+import { HIGASHITAYA_VIEWPOINT } from '../lib/scenic-viewpoint';
 import { IBack, IMap, IPin, IShare } from '../components/icons';
 import './scenic-feature.css';
 
@@ -29,12 +30,15 @@ const SCENES: Record<string, SceneCopy> = {
   },
   'ryokuen-higashitaya-koen': {
     sub: '高台の坂道から、相鉄線とサン・ステージを望む',
-    body: '駅の南、坂を上った高台にある公園と前の坂道からの眺めです。遊水池の方向を望むと、目の前を走る相鉄線の向こうに、左奥へ連なるサン・ステージのマンション群と北側の緑の丘まで見渡せます。園内の丸太階段を上った先も空が開け、春には枝垂れ桜が咲きます。',
-    where: '公園前の坂道や高台から、相鉄線の向こうに遊水池やサン・ステージ方面を望む',
+    body: '緑園東田谷公園と相鉄線の間にある坂道からの眺めです。線路の向こうに遊水池があり、その奥にサン・ステージの街並みが見渡せます。',
+    where: '緑園東田谷公園と相鉄線の間の坂道',
   },
 };
 
 function spotGoUrl(spot: PublicSpot) {
+  if (spot.id === HIGASHITAYA_VIEWPOINT.spotId) {
+    return directionsUrl({ entrance: null, position: HIGASHITAYA_VIEWPOINT.position });
+  }
   return spot.positionPrecision !== 'approx'
     ? directionsUrl(spot)
     : `https://www.google.com/maps/search/?${new URLSearchParams({ api: '1', query: `${spot.name} ${spot.address ?? ''}`.trim() })}`;

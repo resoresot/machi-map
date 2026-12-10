@@ -87,13 +87,13 @@
    "checkedAt": "2026-12-04"
   },
   "description": {
-   "value": "緑園大通り沿い、緑園5丁目の中華料理店です。昼は麻婆豆腐などのおかずに半ラーメンが付く定食もあります。麺もごはんも食べたい日の昼ごはんに。",
+   "value": "緑園大通り沿い、緑園5丁目の中華料理店です。昼は中華の定食や麺料理を選べます。",
    "state": "verified",
    "evidenceIds": [
     "totaru-tei-e1",
     "totaru-tei-e2"
    ],
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -162,9 +162,9 @@
   "priority": 54,
   "minZoom": 15.4,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

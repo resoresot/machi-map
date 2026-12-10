@@ -59,14 +59,14 @@
   },
   "hours": {
    "value": {
-    "text": "平日10:00〜16:00",
+    "text": "月〜金 10:00〜12:00／13:00〜15:00",
     "closed": null
    },
    "state": "verified",
    "evidenceIds": [
-    "ren-omocha-bunko-e4"
+    "ren-omocha-bunko-e2"
    ],
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-10"
   },
   "businessState": {
    "value": "operating",
@@ -97,14 +97,14 @@
    "checkedAt": "2026-12-04"
   },
   "description": {
-   "value": "雨の日にも親子で遊べる、サポートセンター連の室内のひろば。小さな子と保護者がおもちゃや絵本で無料で遊べます。一度に入れるのは3組まで。帰りに同じ建物のこんがり工房でパンも買えます。",
+   "value": "サポートセンター連の室内の遊び場です。平日は、未就学のお子さんと保護者がおもちゃや絵本で遊べます。",
    "state": "verified",
    "evidenceIds": [
     "ren-omocha-bunko-e2",
     "ren-omocha-bunko-e3",
     "ren-omocha-bunko-e4"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -176,9 +176,9 @@
   "priority": 68,
   "minZoom": 15.4,
   "publishState": "published",
-  "version": 1,
+  "version": 2,
   "createdAt": "2026-12-04",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

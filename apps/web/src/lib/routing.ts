@@ -1,6 +1,6 @@
 import type { PublicSpot } from '@machi/domain';
 /** Google Maps URL (no API key). Destination = verified entrance, else position; origin left to Google. */
-export function directionsUrl(s: PublicSpot): string {
+export function directionsUrl(s: Pick<PublicSpot, 'entrance' | 'position'>): string {
   const p = s.entrance ?? s.position;
   const q = new URLSearchParams({ api: '1', destination: `${p[1].toFixed(6)},${p[0].toFixed(6)}`, travelmode: 'walking' });
   return `https://www.google.com/maps/dir/?${q.toString()}`;

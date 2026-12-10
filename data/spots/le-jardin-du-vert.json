@@ -102,13 +102,13 @@
    "checkedAt": "2026-12-01"
   },
   "description": {
-   "value": "自家製ルーのカレーパンやクロワッサン、塩パンが並ぶ緑園6丁目のパン屋です。家の朝ごはんを買う日にも、焼きたてを2階のイートインや入口前の小さなテラスで味わう日にも。",
+   "value": "自家製ルーのカレーパンやクロワッサン、塩パンが並ぶ、緑園6丁目のパン屋です。四季の径を歩く途中で、朝ごはんのパンや散歩のおやつを選べます。",
    "state": "verified",
    "evidenceIds": [
     "le-jardin-du-vert-e1",
     "le-jardin-du-vert-e2"
    ],
-   "checkedAt": "2026-12-05"
+   "checkedAt": "2026-12-10"
   },
   "amenities": [
    {
@@ -177,9 +177,9 @@
   "priority": 85,
   "minZoom": 14.8,
   "publishState": "published",
-  "version": 5,
+  "version": 6,
   "createdAt": "2026-12-01",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-10"
  },
  "evidence": [
   {

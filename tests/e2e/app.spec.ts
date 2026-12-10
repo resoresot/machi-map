@@ -253,10 +253,13 @@ test.describe('特集・検索・情報', () => {
     await expect(page).toHaveURL(/\/f\/scenic-spots$/);
     const article = page.getByRole('article', { name: '絶景スポット' });
     await expect(article.getByRole('heading', { level: 2 })).toHaveText([
-      '電車広場（三角広場）', '緑園稲荷谷公園南の並木道', '四季の径（北の入口）', '緑園東田谷公園',
+      '三角広場（電車広場）', '緑園稲荷谷公園南の並木道', '四季の径（北の入口）', '緑園東田谷公園',
     ]);
-    await expect(article).toContainText('遊水池側');
-    await expect(article).toContainText('丸太階段');
+    await expect(article).toContainText('西の遊水池とその先の丘');
+    await expect(article).toContainText('公園と相鉄線の間にある坂道');
+    const viewpointLink = article.locator('section[aria-labelledby="scenic-title-ryokuen-higashitaya-koen"]')
+      .getByRole('link', { name: 'Googleマップで経路' });
+    await expect(viewpointLink).toHaveAttribute('href', /destination=35\.437210%2C139\.520232/);
     await expect(article.getByRole('button', { name: '地図で見る' })).toHaveCount(0);
     await expect(article.locator('.spot-row')).toHaveCount(0);
     expect(await article.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
