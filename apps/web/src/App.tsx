@@ -9,14 +9,14 @@ import { loadRelease, type MapRelease } from './lib/release';
 import { navigate, useRoute } from './lib/router';
 import { COURSE_SPOT_LIMIT } from './lib/router-parse';
 import { ALWAYS_VISIBLE, AMENITY_FILTERS, GROUPS, THEME, matchesAmenities, matchesGroup, type AmenityFilterKey, type GroupId } from './lib/catalog';
-import { assetById } from './lib/assets';
+import { assetById, categoryIconUrl } from './lib/assets';
 import { HIGASHITAYA_VIEWPOINT, SCENIC_FEATURE_ID } from './lib/scenic-viewpoint';
 import { shareLink } from './lib/share';
 import { withBase } from './lib/base';
 import type { Venue } from './parenting/programs';
 import { registrationState } from './parenting/registrations';
 import { japanDate } from './lib/civil-date';
-import { loadSeason, saveSeason, seasonalAssetId, type SeasonMode } from './lib/season';
+import { loadSeason, saveSeason, type SeasonMode } from './lib/season';
 
 const MapView = lazy(() => import('./map/MapView').then((m) => ({ default: m.MapView })));
 const ReportScreen = lazy(() => import('./screens/Report').then((m) => ({ default: m.ReportScreen })));
@@ -440,17 +440,12 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
         </div>
         {!page && <nav className="chips" aria-label="カテゴリ">
           {GROUPS.map((g) => {
-            const a = g.icon ? (
-              assetById(release, seasonalAssetId(g.icon, season)) ?? assetById(release, g.icon)
-              // Previously published snapshots still carry the building-era category icons.
-              ?? assetById(release, seasonalAssetId(g.icon.replace(/\.v4$/, '.v3'), season))
-              ?? assetById(release, g.icon.replace(/\.v4$/, '.v3'))
-            ) : null;
+            const iconUrl = g.icon ? categoryIconUrl(release, g.icon, season) : null;
             const on = !courseFilter && !featureFilter && group === g.id;
             return (
               <button key={g.id} type="button" className={`chip${on ? ' is-on' : ''}`} aria-pressed={on}
                 onClick={() => selectCategory(g.id)}>
-                {a ? <img src={a.iconUrl ?? a.url} alt="" width={28} height={28} /> : <IGrid size={18} />}<span>{g.label}</span>
+                {iconUrl ? <img src={iconUrl} alt="" width={28} height={28} /> : <IGrid size={18} />}<span>{g.label}</span>
               </button>
             );
           })}

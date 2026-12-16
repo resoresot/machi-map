@@ -1,0 +1,378 @@
+{
+  "bamiyan-ryokuentoshi.christmas": [
+    512,
+    512,
+    70,
+    56,
+    442,
+    512
+  ],
+  "familymart-ryokuentoshi-nishiguchi.christmas": [
+    512,
+    512,
+    64,
+    24,
+    448,
+    502
+  ],
+  "hearth-brown-minamimakigahara.christmas": [
+    512,
+    512,
+    28,
+    84,
+    484,
+    496
+  ],
+  "keys-cafe-ryokuentoshi.christmas": [
+    512,
+    512,
+    76,
+    58,
+    438,
+    512
+  ],
+  "lawson-izumi-shinbashicho.christmas": [
+    512,
+    512,
+    30,
+    56,
+    484,
+    512
+  ],
+  "lawson-yokohama-shinbashicho.christmas": [
+    512,
+    512,
+    30,
+    56,
+    482,
+    512
+  ],
+  "public.pikkoro.v1.christmas": [
+    512,
+    512,
+    28,
+    124,
+    484,
+    456
+  ],
+  "sake-to-itasoba-tomoshibi.christmas": [
+    512,
+    512,
+    40,
+    114,
+    474,
+    502
+  ],
+  "sazaby-ryokuentoshi.christmas": [
+    512,
+    512,
+    78,
+    56,
+    434,
+    512
+  ],
+  "seven-eleven-izumi-shinbashicho.christmas": [
+    512,
+    512,
+    40,
+    142,
+    472,
+    490
+  ],
+  "seven-eleven-ryokuen-6.christmas": [
+    512,
+    512,
+    40,
+    142,
+    472,
+    490
+  ],
+  "shop.anella.dog-cat-coffee.v2.christmas": [
+    512,
+    512,
+    58,
+    56,
+    456,
+    512
+  ],
+  "shop.augusta.soft-gelato.v1.christmas": [
+    512,
+    512,
+    122,
+    72,
+    388,
+    430
+  ],
+  "shop.bakery.v4.christmas": [
+    512,
+    512,
+    52,
+    208,
+    458,
+    464
+  ],
+  "shop.beans.v1.christmas": [
+    512,
+    512,
+    50,
+    112,
+    462,
+    486
+  ],
+  "shop.bosco.pasta.v1.christmas": [
+    512,
+    512,
+    44,
+    184,
+    468,
+    480
+  ],
+  "shop.cafe.v4.christmas": [
+    512,
+    512,
+    66,
+    56,
+    448,
+    512
+  ],
+  "shop.convenience.family.v2.christmas": [
+    512,
+    512,
+    66,
+    24,
+    446,
+    500
+  ],
+  "shop.convenience.lawson.books.v2.christmas": [
+    512,
+    512,
+    28,
+    120,
+    484,
+    462
+  ],
+  "shop.convenience.lawson.v2.christmas": [
+    512,
+    512,
+    28,
+    76,
+    484,
+    504
+  ],
+  "shop.convenience.seven.v2.christmas": [
+    512,
+    512,
+    40,
+    134,
+    472,
+    498
+  ],
+  "shop.cookie.v1.christmas": [
+    512,
+    512,
+    64,
+    160,
+    446,
+    448
+  ],
+  "shop.curry.v1.christmas": [
+    512,
+    512,
+    42,
+    154,
+    470,
+    488
+  ],
+  "shop.duemani.v1.christmas": [
+    512,
+    512,
+    32,
+    32,
+    480,
+    502
+  ],
+  "shop.duvert.roof-bread.v2.christmas": [
+    512,
+    512,
+    28,
+    74,
+    484,
+    496
+  ],
+  "shop.florist.v2.christmas": [
+    512,
+    512,
+    40,
+    18,
+    472,
+    488
+  ],
+  "shop.food.bento.v1.christmas": [
+    512,
+    512,
+    40,
+    132,
+    472,
+    486
+  ],
+  "shop.food.chuka.v1.christmas": [
+    512,
+    512,
+    42,
+    106,
+    468,
+    480
+  ],
+  "shop.food.men.v4.christmas": [
+    512,
+    512,
+    84,
+    56,
+    428,
+    512
+  ],
+  "shop.food.soba.v1.christmas": [
+    512,
+    512,
+    38,
+    114,
+    474,
+    504
+  ],
+  "shop.food.teishoku.v1.christmas": [
+    512,
+    512,
+    44,
+    146,
+    468,
+    486
+  ],
+  "shop.food.yakitori.v1.christmas": [
+    512,
+    512,
+    60,
+    154,
+    452,
+    458
+  ],
+  "shop.food.yo.v3.christmas": [
+    512,
+    512,
+    66,
+    56,
+    448,
+    512
+  ],
+  "shop.grocery.v4.christmas": [
+    512,
+    512,
+    38,
+    44,
+    472,
+    488
+  ],
+  "shop.hearth.cafe.v1.christmas": [
+    512,
+    512,
+    28,
+    100,
+    484,
+    480
+  ],
+  "shop.hygge.soup-curry.v1.christmas": [
+    512,
+    512,
+    34,
+    116,
+    478,
+    502
+  ],
+  "shop.inohanatei.kominka-washoku.v1.christmas": [
+    512,
+    512,
+    34,
+    68,
+    478,
+    498
+  ],
+  "shop.kfc.chicken.v2.christmas": [
+    512,
+    512,
+    78,
+    56,
+    434,
+    512
+  ],
+  "shop.kongari.bread-coffee.v1.christmas": [
+    512,
+    512,
+    28,
+    88,
+    484,
+    492
+  ],
+  "shop.kyuemontei.kominka-french.v1.christmas": [
+    512,
+    512,
+    50,
+    98,
+    462,
+    502
+  ],
+  "shop.north-plain.soft-coffee.v1.christmas": [
+    512,
+    512,
+    46,
+    56,
+    468,
+    512
+  ],
+  "shop.pharmacy.v4.christmas": [
+    512,
+    512,
+    50,
+    62,
+    462,
+    464
+  ],
+  "shop.restaurant-r.v1.christmas": [
+    512,
+    512,
+    58,
+    118,
+    454,
+    416
+  ],
+  "shop.snack.v4.christmas": [
+    512,
+    512,
+    56,
+    220,
+    456,
+    496
+  ],
+  "shop.verdure.facade-cake.v1.christmas": [
+    512,
+    512,
+    26,
+    108,
+    488,
+    496
+  ],
+  "shop.wagashi.v2.christmas": [
+    512,
+    512,
+    58,
+    154,
+    454,
+    458
+  ],
+  "totaru-tei.christmas": [
+    512,
+    512,
+    42,
+    104,
+    468,
+    482
+  ]
+}

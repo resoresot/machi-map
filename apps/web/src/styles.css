@@ -62,7 +62,7 @@ img { user-select: none; -webkit-user-drag: none; }
 
 .sel-sprite { position: absolute; left: 0; top: 0; pointer-events: none; transform-origin: 50% 100%; }
 .sel-sprite img { width: 100%; height: 100%; filter: drop-shadow(0 0 2px rgba(255, 255, 255, .95)) drop-shadow(0 0 5px rgba(240, 138, 143, .85)); animation: hop .7s cubic-bezier(.34, 1.56, .64, 1) both; transform-origin: 50% 100%; }
-.sel-sprite.is-centered img { animation: none; }
+.sel-sprite.is-centered img, .sel-sprite.has-bubble img { animation: none; }
 .sel-spark { position: absolute; width: 4px; height: 14px; border-radius: 4px; background: var(--coral-2); top: 10%; left: 18%; animation: spark 1.2s ease-out .25s both; }
 .sel-spark.s1 { transform: rotate(-50deg); left: 10%; top: 18%; }
 .sel-spark.s2 { left: 24%; top: 4%; height: 12px; transform: rotate(-22deg); }
@@ -402,7 +402,12 @@ img { user-select: none; -webkit-user-drag: none; }
   border-radius: 50%; pointer-events: none;
 }
 .shop-artwork { position: absolute; left: 0; top: 0; display: block; flex: none; pointer-events: none; }
-.shop-artwork img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.shop-artwork img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; }
+.shop-artwork.has-bubble img { transform-origin: 0 0; }
+.shop-bubble-bg {
+  position: absolute; z-index: 0; inset: 1% 1% -7% 1%; width: 98%; height: 106%;
+  pointer-events: none; filter: drop-shadow(0 1px 1px rgba(58, 49, 38, 0.08));
+}
 .scenic-viewpoint-pin { width: 56px; height: 56px; }
 .scenic-viewpoint-pin img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 0 3px #ee8f88); }
 .facility-tag {

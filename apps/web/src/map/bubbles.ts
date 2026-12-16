@@ -1,6 +1,9 @@
+import winterBounds from '../lib/shop-art/winter-bounds.json';
+import ordinaryBySpot from '../lib/shop-art/ordinary-by-spot.json';
+
 type SpritePosition = {
   id: string; assetId?: string; category: string; x: number; y: number;
-  spriteScale?: number; spriteOffsetY?: number; centered?: boolean;
+  spriteScale?: number; spriteOffsetY?: number; centered?: boolean; bubble?: boolean;
 };
 type SpriteBounds = { id: string; x: number; y: number; w: number; h: number };
 
@@ -46,9 +49,10 @@ const ASSET_SCALE: Record<string, number> = {
 };
 
 export function iconScale(id: string, category: string, assetId?: string, zoom?: number): number {
-  if (category !== 'park') return 1;
-  const baseId = assetId?.replace(/\.christmas$/, '');
-  const scale = (baseId && ASSET_SCALE[baseId]) || PARK_ICON_SCALE[id] || 1;
+  const baseId = assetId && (winterArt.get(assetId)?.base ?? assetId.replace(/\.christmas$/, ''));
+  const correction = assetId && baseId && winterArt.has(assetId) ? winterScale(baseId, assetId) : 1;
+  if (category !== 'park') return correction;
+  const scale = correction * ((baseId && ASSET_SCALE[baseId]) || PARK_ICON_SCALE[id] || 1);
   if (zoom === undefined || baseId !== WIDE_KODOMO_ASSET) return scale;
   // Layout uses the shared sprite pixel size, so adjust the wide park relative to it.
   return scale * spriteCssPx(zoom, baseId) / spriteCssPx(zoom);
@@ -223,8 +227,32 @@ export const ICON_BOUNDS: Readonly<Record<string, IconBounds>> = {
 
 const SQUARE_ICON: IconBounds = [512, 512, 0, 0, 512, 512];
 
+// Keep local WebP geometry separate from identically named release PNGs.
+const winterArt = new Map<string, { base: string; bounds: IconBounds }>();
+const ordinaryIds: Readonly<Record<string, string>> = ordinaryBySpot;
+for (const [stem, values] of Object.entries<number[]>(winterBounds)) {
+  const key = stem.replace(/\.christmas$/, '');
+  const [w, h, l, t, r, b] = values;
+  winterArt.set('shop-art/' + stem, { base: ordinaryIds[key] ?? key, bounds: [w, h, l, t, r, b] });
+}
+
 function iconBounds(assetId: string | undefined): IconBounds {
-  return (assetId && ICON_BOUNDS[assetId]) || SQUARE_ICON;
+  return (assetId && (winterArt.get(assetId)?.bounds ?? ICON_BOUNDS[assetId])) || SQUARE_ICON;
+}
+
+function bubbleFit([width, height, left, top, right, bottom]: IconBounds) {
+  return Math.min(0.82 * width / (right - left), 0.78 * height / (bottom - top));
+}
+
+function winterScale(base: string, winter: string) {
+  const area = ([, , left, top, right, bottom]: IconBounds) => (right - left) * (bottom - top);
+  const normalBounds = iconBounds(base);
+  const winterBounds = iconBounds(winter);
+  const ratio = Math.sqrt(area(winterBounds) / area(normalBounds));
+  // The local paintings are fitted inside the bubble, so their stored padding
+  // drops out of the visible size calculation.
+  if (winterArt.has(winter)) return bubbleFit(normalBounds) / (ratio * bubbleFit(winterBounds));
+  return ratio < 0.9 ? 1 / ratio : 1;
 }
 
 export function spriteAnchorY(id: string, assetId?: string) {
@@ -239,15 +267,32 @@ export function spriteSize(assetId: string | undefined, scale: number, spritePx:
   return { w: width * px, h: height * px };
 }
 
+export function hasSpotBubble(category: string) {
+  return category !== 'park' && category !== 'walk' && category !== 'station';
+}
+
+// SVG body y=6..87.5 in a 106-unit viewBox, placed 1% below the canvas top.
+// Fractions are relative to the unscaled image, with transform-origin at top left.
+export function bubbleImage(assetId?: string) {
+  const bounds = iconBounds(assetId);
+  const [width, height, left, top, right, bottom] = bounds;
+  const scale = bubbleFit(bounds);
+  const dx = 0.5 - scale * (left + right) / (2 * width);
+  const dy = 0.4775 - scale * (top + bottom) / (2 * height);
+  return { dx, dy, scale, transform: `translate(${dx * 100}%, ${dy * 100}%) scale(${scale})` };
+}
+
 export function spriteBounds(it: SpritePosition, spritePx: number): SpriteBounds {
   const [width, height, left, top, right, bottom] = iconBounds(it.assetId);
   const px = spritePx * (it.spriteScale ?? iconScale(it.id, it.category, it.assetId)) / 512;
+  const { dx, dy, scale } = it.bubble ? bubbleImage(it.assetId) : { dx: 0, dy: 0, scale: 1 };
+  const anchor = it.centered ? 0.5 : spriteAnchorY(it.id, it.assetId);
   return {
     id: it.id,
-    x: it.x + (left - width / 2) * px,
-    y: it.y + (it.spriteOffsetY ?? 0) + (top - (it.centered ? 0.5 : spriteAnchorY(it.id, it.assetId)) * height) * px,
-    w: (right - left) * px,
-    h: (bottom - top) * px,
+    x: it.x + (left * scale + (dx - 0.5) * width) * px,
+    y: it.y + (it.spriteOffsetY ?? 0) + (top * scale + (dy - anchor) * height) * px,
+    w: (right - left) * px * scale,
+    h: (bottom - top) * px * scale,
   };
 }
 
@@ -290,7 +335,7 @@ export function fitSpritePadding(
     let below = 0;
     for (const spot of spots) {
       const spriteScale = iconScale(spot.id, spot.category, spot.assetId, zoom);
-      const picture = spriteBounds({ ...spot, x: 0, y: 0, spriteScale }, spritePx);
+      const picture = spriteBounds({ ...spot, x: 0, y: 0, spriteScale, bubble: hasSpotBubble(spot.category) }, spritePx);
       side = Math.max(side, Math.ceil(Math.max(-picture.x, picture.x + picture.w) + 10));
       above = Math.max(above, Math.ceil(-picture.y + 8));
       below = Math.max(below, Math.ceil(picture.y + picture.h + 8));

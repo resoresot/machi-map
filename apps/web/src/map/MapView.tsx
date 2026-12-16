@@ -8,8 +8,8 @@ import type { MapRelease } from '../lib/release';
 import type { FeatureCollection } from 'geojson';
 import { floors as floorData } from '../lib/spot-floors';
 import sunStageGrounds from '../../../../packages/map-style/sunstage-grounds.json';
-import { fitSpritePadding, iconScale, KODOMO_SPOT_ID, mapSpotName, spriteAnchorY, spriteBounds, spriteCssPx, spriteSize, WIDE_KODOMO_ASSET } from './bubbles';
-import { assetById, seasonalArtwork } from '../lib/assets';
+import { bubbleImage, hasSpotBubble, fitSpritePadding, iconScale, KODOMO_SPOT_ID, mapSpotName, spriteAnchorY, spriteBounds, spriteCssPx, spriteSize, WIDE_KODOMO_ASSET } from './bubbles';
+import { assetById, spotMapArtwork } from '../lib/assets';
 import type { HIGASHITAYA_VIEWPOINT } from '../lib/scenic-viewpoint';
 import { withBase } from '../lib/base';
 import { inBounds } from '../lib/geo';
@@ -121,7 +121,11 @@ function spotAssetId(release: Release, spot: PublicSpot): string {
 
 function overlayAsset(release: Release, spot: PublicSpot, season: SeasonMode) {
   const base = spotAssetId(release, spot);
-  return seasonalArtwork(release, base, season);
+  return spotMapArtwork(release, spot, season, base);
+}
+
+function layoutId(asset: ReturnType<typeof overlayAsset>) {
+  return asset?.layoutAssetId ?? asset?.id;
 }
 
 export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref) {
@@ -288,7 +292,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       const { selectedId, season } = live.current;
       const zoom = map.getZoom();
       const centered = usesClosePin(spot);
-      const assetId = overlayAsset(release, spot, season)?.id ?? spotAssetId(release, spot);
+      const assetId = layoutId(overlayAsset(release, spot, season)) ?? spotAssetId(release, spot);
       const selected = spot.id === selectedId && !live.current.scenicViewpoint;
       const scale = iconScale(spot.id, spot.category, assetId, zoom);
       const spriteScale = scale * (selected && !centered ? SELECTED_SPRITE_SCALE : 1);
@@ -297,7 +301,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       const anchorY = centered ? 0.5 : spriteAnchorY(spot.id, assetId);
       const offsetY = selected && !centered ? selectedSpriteOffset(spot.id, h) : 0;
       return { centered, w, h, anchorY, offsetY, bounds: spriteBounds({
-        ...point, id: spot.id, category: spot.category, assetId, centered, spriteScale, spriteOffsetY: offsetY,
+        ...point, id: spot.id, category: spot.category, assetId, centered, bubble: hasSpotBubble(spot.category), spriteScale, spriteOffsetY: offsetY,
       }, diameter) };
     }
 
@@ -768,7 +772,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         const fit = { pitch: 0, absolutePadding: true, linear: true, maxZoom: 17 } as const;
         const padding = fitSpritePadding(
           spots.map((spot) => ({
-            id: spot.id, assetId: overlayAsset(release, spot, season)?.id, category: spot.category,
+            id: spot.id, assetId: layoutId(overlayAsset(release, spot, season)), category: spot.category,
           })),
           { top: TOP_CONTROLS_HEIGHT, right: rightPadding, bottom: BOTTOM_CONTROLS_HEIGHT + bottomPadding },
           (padding) => map.cameraForBounds(b, { ...fit, padding })?.zoom,
@@ -856,16 +860,22 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
           const asset = overlayAsset(release, spot, season);
           const selected = id === selectedId && !scenicViewpoint;
           const target = Math.max(SEPARATE_SPOT_TOUCH_PX, Math.min(w, h));
-          const anchorY = centered ? 0.5 : spriteAnchorY(id, asset?.id);
+          const anchorY = centered ? 0.5 : spriteAnchorY(id, layoutId(asset));
           const offsetY = selected && !centered ? selectedSpriteOffset(id, h) : 0;
-          const artClass = selected && !centered ? ` sel-sprite${id === KODOMO_SPOT_ID ? ' is-centered' : ''}` : '';
+          const hasBubble = hasSpotBubble(spot.category);
+          const artClass = `${hasBubble ? ' has-bubble' : ''}${selected && !centered ? ` sel-sprite${id === KODOMO_SPOT_ID ? ' is-centered' : ''}` : ''}`;
           const label = mapSpotName(id, spot.name);
           return (
             <div key={id} className={`close-spot-anchor${selected && centered ? ' is-selected' : ''}`}
               data-map-spot={id} {...layoutPosition(id, x, y)} style={{ translate: `${x}px ${y}px` }}>
               {asset && <div className={`shop-artwork${artClass}`} aria-hidden="true"
                 style={{ width: w, height: h, translate: `${-w / 2}px ${-h * anchorY + offsetY}px` }}>
-                <img src={asset.url2x} alt="" decoding="async" loading="lazy" draggable={false} />
+                {hasBubble && <svg className="shop-bubble-bg" viewBox="0 0 100 106" preserveAspectRatio="none">
+                  <path d="M50 6 C75 5.5, 93.5 22, 94 46 C94.5 69, 78 85, 55.5 87.5 L50 99 L44.5 87.5 C22 85.5, 6 69.5, 6 46.5 C6 22.5, 25 6.5, 50 6 Z"
+                    fill="rgba(255,254,250,0.58)" stroke="rgba(68,63,58,0.42)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="38 4.5 28 3.5 48 4 34 3.5" />
+                </svg>}
+                <img src={asset.url2x} alt="" decoding="async" loading="lazy" draggable={false}
+                  style={hasBubble ? { transform: bubbleImage(layoutId(asset)).transform } : undefined} />
                 {selected && !centered && <>
                   <span className="sel-spark s1" /><span className="sel-spark s2" /><span className="sel-spark s3" />
                 </>}
