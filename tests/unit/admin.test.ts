@@ -13,8 +13,13 @@ beforeAll(async () => {
   mkdirSync(join(root, 'data/spots'), { recursive: true }); mkdirSync(join(root, 'data/staging'), { recursive: true });
   const src = JSON.parse(readFileSync(join(REPO, 'data/spots/patisserie-la-verdure.json'), 'utf8'));
   writeFileSync(join(root, 'data/spots/patisserie-la-verdure.json'), JSON.stringify(src));
-  const staging = JSON.parse(readFileSync(join(REPO, 'data/staging/spots_verified.json'), 'utf8')).filter((s: { id: string }) => s.id === 'patisserie-la-verdure');
-  staging[0].hours = { text: '10:00〜19:00', closed: '月曜' };
+  // A research row that matches the published spot except for its hours (no private research data needed).
+  const v = (field: string) => src.spot[field]?.value ?? null;
+  const staging = [{
+    id: src.spot.id, name: v('name'), address: v('address'), phone: v('phone'), officialUrl: v('officialUrl'),
+    hours: { text: '10:00〜19:00', closed: '月曜' }, businessState: v('businessState'),
+    shortNote: v('shortNote'), description: v('description'), evidence: [], position: src.spot.position,
+  }];
   writeFileSync(join(root, 'data/staging/spots_verified.json'), JSON.stringify(staging));
   // two releases: r-old (withdrawn) and r-cur
   for (const [rid, withdrawn] of [['20261130-aaaaaaaaaa', true], ['20261201-bbbbbbbbbb', false]] as const) {

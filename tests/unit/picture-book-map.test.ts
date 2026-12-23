@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { iconScale, mapSpotName, spriteCssPx, WIDE_KODOMO_ASSET, WIDE_KODOMO_ZOOM_STOPS } from '../../apps/web/src/map/bubbles';
 import { fixedPinDiameter, FIXED_STREET_IDS } from '../../apps/web/src/map/spot-anchors';
 import { spotFloor } from '../../apps/web/src/lib/spot-floors';
@@ -58,10 +58,12 @@ describe('picture-book map', () => {
     expect(ids).toEqual(['restaurant-r', 'cafe-curry-hygge', 'totaru-tei']);
     expect(fixedPinDiameter({x: 45, y: 80}, [{x: 48, y: 107}])).toBeLessThan(27);
     expect(fixedPinDiameter({x: 45, y: 80}, [{x: 48, y: 140}])).toBe(42);
-    const staging = read('data/staging/spots_verified.json') as { id: string; position: { value: number[] } }[];
+    // Research data stays in the development repository; compare with it only where it exists.
+    const STAGING = 'data/staging/spots_verified.json';
+    const staging = existsSync(STAGING) ? read(STAGING) as { id: string; position: { value: number[] } }[] : null;
     for (const [i, id] of ids.entries()) {
       expect(assigned.position[id].value).toEqual(positions[i]);
-      expect(staging.find((row) => row.id === id)?.position.value).toEqual(positions[i]);
+      if (staging) expect(staging.find((row) => row.id === id)?.position.value).toEqual(positions[i]);
     }
     expect(assigned.position['restaurant-r']).toMatchObject({ sourceType: 'official', precision: 'approx' });
     expect(assigned.position['cafe-curry-hygge'].evidenceUrl).toMatch(/\/7574575762$/);
