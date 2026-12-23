@@ -73,6 +73,7 @@ git -C "$PUB" add --pathspec-from-file="$TMP/files"
 
 if git -C "$PUB" diff --cached --quiet; then
   echo "export-public: the public repository already matches ${SRC_SHA}."
+  DONE=1
   exit 0
 fi
 git -C "$PUB" diff --cached --stat | tail -1
