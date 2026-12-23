@@ -2,7 +2,7 @@
 // release, from our own HTML/CSS (no map canvas capture → no CORS/WebGL issues), plus /og/default.png
 // from a real screenshot of the running app (attribution visible). usage: node scripts/build-og.mjs [appUrl]
 import { chromium } from '@playwright/test';
-import { mkdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -20,6 +20,19 @@ const dataUri = (publicPath) => {
   const full = join(PUB, publicPath.replace(/^\//, ''));
   const mime = MIME[extname(full).toLowerCase()] ?? 'application/octet-stream';
   return `data:${mime};base64,${readFileSync(full).toString('base64')}`;
+};
+const fileUri = (full) => `data:${MIME[extname(full).toLowerCase()]};base64,${readFileSync(full).toString('base64')}`;
+// Pick the same ordinary artwork the app shows (apps/web/src/lib/assets.ts): the per-spot binding,
+// then a repainted normal facade, then the release asset, then the sprite master outside the release.
+const ordinaryBySpot = JSON.parse(readFileSync(join(ROOT, 'apps/web/src/lib/shop-art/ordinary-by-spot.json'), 'utf8'));
+const spotArt = (s) => {
+  const id = ordinaryBySpot[s.id] ?? s.mapAssetId;
+  const facade = join(ROOT, 'apps/web/src/lib/shop-art', `${id}.normal.webp`);
+  if (existsSync(facade)) return fileUri(facade);
+  if (asset(id)) return dataUri(asset(id).detailUrl);
+  const master = join(ROOT, 'assets/public/sprites', `${id}.png`);
+  if (existsSync(master)) return fileUri(master);
+  return asset(s.mapAssetId) ? dataUri(asset(s.mapAssetId).detailUrl) : null;
 };
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const font = dataUri('/fonts/ZenMaruGothic-Bold.subset.woff2');
@@ -56,15 +69,15 @@ const assertImagesLoaded = async (label) => {
   if (broken > 0) throw new Error(`OG card ${label} has ${broken} broken image(s)`);
 };
 for (const s of rel.spots) {
-  const a = asset(s.mapAssetId);
-  await p.setContent(card({ kicker: CAT[s.category] ?? 'スポット', title: s.name, note: s.shortNote, imgs: a ? [dataUri(a.detailUrl)] : [] }), { waitUntil: 'load' });
+  const art = spotArt(s);
+  await p.setContent(card({ kicker: CAT[s.category] ?? 'スポット', title: s.name, note: s.shortNote, imgs: art ? [art] : [] }), { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   await assertImagesLoaded(`s-${s.id}`);
   await p.screenshot({ path: join(out, `s-${s.id}.png`) }); n++;
 }
 for (const f of rel.features) {
   const a = asset(f.assetId);
-  const imgs = f.spotIds.slice(0, 2).map((id) => { const s = rel.spots.find((x) => x.id === id); const x = s && asset(s.mapAssetId); return x ? dataUri(x.detailUrl) : null; }).filter(Boolean);
+  const imgs = f.spotIds.slice(0, 2).map((id) => { const s = rel.spots.find((x) => x.id === id); return s ? spotArt(s) : null; }).filter(Boolean);
   await p.setContent(card({ kicker: `特集・${f.kicker}`, title: f.title, note: `${f.spotIds.length}か所をまとめました`, imgs, cover: a ? dataUri(a.detailUrl) : null }), { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   await assertImagesLoaded(`f-${f.id}`);
