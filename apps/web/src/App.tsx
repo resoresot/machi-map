@@ -1,3 +1,4 @@
+import { nearbyTitle } from './map/spot-collisions';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { PublicFeature, PublicSpot } from '@machi/domain';
 import type { MapHandle } from './map/MapView';
@@ -421,9 +422,10 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
   const headerArt = assetById(release, season === 'christmas' ? 'ui.header.town.christmas.v1' : 'ui.header.town.v1') ?? assetById(release, 'ui.header.town.v1');
   const panelOpen = (!!selected || parentingMap) && !page;
   const rightPad = wide && (panelOpen || page) ? 420 : 0;
+  const nearbyListTitle = nearbyTitle((placeList ?? returnList)?.ids.map(id => spotsById.get(id)!.category) ?? []);
   const placeListTitle = placeList?.kind === 'course'
     ? (featureFilter ? `特集「${featureFilter.title}」` : (courseTitle ?? '共有されたスポット'))
-    : 'この場所のお店';
+    : nearbyListTitle;
   const filterLabel = courseSpots ? (courseTitle ?? '共有されたスポット') : featureFilter ? `特集「${featureFilter.title}」`
     : [group !== 'all' ? GROUPS.find((g) => g.id === group)!.label : null, ...amenityFilter.map((k) => AMENITY_FILTERS.find((f) => f.key === k)!.label)].filter(Boolean).join('・');
 
@@ -527,7 +529,7 @@ function Shell({ release, fromCache }: { release: MapRelease; fromCache: boolean
           <ParentingMapDetail programId={route.programId} date={route.date} onVenue={setParentingVenue} onReturn={returnToParenting} />
         </Suspense>}
         {selected && <SpotDetail spot={selected} release={release} season={season} onShare={shareSpot} onToast={showToast} onNavigate={navigate} isPeek={!wide && sheetState === 'peek'} onExpand={() => setSheetState('full')}
-          placeListCount={returnList?.ids.length} placeListKind={returnList?.kind} onPlaceListBack={returnToPlaceList}
+          nearbyTitle={nearbyListTitle} placeListCount={returnList?.ids.length} placeListKind={returnList?.kind} onPlaceListBack={returnToPlaceList}
           returnFeature={returnFeature?.spotId === selectedId ? returnFeature : null} onReturnToFeature={() => { const rf = returnFeature; setReturnFeature(null); if (rf) navigate(`/f/${rf.id}`); }} />}
       </BottomSheet>
 

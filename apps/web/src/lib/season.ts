@@ -5,7 +5,7 @@ export type SeasonMode = 'normal' | 'christmas';
 const KEY = 'ryokuen:season:v1';
 
 function defaultSeason(): SeasonMode {
-  return new Date().getMonth() === 11 ? 'christmas' : 'normal';
+  return 'normal';
 }
 
 export function loadSeason(): SeasonMode {

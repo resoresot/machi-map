@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="600" viewBox="0 0 300 200" stroke="#675247" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+  <title>柏保育園　園庭からの眺め</title>
+  <defs>
+    <linearGradient id="sky" x2=".34" y2="1">
+      <stop stop-color="#476175"/><stop offset=".54" stop-color="#82bacb"/><stop offset="1" stop-color="#d4f5ef"/>
+    </linearGradient>
+    <linearGradient id="white" x2=".12" y2="1">
+      <stop stop-color="#fffae4"/><stop offset=".38" stop-color="#fffef8"/><stop offset=".76" stop-color="#f6f2df"/><stop offset="1" stop-color="#c9c5b8"/>
+    </linearGradient>
+    <linearGradient id="roof" x2=".3" y2="1">
+      <stop stop-color="#d3cfc3"/><stop offset=".5" stop-color="#fffbe8"/><stop offset="1" stop-color="#e0ddcc"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#a78065"/><stop offset=".45" stop-color="#eac6a0"/><stop offset="1" stop-color="#fff0cf"/>
+    </linearGradient>
+    <g id="bay">
+      <path d="M0 0H37V32H0Z" fill="url(#sky)"/>
+      <path d="M4 20l8 -9M21 25l11 -13" stroke="#fff" stroke-width="3" opacity=".6"/>
+      <path d="M0 7H37M12 0V32M25 0V32" stroke="#ffedd4" stroke-width="2"/>
+      <path d="M-1 32H38" stroke="#866052" stroke-width="3"/>
+    </g>
+    <g id="floor">
+      <path fill="url(#shade)" d="M0 0H92V48H0Z"/>
+      <use xlink:href="#bay" x="5" y="13"/><use xlink:href="#bay" x="51" y="13"/>
+      <path fill="#fffae7" d="M42 0H51V48H42Z"/>
+    </g>
+    <g id="posts">
+      <path d="M0 0H10V44H0Z" fill="url(#white)"/>
+      <path d="M10 0L14 4V42L10 44Z" fill="#c6b9aa" stroke-width="1.4"/>
+    </g>
+    <g id="rail" stroke="#aa4240" fill="none">
+      <path d="M0 0V15M12 0V15M24 0V15M36 0V15M48 0V15M60 0V15M72 0V15M84 0V15M96 0V15" stroke-width="2.6"/>
+      <path d="M0 0H96" stroke-width="4.5"/>
+      <path d="M0 -1H96" stroke="#ff9381" stroke-width="1.6"/>
+    </g>
+    <g id="tire">
+      <ellipse cx="0" cy="1" rx="12" ry="2.5" fill="#b58353" stroke="none" opacity=".55"/>
+      <path d="M-10 0C-10 -16 10 -16 10 0H4C4 -8 -4 -8 -4 0Z" fill="#54565c" stroke="#473b36" stroke-width="1.2"/>
+      <path d="M-7 -6Q-5 -10 -1 -10" stroke="#aeaca5" fill="none"/>
+    </g>
+    <g id="shrub">
+      <path fill="#93b657" stroke="#58673e" d="M-17 0Q-23 -11 -12 -13Q-10 -23 1 -19Q12 -24 13 -13Q23 -10 17 0Q1 6 -17 0"/>
+      <path d="M-13 -9l3 -2M-4 -14l4 -1M5 -9l4 -2" stroke="#d9e981" stroke-width="4"/>
+    </g>
+    <filter id="wash" color-interpolation-filters="sRGB">
+      <feTurbulence baseFrequency=".22" numOctaves="3" seed="6" result="paper"/>
+      <feDisplacementMap in="SourceGraphic" in2="paper" scale="1.7" xChannelSelector="R" yChannelSelector="G" result="ink"/>
+      <feComposite in="paper" in2="ink" operator="in"/>
+      <feBlend in2="ink" mode="soft-light"/>
+    </filter>
+  </defs>
+  <g filter="url(#wash)">
+    <path d="M7 143Q32 117 145 125T296 147Q283 189 193 191Q55 195 7 143" fill="#f5d795" opacity=".67" stroke="none"/>
+    <path d="M26 145L106 154L207 149L277 154L290 146L228 125L59 120Z" fill="#bc906b" opacity=".5" stroke="none"/>
+    <!-- 柱の奥に引っ込むサッシ -->
+    <path d="M19 54L46 43L104 47L213 26L278 51V132L211 120L102 138L20 133Z" fill="#bc926d"/>
+    <g transform="translate(20 57) skewY(-9) scale(.4 .9)">
+      <use xlink:href="#floor"/><use xlink:href="#floor" y="49"/>
+    </g>
+    <g transform="translate(56 51) skewY(6) scale(.52 .91)">
+      <use xlink:href="#floor"/><use xlink:href="#floor" y="49"/>
+    </g>
+    <g transform="matrix(1.17 -.13 0 1.09 103 51)">
+      <use xlink:href="#floor" transform="skewY(-4)"/><use xlink:href="#floor" y="39"/>
+    </g>
+    <g transform="translate(210 32) skewY(11) scale(.77 1.07)">
+      <use xlink:href="#floor"/><use xlink:href="#floor" y="49"/>
+    </g>
+    <path d="M10 106L44 95L102 100L196 86H222L287 104L275 113L209 104L104 116L51 110L21 115Z" fill="#be8060"/>
+    <use xlink:href="#posts" transform="translate(39 103) scale(.85 .96)"/>
+    <use xlink:href="#posts" transform="translate(97 106) scale(.8 .92)"/>
+    <use xlink:href="#posts" transform="translate(194 94) scale(1.15 1.14)"/>
+    <use xlink:href="#posts" transform="translate(269 104) scale(.81 .97)"/>
+    <use xlink:href="#posts" transform="translate(39 52) scale(.85 1.02)"/>
+    <use xlink:href="#posts" transform="translate(98 55) scale(.8 1)"/>
+    <use xlink:href="#posts" transform="translate(194 32) scale(1.15 1.23)"/>
+    <use xlink:href="#posts" transform="translate(269 51) scale(.81 1)"/>
+    <!-- 園庭に張り出す連続した赤い手すりと白い腰壁 -->
+    <use xlink:href="#rail" transform="translate(10 80) skewY(-15) scale(.38 .91)"/>
+    <use xlink:href="#rail" transform="translate(46 70) skewY(6) scale(.58 1)"/>
+    <use xlink:href="#rail" transform="translate(102 76) skewY(-9)"/>
+    <use xlink:href="#rail" transform="translate(198 61) scale(.25 1)"/>
+    <use xlink:href="#rail" transform="translate(222 61) skewY(14) scale(.68 1)"/>
+    <path d="M9 93L45 83L102 89L196 74H222L288 91V107L222 92H196L102 106L45 99L9 109Z" fill="url(#white)"/>
+    <path d="M11 105L45 95L102 101L196 87H222L286 103" fill="none" stroke="#b6ad9e" stroke-width="2.5"/>
+    <!-- 低い折れ屋根。軒裏は赤みのある木色 -->
+    <path d="M6 55L46 39L101 45L195 21H224L294 47L275 61L208 43L105 65L54 59L20 71Z" fill="#b57451"/>
+    <path d="M25 59L49 50L104 56L202 33H218L281 55M204 33L209 42M147 47L157 54" fill="none" stroke="#f2c193" stroke-width="3"/>
+    <path d="M6 43L44 24L89 28L162 8L215 8L294 35L224 22H193L101 49L45 40Z" fill="url(#roof)"/>
+    <path d="M5 43L44 28L101 34L194 11H224L295 35V50L224 25H194L101 50L44 43L5 59Z" fill="url(#white)"/>
+    <path d="M8 47L44 32L101 38L194 15H224L292 39" fill="none" stroke="#b6b6ae"/>
+    <path d="M44 29V41M101 36V48M194 13V24M224 12V24" stroke="#bead99" stroke-width="1.4"/>
+    <use xlink:href="#shrub" transform="translate(22 148) scale(.94 1.3)"/>
+    <use xlink:href="#shrub" transform="translate(277 151) scale(.93 1.18)"/>
+    <path d="M53 145v-15h29v15Z" fill="#de8371"/>
+    <path d="M54 137h27M62 131v13M72 131v13" stroke="#ffdabc"/>
+    <!-- 園庭の半埋めタイヤと低いベンチ -->
+    <use xlink:href="#tire" x="58" y="170"/>
+    <use xlink:href="#tire" x="84" y="171"/>
+    <use xlink:href="#tire" x="110" y="172"/>
+    <use xlink:href="#tire" x="136" y="173"/>
+    <ellipse cx="199" cy="180" rx="31" ry="4" fill="#be915a" stroke="none" opacity=".48"/>
+    <g stroke="#866032" stroke-width="1.8">
+      <path d="M175 166v12h5v-12M211 167v14h5v-14M223 164v12h4v-12" fill="#edb338"/>
+      <path d="M167 163l12 -6 54 3v5l-12 6 -54 -3Z" fill="#e89b22"/>
+      <path d="M167 163l12 -6 54 3 -12 7Z" fill="#ffda39"/>
+      <path d="M180 159l40 2" stroke="#fff7a2"/>
+    </g>
+  </g>
+</svg>

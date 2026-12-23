@@ -1,4 +1,21 @@
-import { Map, Marker, NavigationControl, ScaleControl } from '/maplibre/maplibre-gl.mjs';
+let maplibrePromise = null;
+let MapGL = null;
+let MarkerGL = null;
+let NavigationControlGL = null;
+let ScaleControlGL = null;
+
+function ensureMaplibre() {
+  if (!maplibrePromise) {
+    maplibrePromise = import('/maplibre/maplibre-gl.mjs').then((mod) => {
+      MapGL = mod.Map;
+      MarkerGL = mod.Marker;
+      NavigationControlGL = mod.NavigationControl;
+      ScaleControlGL = mod.ScaleControl;
+      return mod;
+    });
+  }
+  return maplibrePromise;
+}
 
 const get = (id) => document.getElementById(id);
 const search = get('search');
@@ -12,10 +29,24 @@ const placeCenter = get('place-center');
 
 const tabIcons = get('tab-icons');
 const tabTrees = get('tab-trees');
+const tabGenerated = get('tab-generated');
+const workspaceEl = document.querySelector('.workspace');
+const aerialBarEl = document.querySelector('.aerial-bar');
 const panelIcons = get('panel-icons');
 const panelTrees = get('panel-trees');
+const panelGenerated = get('panel-generated');
 const controlsIcons = get('controls-icons');
 const controlsTrees = get('controls-trees');
+
+const genGrid = get('gen-grid');
+const genSummary = get('gen-summary');
+const genShowCut = get('gen-show-cut');
+const genReload = get('gen-reload');
+const genLightbox = get('gen-lightbox');
+const genLightboxImg = get('gen-lightbox-img');
+const genLightboxTitle = get('gen-lightbox-title');
+const genLightboxId = get('gen-lightbox-id');
+const genLightboxClose = get('gen-lightbox-close');
 
 const aerialToggle = get('aerial-toggle');
 const aerialOpacity = get('aerial-opacity');
@@ -32,21 +63,35 @@ const levelNames = { 0: '地盤高', 2: '2階', 3: '3階' };
 const searchName = (value) => (value ?? '').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 const samePosition = (a, b) => a?.lon === b?.lon && a?.lat === b?.lat && a?.level === b?.level;
 
-let mode = 'icons'; // 'icons' | 'trees'
+let mode = 'generated'; // 'icons' | 'trees' | 'generated'
+let generatedItems = null;
+let generatedById = new Map();
+let generatedFingerprint = '';
+let generatedCategory = 'all';
 let state;
+let spotsById = new Map();
 let map;
 let mapReady = false;
+let aerialInitPromise = null;
+let aerialOverlayConfigPromise = null;
+let treeLayersAdded = false;
+let yardsDataApplied = false;
 let marker;
+let markerSpotId = null;
+let markerBadge = null;
 let selected;
 let draft;
 let pending = false;
 let readBackRequired = false;
+let lastResultsDisabled = null;
+let lastSelectedResultId = null;
 
 let treeData = null; // { datasets: [...], yards: [...] }
 let activeDatasetKey = 'arterial';
 let selectedTreeId = null;
 let treeAddMode = false;
 let treePending = false;
+let lastTreeLayerState = { visible: false, yardsVisible: false, key: null, selectedId: null, treesRef: null };
 
 function status(message, error = false) {
   const output = get('status');
@@ -70,32 +115,149 @@ function selectedTree() {
   return activeDataset()?.trees?.find((t) => t.id === selectedTreeId) ?? null;
 }
 
-function updateAerialLayer() {
+function fetchAerialOverlayConfig() {
+  if (!aerialOverlayConfigPromise) {
+    aerialOverlayConfigPromise = fetch('/api/aerial-overlay', { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : { available: false }))
+      .catch(() => ({ available: false }));
+  }
+  return aerialOverlayConfigPromise;
+}
+
+async function ensureAerialLayer() {
+  if (!mapReady) return;
+  if (map.getLayer('editor-aerial')) return;
+  if (!aerialInitPromise) {
+    aerialInitPromise = (async () => {
+      const config = await fetchAerialOverlayConfig();
+      if (!mapReady || map.getSource('editor-aerial-src')) return;
+      if (config?.available && config.url && Array.isArray(config.coordinates)) {
+        map.addSource('editor-aerial-src', {
+          type: 'image',
+          url: config.url,
+          coordinates: config.coordinates,
+        });
+      } else {
+        map.addSource('editor-aerial-src', {
+          type: 'raster',
+          tiles: ['https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg'],
+          tileSize: 256,
+          maxzoom: 18,
+          attribution: '国土地理院 全国最新写真',
+        });
+      }
+      const beforeId = map.getLayer('editor-building-footprints') ? 'editor-building-footprints' : undefined;
+      map.addLayer({
+        id: 'editor-aerial',
+        type: 'raster',
+        source: 'editor-aerial-src',
+        layout: { visibility: aerialToggle.checked ? 'visible' : 'none' },
+        paint: { 'raster-opacity': Number(aerialOpacity.value) / 100 },
+      }, beforeId);
+    })().finally(() => {
+      aerialInitPromise = null;
+    });
+  }
+  await aerialInitPromise;
+}
+
+function applyAerialProperties() {
   if (!mapReady || !map.getLayer('editor-aerial')) return;
   const on = aerialToggle.checked;
-  aerialOpacity.disabled = !on;
   const opacity = Number(aerialOpacity.value) / 100;
-  aerialOpacityLabel.textContent = `${aerialOpacity.value}%`;
   map.setLayoutProperty('editor-aerial', 'visibility', on ? 'visible' : 'none');
   map.setPaintProperty('editor-aerial', 'raster-opacity', opacity);
 }
 
-function updateTreeLayers() {
+async function updateAerialLayer() {
+  const on = aerialToggle.checked;
+  aerialOpacity.disabled = !on;
+  aerialOpacityLabel.textContent = `${aerialOpacity.value}%`;
   if (!mapReady) return;
-  const ds = activeDataset();
-  const visible = mode === 'trees' && !!ds;
-  const fc = {
+  if (on && !map.getLayer('editor-aerial')) {
+    await ensureAerialLayer();
+  }
+  applyAerialProperties();
+}
+
+function ensureTreeLayers() {
+  if (!mapReady || treeLayersAdded) return;
+  map.addSource('editor-yards', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addLayer({
+    id: 'editor-yards-fill', type: 'fill', source: 'editor-yards',
+    layout: { visibility: 'none' },
+    paint: { 'fill-color': '#ffcf33', 'fill-opacity': 0.28 },
+  });
+  map.addLayer({
+    id: 'editor-yards-line', type: 'line', source: 'editor-yards',
+    layout: { visibility: 'none' },
+    paint: { 'line-color': '#d98a00', 'line-width': 2 },
+  });
+  map.addSource('editor-trees', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addLayer({
+    id: 'editor-trees-circle', type: 'circle', source: 'editor-trees',
+    layout: { visibility: 'none' },
+    paint: {
+      'circle-radius': ['case', ['==', ['get', 'selected'], 1], 9, 6],
+      'circle-color': ['case', ['==', ['get', 'selected'], 1], '#d93838', '#2c8a47'],
+      'circle-stroke-width': 2,
+      'circle-stroke-color': '#ffffff',
+    },
+  });
+  treeLayersAdded = true;
+}
+
+function applyYardsData() {
+  if (!mapReady || !treeLayersAdded || !treeData || yardsDataApplied) return;
+  const yardFc = {
     type: 'FeatureCollection',
-    features: (ds?.trees ?? []).map((t) => ({
+    features: (treeData.yards ?? []).map((y) => ({
       type: 'Feature',
-      properties: { id: t.id, selected: t.id === selectedTreeId ? 1 : 0 },
-      geometry: { type: 'Point', coordinates: [t.lon, t.lat] },
+      properties: { id: y.id },
+      geometry: { type: 'Polygon', coordinates: [y.yard] },
     })),
   };
-  map.getSource('editor-trees')?.setData(fc);
-  map.setLayoutProperty('editor-trees-circle', 'visibility', visible ? 'visible' : 'none');
-  map.setLayoutProperty('editor-yards-fill', 'visibility', mode === 'trees' ? 'visible' : 'none');
-  map.setLayoutProperty('editor-yards-line', 'visibility', mode === 'trees' ? 'visible' : 'none');
+  map.getSource('editor-yards')?.setData(yardFc);
+  yardsDataApplied = true;
+}
+
+function updateTreeLayers() {
+  if (!mapReady) return;
+  if (mode === 'trees') {
+    ensureTreeLayers();
+    applyYardsData();
+  }
+  if (!treeLayersAdded) return;
+  const ds = activeDataset();
+  const visible = mode === 'trees' && !!ds;
+  const yardsVisible = mode === 'trees';
+  if (visible && (
+    lastTreeLayerState.key !== activeDatasetKey
+    || lastTreeLayerState.selectedId !== selectedTreeId
+    || lastTreeLayerState.treesRef !== ds.trees
+  )) {
+    const fc = {
+      type: 'FeatureCollection',
+      features: ds.trees.map((t) => ({
+        type: 'Feature',
+        properties: { id: t.id, selected: t.id === selectedTreeId ? 1 : 0 },
+        geometry: { type: 'Point', coordinates: [t.lon, t.lat] },
+      })),
+    };
+    map.getSource('editor-trees')?.setData(fc);
+    lastTreeLayerState.key = activeDatasetKey;
+    lastTreeLayerState.selectedId = selectedTreeId;
+    lastTreeLayerState.treesRef = ds.trees;
+  }
+  if (lastTreeLayerState.visible !== visible) {
+    map.setLayoutProperty('editor-trees-circle', 'visibility', visible ? 'visible' : 'none');
+    lastTreeLayerState.visible = visible;
+  }
+  if (lastTreeLayerState.yardsVisible !== yardsVisible) {
+    map.setLayoutProperty('editor-yards-fill', 'visibility', yardsVisible ? 'visible' : 'none');
+    map.setLayoutProperty('editor-yards-line', 'visibility', yardsVisible ? 'visible' : 'none');
+    lastTreeLayerState.yardsVisible = yardsVisible;
+  }
 }
 
 function renderTreeControls() {
@@ -128,6 +290,7 @@ function renderTreeControls() {
 }
 
 function renderControls() {
+  if (mode === 'generated') return;
   if (mode === 'trees') {
     renderTreeControls();
     return;
@@ -160,9 +323,21 @@ function renderControls() {
 }
 
 function renderMarker() {
-  marker?.remove();
-  if (mode !== 'icons' || !selected || !map) return;
+  if (mode !== 'icons' || !selected || !map) {
+    marker?.remove();
+    marker = null;
+    markerSpotId = null;
+    markerBadge = null;
+    return;
+  }
   const location = draft ?? { lon: selected.position[0], lat: selected.position[1], level: 0 };
+  const label = !draft ? 'スポット位置' : levelNames[location.level];
+  if (marker && markerSpotId === selected.id) {
+    marker.setLngLat([location.lon, location.lat]);
+    if (markerBadge) markerBadge.textContent = label;
+    return;
+  }
+  marker?.remove();
   const container = document.createElement('div');
   const pin = document.createElement('div');
   const content = document.createElement('div');
@@ -170,11 +345,12 @@ function renderMarker() {
   pin.className = 'editor-marker';
   content.className = 'marker-content';
   badge.className = 'marker-level';
-  badge.textContent = !draft ? 'スポット位置' : levelNames[location.level];
+  badge.textContent = label;
   if (selected.icon?.startsWith('/a/')) {
     const img = document.createElement('img');
     img.src = `${state.publicOrigin}${selected.icon}`;
     img.alt = '';
+    img.decoding = 'async';
     content.append(img);
   } else {
     content.textContent = '●';
@@ -184,27 +360,57 @@ function renderMarker() {
   container.append(pin);
   container.setAttribute('aria-hidden', 'true');
   container.style.pointerEvents = 'none';
-  marker = new Marker({ element: container, anchor: 'bottom', offset: [0, -9] })
+  marker = new MarkerGL({ element: container, anchor: 'bottom', offset: [0, -9] })
     .setLngLat([location.lon, location.lat]).addTo(map);
+  markerSpotId = selected.id;
+  markerBadge = badge;
+}
+
+function syncResultsState() {
+  const disabled = pending || readBackRequired;
+  const selectedId = selected?.id ?? null;
+  if (disabled === lastResultsDisabled && selectedId === lastSelectedResultId) return;
+  const disabledChanged = disabled !== lastResultsDisabled;
+  const selectedChanged = selectedId !== lastSelectedResultId;
+  for (const button of results.children) {
+    if (disabledChanged && button.disabled !== disabled) {
+      button.disabled = disabled;
+    }
+    if (selectedChanged) {
+      const isSelected = button.dataset.id === selectedId;
+      const wasSelected = button.dataset.id === lastSelectedResultId;
+      if (isSelected || wasSelected) {
+        button.setAttribute('aria-pressed', String(isSelected));
+      }
+    }
+  }
+  lastResultsDisabled = disabled;
+  lastSelectedResultId = selectedId;
 }
 
 function renderResults() {
   if (!state) return;
-  const words = searchName(search.value).trim().split(/\s+/);
-  const matches = state.spots.filter(({ name, kana }) => words.every((word) => searchName(`${name} ${kana ?? ''}`).includes(word)));
+  const query = searchName(search.value).trim();
+  const words = query ? query.split(/\s+/) : [];
+  const matches = words.length
+    ? state.spots.filter((spot) => words.every((word) => spot._searchText.includes(word)))
+    : state.spots;
   get('search-summary').textContent = matches.length ? `${matches.length}件` : '一致するスポットはありません。';
-  results.replaceChildren(...matches.map((spot) => {
+  const frag = document.createDocumentFragment();
+  const disabled = pending || readBackRequired;
+  const selectedId = selected?.id ?? null;
+  for (const spot of matches) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.disabled = pending || readBackRequired;
+    button.dataset.id = spot.id;
+    button.disabled = disabled;
     button.textContent = spot.name;
-    button.setAttribute('aria-pressed', String(spot.id === selected?.id));
-    button.onclick = () => {
-      selectSpot(spot);
-      results.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
-    };
-    return button;
-  }));
+    button.setAttribute('aria-pressed', String(spot.id === selectedId));
+    frag.append(button);
+  }
+  results.replaceChildren(frag);
+  lastResultsDisabled = disabled;
+  lastSelectedResultId = selectedId;
 }
 
 function selectSpot(spot) {
@@ -218,7 +424,7 @@ function selectSpot(spot) {
   }
   const center = draft ? [draft.lon, draft.lat] : spot.position;
   map?.easeTo({ center, zoom: Math.max(18.3, map.getZoom()), duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 370 });
-  renderResults();
+  syncResultsState();
   renderMarker();
   renderControls();
 }
@@ -291,16 +497,10 @@ async function loadTrees() {
       return opt;
     }));
     treeDatasetSelect.value = activeDatasetKey;
-    if (mapReady) {
-      const yardFc = {
-        type: 'FeatureCollection',
-        features: (treeData.yards ?? []).map((y) => ({
-          type: 'Feature',
-          properties: { id: y.id },
-          geometry: { type: 'Polygon', coordinates: [y.yard] },
-        })),
-      };
-      map.getSource('editor-yards')?.setData(yardFc);
+    yardsDataApplied = false;
+    if (mapReady && mode === 'trees') {
+      ensureTreeLayers();
+      applyYardsData();
     }
     renderTreeControls();
   } catch {
@@ -308,22 +508,102 @@ async function loadTrees() {
   }
 }
 
+function renderGeneratedGrid() {
+  if (!generatedItems) return;
+  const filtered = generatedCategory === 'all'
+    ? generatedItems
+    : generatedCategory === 'new'
+      ? generatedItems.filter((item) => item.isNew)
+      : generatedCategory === 'old'
+        ? generatedItems.filter((item) => !item.isNew)
+        : generatedItems.filter((item) => item.category === generatedCategory);
+  const useCut = genShowCut.checked;
+  const counts = { all: generatedItems.length, house: 0, tree: 0, car: 0, shop: 0, spot: 0, newCount: 0 };
+  for (const item of generatedItems) {
+    counts[item.category] = (counts[item.category] ?? 0) + 1;
+    if (item.isNew) counts.newCount += 1;
+  }
+  genSummary.textContent = `表示中: ${filtered.length}件（使用中 全${counts.all}件｜新生成 ${counts.newCount} / 未生成 ${counts.all - counts.newCount}｜家 ${counts.house}・木 ${counts.tree}・車 ${counts.car}・店 ${counts.shop}・公園/施設 ${counts.spot}）`;
+  const frag = document.createDocumentFragment();
+  for (const item of filtered) {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'gen-card';
+    card.dataset.id = item.id;
+    const badge = document.createElement('span');
+    badge.className = `gen-badge ${item.isNew ? 'is-new' : 'is-old'}`;
+    badge.textContent = item.isNew ? '新' : '旧';
+    const thumb = document.createElement('div');
+    thumb.className = 'gen-thumb';
+    const img = document.createElement('img');
+    img.src = useCut ? (item.thumbUrl || item.cutUrl) : item.rawUrl;
+    img.alt = item.names[0] || item.id;
+    img.width = 128;
+    img.height = 128;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    thumb.append(img);
+    const name = document.createElement('span');
+    name.className = 'gen-name';
+    name.textContent = item.names.length ? item.names.join(' / ') : item.id;
+    const idEl = document.createElement('span');
+    idEl.className = 'gen-id';
+    idEl.textContent = item.id;
+    card.append(badge, thumb, name, idEl);
+    frag.append(card);
+  }
+  genGrid.replaceChildren(frag);
+}
+
+async function loadGeneratedImages({ force = false } = {}) {
+  if (!generatedItems || force) genSummary.textContent = '生成画像を読み込み中…';
+  try {
+    const res = await fetch('/api/generated-images', { cache: 'no-store' });
+    if (!res.ok) throw new Error('failed');
+    const data = await res.json();
+    const items = data.items ?? [];
+    const nextFingerprint = items.map((it) => `${it.id}:${it.thumbUrl}:${it.rawUrl}:${it.isNew ? 1 : 0}`).join('|');
+    if (!force && generatedItems && nextFingerprint === generatedFingerprint) return;
+    generatedItems = items;
+    generatedById = new Map(items.map((it) => [it.id, it]));
+    generatedFingerprint = nextFingerprint;
+    renderGeneratedGrid();
+  } catch {
+    if (!generatedItems) genSummary.textContent = '生成画像を読み込めませんでした。';
+  }
+}
+
 function setMode(next) {
   mode = next;
+  const isIcons = mode === 'icons';
   const isTrees = mode === 'trees';
-  tabIcons.classList.toggle('is-active', !isTrees);
-  tabIcons.setAttribute('aria-selected', String(!isTrees));
+  const isGenerated = mode === 'generated';
+  tabIcons.classList.toggle('is-active', isIcons);
+  tabIcons.setAttribute('aria-selected', String(isIcons));
   tabTrees.classList.toggle('is-active', isTrees);
   tabTrees.setAttribute('aria-selected', String(isTrees));
-  panelIcons.hidden = isTrees;
+  tabGenerated.classList.toggle('is-active', isGenerated);
+  tabGenerated.setAttribute('aria-selected', String(isGenerated));
+  workspaceEl.hidden = isGenerated;
+  aerialBarEl.hidden = isGenerated;
+  panelGenerated.hidden = !isGenerated;
+  panelIcons.hidden = !isIcons;
   panelTrees.hidden = !isTrees;
-  controlsIcons.hidden = isTrees;
+  controlsIcons.hidden = !isIcons;
   controlsTrees.hidden = !isTrees;
+  if (isGenerated) {
+    void loadGeneratedImages();
+    return;
+  }
+  if (!state && !pending) {
+    void loadState();
+  }
   if (isTrees && !aerialToggle.checked) {
     aerialToggle.checked = true;
-    updateAerialLayer();
+    void updateAerialLayer();
   }
   if (isTrees && !treeData) void loadTrees();
+  if (mapReady) map.resize();
   renderMarker();
   renderControls();
 }
@@ -331,15 +611,19 @@ function setMode(next) {
 function initMap() {
   const [west, south, east, north] = state.bounds;
   const geographicBounds = [[west, south], [east, north]];
-  map = new Map({
+  map = new MapGL({
     container: 'map', style: '/style/ryokuen.json', center: state.center, zoom: 15.75,
-    maxBounds: geographicBounds, renderWorldCopies: false, maxZoom: 21, maxPitch: 0, dragRotate: false,
+    maxBounds: geographicBounds, renderWorldCopies: false, maxZoom: 21, maxPitch: 0,
+    dragRotate: false, pitchWithRotate: false, touchPitch: false,
+    antialias: false, maxTileCacheSize: 20, preserveDrawingBuffer: false,
+    collectResourceTiming: false, fadeDuration: 0,
+    pixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
   });
   map.touchZoomRotate.disableRotation();
-  map.addControl(new NavigationControl({ showCompass: false }), 'top-right');
-  map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left');
+  map.addControl(new NavigationControlGL({ showCompass: false }), 'top-right');
+  map.addControl(new ScaleControlGL({ unit: 'metric' }), 'bottom-left');
   map.on('click', (event) => {
-    if (mode === 'trees' && !treeAddMode) {
+    if (mode === 'trees' && !treeAddMode && map.getLayer('editor-trees-circle')) {
       const hit = map.queryRenderedFeatures(event.point, { layers: ['editor-trees-circle'] });
       if (hit.length > 0) {
         selectedTreeId = hit[0].properties.id;
@@ -351,57 +635,17 @@ function initMap() {
     place(event.lngLat);
   });
   map.on('load', () => {
-    map.addSource('editor-aerial-src', {
-      type: 'raster',
-      tiles: ['https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg'],
-      tileSize: 256,
-      maxzoom: 18,
-      attribution: '国土地理院 全国最新写真',
-    });
-    map.addLayer({
-      id: 'editor-aerial',
-      type: 'raster',
-      source: 'editor-aerial-src',
-      layout: { visibility: 'none' },
-      paint: { 'raster-opacity': 0.65 },
-    });
     map.addLayer({
       id: 'editor-building-footprints', type: 'fill', source: 'openmaptiles', 'source-layer': 'building',
       minzoom: 16, paint: { 'fill-color': '#d2bcac', 'fill-opacity': 0.45, 'fill-outline-color': '#9a7c6b' },
     });
-    map.addSource('editor-yards', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-    map.addLayer({
-      id: 'editor-yards-fill', type: 'fill', source: 'editor-yards',
-      layout: { visibility: 'none' },
-      paint: { 'fill-color': '#ffcf33', 'fill-opacity': 0.28 },
-    });
-    map.addLayer({
-      id: 'editor-yards-line', type: 'line', source: 'editor-yards',
-      layout: { visibility: 'none' },
-      paint: { 'line-color': '#d98a00', 'line-width': 2 },
-    });
-    map.addSource('editor-trees', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-    map.addLayer({
-      id: 'editor-trees-circle', type: 'circle', source: 'editor-trees',
-      layout: { visibility: 'none' },
-      paint: {
-        'circle-radius': ['case', ['==', ['get', 'selected'], 1], 9, 6],
-        'circle-color': ['case', ['==', ['get', 'selected'], 1], '#d93838', '#2c8a47'],
-        'circle-stroke-width': 2,
-        'circle-stroke-color': '#ffffff',
-      },
-    });
     mapReady = true;
-    updateAerialLayer();
-    if (treeData) {
-      map.getSource('editor-yards')?.setData({
-        type: 'FeatureCollection',
-        features: (treeData.yards ?? []).map((y) => ({
-          type: 'Feature',
-          properties: { id: y.id },
-          geometry: { type: 'Polygon', coordinates: [y.yard] },
-        })),
-      });
+    if (aerialToggle.checked) {
+      void updateAerialLayer();
+    }
+    if (mode === 'trees') {
+      ensureTreeLayers();
+      applyYardsData();
     }
     if (!readBackRequired) status('');
     renderControls();
@@ -415,16 +659,33 @@ async function loadState() {
   const selectedId = selected?.id;
   pending = true;
   renderControls();
-  renderResults();
+  syncResultsState();
   try {
-    state = await fetchJSON('/api/editor-state');
+    const [loadedState] = await Promise.all([
+      fetchJSON('/api/editor-state'),
+      ensureMaplibre(),
+    ]);
+    state = loadedState;
+    for (const spot of state.spots) {
+      spot._searchText = searchName(`${spot.name} ${spot.kana ?? ''}`);
+    }
     state.spots.sort((a, b) => (a.kana || a.name).localeCompare(b.kana || b.name, 'ja'));
+    spotsById = new Map(state.spots.map((s) => [s.id, s]));
     if (!map) initMap();
     selected = null;
     draft = null;
-    const spot = state.spots.find(({ id }) => id === selectedId);
-    if (spot) selectSpot(spot);
-    else { marker?.remove(); status(''); }
+    const spot = spotsById.get(selectedId);
+    if (spot) {
+      selected = spot;
+      draft = spot.placement;
+      levels.querySelector(`[value="${draft?.level ?? spot.level}"]`).checked = true;
+      const center = draft ? [draft.lon, draft.lat] : spot.position;
+      map?.easeTo({ center, zoom: Math.max(18.3, map.getZoom()), duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 370 });
+      renderMarker();
+    } else {
+      renderMarker();
+      status('');
+    }
     readBackRequired = false;
     if (selectedId) status(spot ? '公開済みの位置を読み直しました。' : 'このスポットは現在公開されていません。');
   } catch {
@@ -439,8 +700,41 @@ async function loadState() {
 
 tabIcons.addEventListener('click', () => setMode('icons'));
 tabTrees.addEventListener('click', () => setMode('trees'));
-aerialToggle.addEventListener('change', updateAerialLayer);
-aerialOpacity.addEventListener('input', updateAerialLayer);
+tabGenerated.addEventListener('click', () => setMode('generated'));
+document.querySelectorAll('.gen-filter').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    generatedCategory = btn.dataset.cat || 'all';
+    document.querySelectorAll('.gen-filter').forEach((b) => b.classList.toggle('is-active', b === btn));
+    renderGeneratedGrid();
+  });
+});
+genShowCut.addEventListener('change', renderGeneratedGrid);
+genReload.addEventListener('click', () => void loadGeneratedImages({ force: true }));
+genGrid.addEventListener('click', (e) => {
+  const card = e.target.closest('.gen-card');
+  if (!card) return;
+  const item = generatedById.get(card.dataset.id);
+  if (!item) return;
+  const useCut = genShowCut.checked;
+  const displayName = item.names.length ? item.names.join(' / ') : item.id;
+  genLightboxImg.src = useCut ? item.cutUrl : item.rawUrl;
+  genLightboxImg.alt = displayName;
+  genLightboxTitle.textContent = displayName;
+  genLightboxId.textContent = `${item.id} (${item.isNew ? '新生成' : '旧'})`;
+  genLightbox.showModal();
+});
+results.addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-id]');
+  if (!btn || btn.disabled) return;
+  const spot = spotsById.get(btn.dataset.id);
+  if (!spot) return;
+  selectSpot(spot);
+  btn.focus({ preventScroll: true });
+});
+genLightboxClose.addEventListener('click', () => genLightbox.close());
+genLightbox.addEventListener('click', (e) => { if (e.target === genLightbox) genLightbox.close(); });
+aerialToggle.addEventListener('change', () => void updateAerialLayer());
+aerialOpacity.addEventListener('input', () => void updateAerialLayer());
 
 treeDatasetSelect.addEventListener('change', () => {
   activeDatasetKey = treeDatasetSelect.value;
@@ -472,7 +766,7 @@ for (const btn of document.querySelectorAll('.jump-btn')) {
 }
 
 search.addEventListener('input', renderResults);
-placeCenter.addEventListener('click', () => place(map.getCenter()));
+placeCenter.addEventListener('click', () => { if (map) place(map.getCenter()); });
 levels.addEventListener('change', (event) => {
   if (draft) draft = { ...draft, level: Number(event.target.value) };
   renderMarker();
@@ -484,7 +778,7 @@ async function savePlacement(resetToStandard) {
   pending = true;
   status('本番へ反映中…');
   renderControls();
-  renderResults();
+  syncResultsState();
   try {
     const saved = await fetchJSON('/api/placements', {
       method: 'POST', headers: { 'content-type': 'application/json' },
@@ -505,7 +799,7 @@ async function savePlacement(resetToStandard) {
   } finally {
     pending = false;
     renderControls();
-    renderResults();
+    syncResultsState();
     renderMarker();
   }
 }
@@ -517,4 +811,4 @@ reset.addEventListener('click', () => {
   if (!reset.disabled && window.confirm(`本番の「${selected.name}」を標準の配置に戻しますか？`)) void savePlacement(true);
 });
 
-void loadState();
+void loadGeneratedImages();

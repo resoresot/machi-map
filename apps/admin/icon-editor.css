@@ -38,8 +38,8 @@ h1 { font-size: 1.6rem; letter-spacing: .035em; margin: 0; }
 .search label, legend { font-weight: 730; font-size: .88rem; }
 #search, .tree-select { display: block; width: 100%; margin-top: 7px; padding: 9px 10px; min-height: 44px; color: inherit; border-radius: 8px; border: 1px solid #a7b4a5; background: #fff; }
 .hint { color: var(--muted); font-size: .83rem; margin: 7px 0; line-height: 1.5; overflow-wrap: anywhere; }
-.results { display: grid; gap: 3px; overflow: auto; max-height: 58vh; margin-inline: -3px; padding: 3px; }
-.results button { min-height: 44px; border: 0; border-radius: 7px; padding: 8px; background: transparent; text-align: left; color: inherit; overflow-wrap: anywhere; }
+.results { display: grid; gap: 3px; overflow: auto; max-height: 58vh; margin-inline: -3px; padding: 3px; contain: layout style; }
+.results button { min-height: 44px; border: 0; border-radius: 7px; padding: 8px; background: transparent; text-align: left; color: inherit; overflow-wrap: anywhere; content-visibility: auto; contain-intrinsic-size: auto 44px; }
 .results button:hover, .results button[aria-pressed="true"] { background: var(--green-pale); }
 
 .tree-jumps { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
@@ -110,4 +110,36 @@ fieldset:disabled label span { cursor: default; }
 
 @media (max-width: 370px) {
   .controls { grid-template-columns: minmax(0, 1fr); }
+}
+
+.generated-view { border: 1px solid var(--border); border-radius: 14px; background: #fffefa; padding: 14px; }
+.generated-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 14px; margin-bottom: 8px; }
+.generated-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.gen-filter { min-height: 36px; padding: 4px 12px; border-radius: 999px; border: 1px solid #a7b4a5; background: #fff; color: var(--muted); font-size: .84rem; font-weight: 700; }
+.gen-filter.is-active { background: var(--green); border-color: var(--green); color: #fff; }
+.generated-controls { display: flex; align-items: center; gap: 10px; }
+.gen-cut-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: .84rem; font-weight: 700; cursor: pointer; }
+.gen-cut-toggle input { width: 17px; height: 17px; accent-color: var(--green); }
+.gen-reload { min-height: 36px !important; padding: 4px 12px !important; font-size: .84rem !important; }
+.gen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 10px; contain: layout style; }
+.gen-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 8px 8px; border: 1px solid var(--border); border-radius: 12px; background: #ffffff; text-align: center; color: inherit; transition: border-color .15s, transform .1s; content-visibility: auto; contain-intrinsic-size: 140px 210px; contain: layout style paint; }
+.gen-badge { position: absolute; top: 6px; right: 6px; font-size: .66rem; font-weight: 800; padding: 2px 6px; border-radius: 999px; }
+.gen-badge.is-new { background: #e4f0e4; color: #25583c; }
+.gen-badge.is-old { background: #f3ece1; color: #7a5c32; }
+.gen-card:hover { border-color: var(--green); transform: translateY(-1px); }
+.gen-thumb { width: 100%; aspect-ratio: 1 / 1; display: grid; place-items: center; border-radius: 8px; background: #faf8f3; overflow: hidden; padding: 6px; }
+.gen-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.gen-name { font-size: .82rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.gen-id { font-size: .72rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+.gen-lightbox { border: 1px solid var(--border); border-radius: 16px; padding: 0; max-width: min(92vw, 440px); width: 100%; background: #fffefa; color: inherit; box-shadow: 0 12px 36px #12291d38; }
+.gen-lightbox::backdrop { background: #12291d66; }
+.gen-lightbox-body { display: grid; gap: 10px; padding: 16px; justify-items: center; }
+.gen-lightbox-body img { width: 100%; max-width: 340px; aspect-ratio: 1 / 1; object-fit: contain; background: #faf8f3; border-radius: 12px; padding: 10px; }
+.gen-lightbox-meta { text-align: center; display: grid; gap: 2px; }
+.gen-lightbox-meta strong { font-size: 1rem; }
+.gen-lightbox-meta span { font-size: .8rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@media (max-width: 700px) {
+  .generated-view { padding: 10px; }
+  .gen-grid { grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 8px; }
 }

@@ -64,7 +64,7 @@ test.describe('地図トップ', () => {
     await expect.poll(async () => (await mapState(page)).renderedSpots.length).toBeGreaterThanOrEqual(6);
     const s = await mapState(page);
     expect(Math.abs(s.zoom - 16.2)).toBeLessThan(0.25);
-    expect(s.pitch).toBeGreaterThan(40);
+    expect(s.pitch).toBeCloseTo(32, 1);
     expect(s.bearing).toBe(0);
     expect(Math.abs(s.center[0] - STATION[0])).toBeLessThan(0.003);
     expect(Math.abs(s.center[1] - STATION[1])).toBeLessThan(0.003);
@@ -81,21 +81,61 @@ test.describe('地図トップ', () => {
     await shot(page, `T01-initial-${info.project.name}`);
   });
 
-  test('地図は絵だけを表示し、アイコンから詳細を開ける @core', async ({ page }) => {
+  test('地図は絵だけを表示し、押した駅が混在候補の先頭に来る @core', async ({ page }) => {
+    const overlapping = ['ryokuentoshi-station', 'familymart-ryokuentoshi-nishiguchi', 'hearth-brown-ryokuentoshi']
+      .map(id => ({ id, lon: STATION[0], lat: STATION[1], level: 0 }));
+    await page.route('**/api/v1/icon-placements', route => route.fulfill({ json: overlapping }));
     await page.goto('/');
     await waitMapSettled(page);
     await expect(page.locator('.bubble, .spot-tag, .area-label, .close-floor')).toHaveCount(0);
     const station = page.locator('[data-close-spot="ryokuentoshi-station"]');
     await expect(page.locator('[data-map-spot="ryokuentoshi-station"] img')).toBeVisible();
+    await expect.poll(async () => (await mapState(page)).loaded).toBe(true);
     const box = (await station.boundingBox())!;
     await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-    const nearby = page.getByRole('dialog', { name: 'この場所のお店' });
-    if (await nearby.isVisible()) await nearby.getByRole('button', { name: /緑園都市駅 相鉄/ }).click();
+    const nearby = page.getByRole('dialog', { name: 'この場所のスポット', exact: true });
+    await expect(nearby).toBeVisible();
+    const rows = nearby.locator('.spot-row-main');
+    await expect(rows.first().locator('.spot-row-name')).toHaveText('緑園都市駅');
+    await expect(nearby.getByRole('button', { name: /ファミリーマート 緑園都市駅西口店/ })).toBeVisible();
+    await expect(nearby.getByRole('button', { name: /ハースブラウン 相鉄緑園都市駅店/ })).toBeVisible();
+    const candidates = await rows.allTextContents();
+    await rows.first().click();
     await expect(page).toHaveURL(/\/s\/ryokuentoshi-station$/);
     await expect(page.locator('.sheet').getByRole('heading')).toContainText('緑園都市駅');
+    await page.getByRole('button', { name: `← この場所のスポット（${candidates.length}件）に戻る`, exact: true }).click();
+    await expect(rows).toHaveText(candidates);
   });
 
-  test('店の絵と選択先を保ってクリスマスの飾りを切り替える @core', async ({ page }) => {
+  test('地図は絵だけを表示し、手動配置でも初期表示の駅から開ける @core', async ({ page }) => {
+    await page.goto('/');
+    await waitMapSettled(page);
+    await expect.poll(async () => (await mapState(page)).loaded).toBe(true);
+    await expect(page.locator('.bubble, .spot-tag, .area-label, .close-floor')).toHaveCount(0);
+    const bakery = page.locator('[data-map-spot="hearth-brown-ryokuentoshi"]');
+    await expect(bakery).toBeAttached();
+    await expect.poll(() => bakery.evaluate((pin: HTMLElement) => {
+      const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
+      const manual = map.project([139.5219443, 35.4396367]);
+      const original = map.project([139.5216583, 35.4393598]);
+      const x = Number(pin.dataset.layoutX), y = Number(pin.dataset.layoutY);
+      return Math.hypot(x - manual.x, y - manual.y) < Math.hypot(x - original.x, y - original.y);
+    })).toBe(true);
+    const station = page.locator('[data-close-spot="ryokuentoshi-station"]');
+    await expect(station).toBeVisible();
+    const stationImage = page.locator('[data-map-spot="ryokuentoshi-station"] img');
+    await expect(stationImage).toBeVisible();
+    const box = (await station.boundingBox())!;
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    const heading = page.locator('.sheet').getByRole('heading', { name: '緑園都市駅', exact: true });
+    const first = page.getByRole('dialog', { name: 'この場所のスポット', exact: true }).locator('.spot-row-name').first();
+    await expect.poll(async () => {
+      if (new URL(page.url()).pathname === '/s/ryokuentoshi-station' && await heading.isVisible()) return '緑園都市駅';
+      return await first.isVisible() ? await first.textContent() : null;
+    }).toBe('緑園都市駅');
+  });
+
+  test('店舗の地図と詳細で冬の絵に切り替え、通常の絵に戻せる @core', async ({ page }) => {
     await page.goto('/?season=normal');
     await waitMapSettled(page);
     const pin = page.locator('[data-map-spot="lawson-izumi-ryokuen-4"]');
@@ -105,15 +145,21 @@ test.describe('地図トップ', () => {
     await expect(page.locator('.close-spot-pad')).toHaveCount(0);
     await expect(page.locator('[data-close-spot="hac-drug-sotetsu-life"],[data-close-spot="sotetsu-rosen-ryokuentoshi"],[data-close-spot="ryokuentoshi-ekimae-post-office"]')).toHaveCount(0);
     await page.getByRole('button', { name: 'クリスマスモードにする' }).click();
-    await expect(pin.locator('img')).toHaveAttribute('src', /lawson\.books\.v2\.christmas\.256/);
-    await expect(hygge).toHaveAttribute('src', /hygge\.soup-curry\.v1\.christmas\.256/);
+    const lawson = /\/(?:shop\.convenience\.lawson\.books\.v2|lawson-izumi-ryokuen-4)\.christmas(?:@|%40)256(?:-[\w-]+)?\.webp(?:\?.*)?$/;
+    await expect(pin.locator('img')).toHaveAttribute('src', lawson);
+    await expect(hygge).toHaveAttribute('src', /\/(?:shop\.hygge\.soup-curry\.v1|cafe-curry-hygge)\.christmas(?:@|%40)256(?:-[\w-]+)?\.webp(?:\?.*)?$/);
+    await expect.poll(() => hygge.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(256);
     await expect(page.locator('.shop-xmas-hat')).toHaveCount(0);
-    await expect(page.locator('[data-map-spot="kfc-ryokuentoshi"] img')).toHaveAttribute('src', /kfc\.chicken\.v2\.christmas\.256/);
+    await expect(page.locator('[data-map-spot="kfc-ryokuentoshi"] img')).toHaveAttribute('src', /\/(?:shop\.kfc\.chicken\.v2|kfc-ryokuentoshi)\.christmas(?:@|%40)256(?:-[\w-]+)?\.webp(?:\?.*)?$/);
     await page.goto('/s/lawson-izumi-ryokuen-4');
-    await expect(page.locator('.media-art img')).toHaveAttribute('src', /lawson\.books\.v2\.christmas\.512/);
+    await expect(page.locator('.media-art img')).toHaveAttribute('src', /\/(?:shop\.convenience\.lawson\.books\.v2|lawson-izumi-ryokuen-4)\.christmas(?:-[\w-]+)?\.webp(?:\?.*)?$/);
+    await expect.poll(() => page.locator('.media-art img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(256);
     await expect(page.locator('.sheet').getByRole('heading')).toContainText('泉緑園四丁目店');
     await page.goto('/');
-    await page.getByRole('button', { name: '通常モードにもどす' }).click();
+    await page.getByRole('button', { name: '通常モードに戻す', exact: true }).click();
+    await expect(hygge).toHaveAttribute('src', /hygge\.soup-curry\.v1\.256/);
+    await expect.poll(() => hygge.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(256);
+    await expect(pin.locator('img')).toHaveAttribute('src', /lawson\.books\.v2\.256/);
     await page.goto('/s/lawson-izumi-ryokuen-4');
     await expect(page.locator('.media-art img')).toHaveAttribute('src', /lawson\.books\.v2\.512/);
   });
@@ -126,8 +172,8 @@ test.describe('地図トップ', () => {
     expect((await mapState(page)).zoom).toBeGreaterThan(16.7);
     await page.getByRole('button', { name: '真上から見る' }).click();
     await expect.poll(async () => (await mapState(page)).pitch).toBe(0);
-    await page.getByRole('button', { name: '立体表示にもどす' }).click();
-    await expect.poll(async () => (await mapState(page)).pitch).toBeGreaterThan(40);
+    await page.getByRole('button', { name: '立体表示に戻す' }).click();
+    await expect.poll(async () => (await mapState(page)).pitch).toBeCloseTo(32, 1);
   });
 
   test('T06 カテゴリ: 絞り込み中が明確・駅は残る・解除できる @core', async ({ page }) => {

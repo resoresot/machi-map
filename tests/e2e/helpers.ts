@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test';
+import { expect, type Locator, type Page } from '@playwright/test';
 export type MapState = { center: [number, number]; zoom: number; pitch: number; bearing: number; loaded: boolean; renderedSpots: string[]; };
 export async function mapState(page: Page): Promise<MapState> {
   return page.evaluate(() => {
@@ -30,3 +30,44 @@ export async function noGeoPrompt(page: Page) {
   });
 }
 export { expect };
+
+export async function expectInsideViewport(image: Locator) {
+  await expect(image).toBeVisible();
+  await expect.poll(() => image.evaluate((element) => {
+    const box = element.getBoundingClientRect();
+    const epsilon = 0.01; // Fractional CSS coordinates can land just beyond the viewport boundary.
+    return box.width > 0 && box.height > 0 && box.left >= -epsilon && box.top >= -epsilon &&
+      box.right <= window.innerWidth + epsilon && box.bottom <= window.innerHeight + epsilon;
+  })).toBe(true);
+}
+
+export async function visibleImageBounds(image: Locator) {
+  await expectInsideViewport(image);
+  return image.evaluate(async (img: HTMLImageElement) => {
+    await img.decode();
+    const canvas = document.createElement('canvas');
+    const width = canvas.width = img.naturalWidth;
+    const height = canvas.height = img.naturalHeight;
+    const context = canvas.getContext('2d')!;
+    context.drawImage(img, 0, 0);
+    const { data } = context.getImageData(0, 0, width, height);
+    let left = width, right = 0, top = height, bottom = 0;
+    for (let y = 0; y < height; y++) {
+      for (let x = 0; x < width; x++) {
+        if (!data[(y * width + x) * 4 + 3]) continue;
+        left = Math.min(left, x);
+        right = Math.max(right, x + 1);
+        top = Math.min(top, y);
+        bottom = Math.max(bottom, y + 1);
+      }
+    }
+    if (right <= left || bottom <= top) throw new Error('絵の可視範囲を測れません');
+    const box = img.getBoundingClientRect();
+    return {
+      x: box.x + left / width * box.width,
+      y: box.y + top / height * box.height,
+      w: (right - left) / width * box.width,
+      h: (bottom - top) / height * box.height,
+    };
+  });
+}

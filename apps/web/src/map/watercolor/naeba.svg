@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="540" viewBox="0 0 300 180" stroke="#795443" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>緑園なえば保育園　本園</title>
+  <defs>
+    <linearGradient id="tile" x2=".18" y2="1">
+      <stop stop-color="#f6b29c"/><stop offset=".42" stop-color="#ffceae"/><stop offset=".82" stop-color="#e99881"/><stop offset="1" stop-color="#ffc7a1"/>
+    </linearGradient>
+    <pattern id="scales" width="11" height="7" patternUnits="userSpaceOnUse" patternTransform="matrix(1 -.07 .65 1 0 0)">
+      <path d="M0 1Q3 5 6 1Q9 -1 11 1M6 1V7" fill="none" stroke="#b65342" stroke-width="1" opacity=".42"/>
+      <path d="M1 2Q3 5 5 2" fill="none" stroke="#fff5d9" opacity=".8"/>
+    </pattern>
+    <linearGradient id="plaster" x2=".06" y2="1">
+      <stop stop-color="#cb9376"/><stop offset=".24" stop-color="#fff0cf"/><stop offset=".65" stop-color="#ffdeb1"/><stop offset="1" stop-color="#fff6d7"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#4f6374"/><stop offset=".52" stop-color="#81b7c5"/><stop offset="1" stop-color="#d4f1ed"/>
+    </linearGradient>
+    <g id="bay">
+      <path d="M0 0H39V26H0Z" fill="url(#glass)"/>
+      <path d="M3 19L12 10M22 20l9 -9" stroke="#fff" opacity=".6"/>
+      <path d="M13 0V26M26 0V26M0 6H39" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="cross" fill="none">
+      <path d="M0 0H25V15H0ZM0 0L25 15M0 15L25 0" stroke-width="4"/>
+      <path d="M0 0H25V15H0ZM0 0L25 15M0 15L25 0" stroke="#e29746" stroke-width="2.2"/>
+      <path d="M0 -1H25" stroke="#ffda81" stroke-width="1.4"/>
+    </g>
+    <g id="elm">
+      <path d="M-2 0L-1 -32H2L3 0Z" fill="#af7943"/>
+      <path d="M-4 -11Q-19 -8 -14 -22Q-21 -30 -11 -36Q-12 -47 -5 -47Q1 -60 8 -45Q16 -44 13 -34Q21 -27 14 -20Q16 -8 4 -12Z" fill="#76a552" stroke="#54633d"/>
+      <path d="M-12 -23Q-18 -29 -9 -34Q-11 -45 -4 -44Q0 -56 6 -44Q14 -42 9 -35Q5 -30 1 -32Q-1 -21 -12 -23" fill="#b4ce61" stroke="none"/>
+      <path d="M-9 -34l3 -3M-2 -42l3 -3M3 -24l3 -3" stroke="#fff6ab" stroke-width="3"/>
+    </g>
+    <filter id="wash" color-interpolation-filters="sRGB">
+      <feTurbulence baseFrequency=".23" numOctaves="3" seed="9" result="paper"/>
+      <feDisplacementMap in="SourceGraphic" in2="paper" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="ink"/>
+      <feComposite in="paper" in2="ink" operator="in"/>
+      <feBlend in2="ink" mode="soft-light"/>
+    </filter>
+  </defs>
+  <g filter="url(#wash)">
+    <path fill="#b8bd71" stroke="none" opacity=".58" d="M9 129Q56 108 136 121L266 108Q318 131 262 146L88 170Q16 161 9 129"/>
+    <!-- 奥の切妻棟と階段下のアーチ -->
+    <path fill="#ffebce" d="M171 47L224 16L273 40V129H171Z"/>
+    <path fill="#df957d" d="M155 46L195 16L225 13L183 46Z"/>
+    <path d="M181 43L225 13L277 40" fill="none" stroke-width="6"/>
+    <path d="M181 42L225 12L277 39" fill="none" stroke="#ffbaa0" stroke-width="3.5"/>
+    <path fill="#554e53" d="M214 36q3 -8 6 0v7h-6ZM229 36q3 -8 6 0v7h-6Z"/>
+    <circle cx="260" cy="49" r="6" fill="#fff9d8"/><path d="M260 45v4l3 1" fill="none" stroke-width="1.4"/>
+    <use xlink:href="#bay" x="209" y="55"/>
+    <path d="M206 84L251 80L290 111V131H207Z" fill="#ce9774"/>
+    <path d="M204 80L251 77L291 107V131H281Q280 103 258 110Q247 112 245 131H235V94L204 96Z" fill="url(#plaster)"/>
+    <use xlink:href="#cross" transform="translate(226 61) skewY(-4)"/>
+    <use xlink:href="#cross" transform="translate(251 60) skewY(37) scale(.77 1)"/>
+    <use xlink:href="#cross" transform="translate(270 75) skewY(37) scale(.77 1)"/>
+    <!-- 日陰になる妻側 -->
+    <path d="M22 50L65 63V154L22 129Z" fill="#e0b48e"/>
+    <path d="M30 68l7 3v18l-7 -3Zm17 7l8 3v18l-8 -3ZM30 104l7 3v19l-7 -4Zm17 8l8 4v19l-8 -4Z" fill="url(#glass)"/>
+    <g transform="translate(62 60) skewY(-4)">
+      <path d="M0 0H151V94H0Z" fill="url(#plaster)"/>
+      <use xlink:href="#bay" x="9" y="11"/><use xlink:href="#bay" x="56" y="11"/><use xlink:href="#bay" x="103" y="11"/>
+      <use xlink:href="#bay" x="9" y="64"/><use xlink:href="#bay" x="56" y="64"/><use xlink:href="#bay" x="103" y="64"/>
+      <path d="M-5 48H164L156 59H0Z" fill="#c48560"/>
+      <path d="M-5 43H164V53H-5Z" fill="#fff0d0"/>
+      <g transform="translate(-5 27)">
+        <use xlink:href="#cross"/><use xlink:href="#cross" x="25"/><use xlink:href="#cross" x="50"/><use xlink:href="#cross" x="75"/><use xlink:href="#cross" x="100"/><use xlink:href="#cross" x="125"/>
+        <path d="M0 16H165" stroke="#b56628" stroke-width="4"/>
+      </g>
+      <path d="M-6 2H160V10H-6Z" fill="#fff1d5"/>
+    </g>
+    <path d="M14 50L45 27L184 21L218 50L61 63Z" fill="#d88f78"/>
+    <path d="M45 27L189 19L219 50L61 63Z" fill="url(#tile)"/>
+    <path d="M45 27L189 19L219 50L61 63Z" fill="url(#scales)" stroke-width="1.6"/>
+    <path d="M48 28L188 20M61 60L214 48" stroke="#ffeed5" stroke-width="2.6"/>
+    <use xlink:href="#elm" transform="translate(19 139) scale(.92 1.23)"/>
+    <use xlink:href="#elm" transform="translate(63 157) scale(.88)"/>
+    <use xlink:href="#elm" transform="translate(111 158) scale(1.1 1.25)"/>
+    <use xlink:href="#elm" transform="translate(224 147) scale(1 1.28)"/>
+    <use xlink:href="#elm" transform="translate(279 138) scale(.8)"/>
+    <g transform="translate(144 139) skewY(-5)">
+      <path fill="#cb8244" d="M0 0H48V24H0Z"/>
+      <path d="M5 3V20M12 3V20M19 3V20M28 3V20M35 3V20M42 3V20" stroke="#ffce81" stroke-width="3"/>
+      <path fill="#b67640" d="M-5 -6H2V26H-5ZM46 -6H53V26H46Z"/>
+    </g>
+  </g>
+</svg>

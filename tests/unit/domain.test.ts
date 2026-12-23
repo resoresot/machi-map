@@ -255,13 +255,16 @@ describe('bubble layout', () => {
     expect(spriteCssPx(14)).toBeLessThan(spriteCssPx(15.6));
   });
 
-  it('keeps the painted width and height of a shop constant at street zooms', () => {
+  it('scales the painted width and height of a shop with zoom up to a comfortable cap', () => {
     const shop = { id: 'torisho-ryokuentoshi', assetId: 'shop.food.yakitori.v1', category: 'food', x: 0, y: 0 };
-    const overview = spriteBounds(shop, spriteCssPx(14.5));
-    expect(overview.w).toBeGreaterThan(0);
-    for (const zoom of [17.4, 18, 19, 20]) {
-      expect(spriteBounds(shop, spriteCssPx(zoom))).toEqual(overview);
-    }
+    const at155 = spriteBounds(shop, spriteCssPx(15.5));
+    const at165 = spriteBounds(shop, spriteCssPx(16.5));
+    const at18 = spriteBounds(shop, spriteCssPx(18));
+    const at19 = spriteBounds(shop, spriteCssPx(19));
+    expect(at155.w).toBeGreaterThan(0);
+    expect(at165.w / at155.w).toBeCloseTo(2, 5);
+    expect(at18.w).toBeGreaterThan(at165.w);
+    expect(at19.w).toEqual(at18.w);
   });
 
   it('doubles the park’s CSS size per zoom level below its full-size stop', () => {

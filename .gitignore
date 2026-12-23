@@ -16,3 +16,5 @@ docs/verification/
 docs/review/
 docs/decisions/
 .venv-tools/
+
+assets/source/aerial/

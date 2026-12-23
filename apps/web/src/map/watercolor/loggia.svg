@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="340" height="429" viewBox="0 0 340 429">
+  <defs>
+    <linearGradient id="wall" x2=".45" y2="1">
+      <stop stop-color="#fff9e9"/><stop offset=".58" stop-color="#f9edda"/><stop offset="1" stop-color="#fffaed"/>
+    </linearGradient>
+    <linearGradient id="roof" x2=".7" y2="1">
+      <stop stop-color="#faf7f0"/><stop offset=".51" stop-color="#e2dbe1"/><stop offset="1" stop-color="#fbf6ed"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2=".9" y2=".5">
+      <stop stop-color="#c9bec9"/><stop offset="1" stop-color="#e6ddcc"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#82b7d6"/><stop offset=".55" stop-color="#a8d9f3"/><stop offset="1" stop-color="#d0edfd"/>
+    </linearGradient>
+    <filter id="paper" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".045 .09" numOctaves="3" seed="12" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="2.7" xChannelSelector="R" yChannelSelector="G" result="ink"/>
+      <feColorMatrix in="grain" values="0.5 0 0 0 0.45  0.5 0 0 0 0.43  0.5 0 0 0 0.42  0 0 0 0 0.085"/>
+      <feComposite in2="ink" operator="atop"/>
+    </filter>
+    <g id="pane" stroke-width="2.35">
+      <path fill="url(#glass)" d="M0 1Q26 .2 54 0L53 31Q28 30 1 32Z"/>
+      <path fill="none" stroke="#fff" opacity=".8" stroke-width="4" d="M7 15l13-9m3 3 3-2"/>
+    </g>
+    <g id="wash" fill="none" stroke="#fff" opacity=".52">
+      <path stroke-width="7" d="M1 31L37 5M17 29L56 1M43 19l23-17"/>
+      <path stroke-width="3.5" d="M3 18l13-10m43 3 6-4"/>
+    </g>
+  </defs>
+  <g filter="url(#paper)" fill="url(#wall)" stroke="#392b22" stroke-width="3.2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- The west wing stops at the recessed glass spine. -->
+    <path fill="url(#shadow)" d="M134 160l28-72 6 148-27 39Z"/>
+    <path d="M3 169L135 155 141 275Q73 280 8 289Z"/>
+    <path fill="url(#roof)" d="M3 169L27 83 152 70 135 155Z"/>
+    <use xlink:href="#wash" transform="translate(30 111) scale(.74)"/>
+    <g transform="matrix(1 -.11 0 1 13 187)">
+      <use xlink:href="#pane"/><use xlink:href="#pane" x="64"/>
+      <use xlink:href="#pane" x="2" y="54"/><use xlink:href="#pane" x="65" y="54"/>
+    </g>
+
+    <!-- Stepped spine with a blue roof and glazing on the courtyard side. -->
+    <path fill="url(#shadow)" d="M143 63L160 25 200 135 192 278 154 242Z"/>
+    <path fill="url(#glass)" d="M146 70L187 142 188 256 155 229Z"/>
+    <path fill="none" stroke="#607d8b" stroke-width="2" d="M149 109l38 60m-34-19 34 50m-32-11 33 42m-23-128 4 138"/>
+    <path d="M187 134L248 126 258 268 190 280Z"/>
+    <path fill="url(#roof)" d="M187 134L155 45 224 37 248 126Z"/>
+    <path fill="url(#glass)" d="M182 107L161 41 218 34 240 100Z"/>
+    <path fill="none" stroke="#557789" stroke-width="2.5" d="M167 55l57-7m-52 22 57-7m-52 22 57-7m-53 21 57-7"/>
+    <path fill="none" stroke="#fff" stroke-width="3.5" opacity=".8" d="M177 60l12-4m-5 21 12-4m18 14 12-4"/>
+    <path fill="url(#roof)" d="M161 41L155 15 214 3 218 34Z"/>
+    <path fill="url(#roof)" d="M225 67L268 61 283 101 239 109Z"/>
+    <path d="M239 109L283 101 287 132 248 139Z"/>
+    <use xlink:href="#pane" transform="matrix(.85 -.1 0 .93 194 146)"/>
+    <use xlink:href="#pane" transform="matrix(.85 -.1 0 .93 197 202)"/>
+
+    <!-- The east wing turns west across the foreground, leaving the open L. -->
+    <path fill="url(#shadow)" d="M96 329L119 378 124 426 96 374Z"/>
+    <path fill="url(#roof)" d="M96 329L241 282 215 151 284 130 338 284Q233 333 119 378Z"/>
+    <use xlink:href="#wash" transform="translate(255 152) rotate(58) scale(.72)"/>
+    <use xlink:href="#wash" transform="translate(120 351) rotate(-18) scale(.78)"/>
+    <path d="M119 378Q233 333 338 284L334 332Q230 380 124 426Z"/>
+    <g transform="matrix(1 -.423 0 1 134 384)">
+      <use xlink:href="#pane"/><use xlink:href="#pane" x="66"/><use xlink:href="#pane" x="132"/>
+    </g>
+  </g>
+</svg>

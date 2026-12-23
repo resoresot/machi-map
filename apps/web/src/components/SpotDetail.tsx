@@ -30,10 +30,10 @@ export function useFavorite(id: string | null) {
   return useSyncExternalStore(favorites.subscribe, () => (id ? favorites.has(id) : false));
 }
 
-export function SpotDetail({ spot, release, season = 'normal', onShare, onToast, onNavigate, isPeek, onExpand, placeListCount, placeListKind, onPlaceListBack, returnFeature, onReturnToFeature }: {
+export function SpotDetail({ spot, release, season = 'normal', onShare, onToast, onNavigate, isPeek, onExpand, nearbyTitle, placeListCount, placeListKind, onPlaceListBack, returnFeature, onReturnToFeature }: {
   spot: PublicSpot; release: Release; season?: SeasonMode; onShare: (s: PublicSpot) => void; onToast: (m: string) => void; onNavigate: (to: string) => void;
   isPeek?: boolean; onExpand?: () => void;
-  placeListCount?: number; placeListKind?: 'nearby' | 'course'; onPlaceListBack?: () => void;
+  nearbyTitle?: string; placeListCount?: number; placeListKind?: 'nearby' | 'course'; onPlaceListBack?: () => void;
   returnFeature?: { id: string; title: string } | null; onReturnToFeature?: () => void;
 }) {
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -74,7 +74,7 @@ export function SpotDetail({ spot, release, season = 'normal', onShare, onToast,
     <article className={`detail${isPeek ? ' is-peek' : ''}${spot.category === 'park' ? ' is-park' : ''}`} style={{ ['--stripe' as string]: theme.stripe, ['--soft' as string]: theme.soft, ['--cat' as string]: theme.ink }} aria-labelledby="detail-title">
       {placeListCount && onPlaceListBack ? (
         <button type="button" className="detail-place-back text-link" onClick={onPlaceListBack}>
-          ← {placeListKind === 'course' ? '一覧に戻る' : `この場所のお店（${placeListCount}件）に戻る`}
+          ← {placeListKind === 'course' ? '一覧に戻る' : `${nearbyTitle}（${placeListCount}件）に戻る`}
         </button>
       ) : returnFeature && onReturnToFeature && (
         <button type="button" className="detail-place-back text-link" onClick={onReturnToFeature}>

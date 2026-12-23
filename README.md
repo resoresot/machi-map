@@ -72,6 +72,8 @@ npm run dev:worker       # build → ローカルD1にmigration → wrangler dev
 
 ## 素材(イラスト)
 
+背景の戸建て17種と集合住宅6種は、クリスマスモードで庭木や建物の飾りまで描き込んだ水彩画に切り替わります。[原画の対応表と冬版の書き出し手順](assets/source/ryokuen-watercolor/README.md)を参照してください。
+
 - 生成: 任意の画像生成AIに `assets/source/style_block*.txt` と基準絵 `assets/source/refs/base_cake.png` を渡して1枚ずつ作ります（生成画像は `assets/source/gen/<asset-id>/` に配置）。
 - 仕上げ: `npm run build:assets`
   - マゼンタの背景を抜き、512px のキャンバスの底辺中央に置いて、影を付けます。

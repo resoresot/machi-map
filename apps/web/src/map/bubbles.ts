@@ -27,12 +27,12 @@ export function mapSpotName(id: string, name: string): string {
 /**
  * Picture size for parks, from verified area. 1 matches a neighborhood playground.
  * Sources: パマトコ notes on the spot files, and 横浜市「こども自然公園」464,118㎡.
- * Banana is a playground inside サン・ステージ, smaller than a city park.
+ * Open play equipment needs more room than a solid illustration at the same zoom.
  */
 export const PARK_ICON_SCALE: Record<string, number> = {
-  'banana-koen': 0.92,
-  'sunstage-west-train-playground': 0.78,
-  'sunstage-east-swing': 0.78,
+  'banana-koen': 1.15,
+  'sunstage-west-train-playground': 1.15,
+  'sunstage-east-swing': 1.18,
   'ryokuen-sugodai-koen': 1.05,
   'ryokuen-shinmeidani-koen': 1.08,
   'ryokuen-higashi-koen': 1.22,
@@ -50,7 +50,7 @@ const ASSET_SCALE: Record<string, number> = {
 
 export function iconScale(id: string, category: string, assetId?: string, zoom?: number): number {
   const baseId = assetId && (winterArt.get(assetId)?.base ?? assetId.replace(/\.christmas$/, ''));
-  const correction = assetId && baseId && winterArt.has(assetId) ? winterScale(baseId, assetId) : 1;
+  const correction = assetId && baseId && assetId !== baseId ? winterScale(baseId, assetId) : 1;
   if (category !== 'park') return correction;
   const scale = correction * ((baseId && ASSET_SCALE[baseId]) || PARK_ICON_SCALE[id] || 1);
   if (zoom === undefined || baseId !== WIDE_KODOMO_ASSET) return scale;
@@ -63,61 +63,61 @@ type IconBounds = readonly [width: number, height: number, left: number, top: nu
 // Before the new art is built, its full canvas reserves space conservatively.
 // scripts/measure_icons.py --write replaces these bounds from the built masters.
 export const ICON_BOUNDS: Readonly<Record<string, IconBounds>> = {
-  'scenic.inaridani-tree-lined-street.v1': [512, 512, 36, 64, 476, 512],
+  'scenic.inaridani-tree-lined-street.v1': [512, 512, 36, 124, 476, 512],
   'scenic.ryokuen-higashitaya-koen.v1': [512, 512, 36, 171, 476, 512],
-  'scenic.shiki-north-entrance.v1': [512, 512, 36, 61, 476, 512],
-  'scenic.shiki-train-plaza.v1': [512, 512, 36, 36, 476, 512],
+  'scenic.shiki-north-entrance.v1': [512, 512, 36, 131, 476, 512],
+  'scenic.shiki-train-plaza.v1': [512, 512, 36, 107, 476, 512],
   'shop.kfc.chicken.v1': [512, 512, 36, 89, 476, 502],
-  'shop.north-plain.soft-coffee.v1': [512, 512, 87, 27, 436, 512],
+  'shop.north-plain.soft-coffee.v1': [512, 512, 46, 27, 466, 512],
   'shop.verdure.chocolate.v1': [512, 512, 73, 27, 442, 512],
-  'shop.hearth.cafe.v1': [512, 512, 36, 137, 478, 512],
-  'shop.kongari.bread-coffee.v1': [512, 512, 36, 61, 476, 512],
+  'shop.hearth.cafe.v1': [512, 512, 36, 164, 476, 512],
+  'shop.kongari.bread-coffee.v1': [512, 512, 35, 149, 476, 512],
   'shop.duvert.roof-bread.v1': [512, 512, 36, 46, 489, 512],
   'shop.anella.dog-coffee.v1': [512, 512, 29, 29, 489, 512],
-  'shop.duvert.roof-bread.v2': [512, 512, 36, 87, 489, 512],
-  'shop.verdure.facade-cake.v1': [512, 512, 30, 124, 489, 512],
-  'shop.convenience.lawson.books.v2': [512, 512, 36, 106, 489, 512],
-  'shop.kfc.chicken.v2': [512, 512, 36, 102, 476, 512],
+  'shop.duvert.roof-bread.v2': [512, 512, 36, 59, 488, 512],
+  'shop.verdure.facade-cake.v1': [512, 512, 29, 112, 489, 512],
+  'shop.convenience.lawson.books.v2': [512, 512, 30, 206, 476, 512],
+  'shop.kfc.chicken.v2': [512, 512, 74, 27, 437, 512],
   'shop.convenience.lawson.books.v1': [512, 512, 36, 140, 488, 510],
-  'shop.convenience.lawson.v2': [512, 512, 36, 59, 476, 512],
-  'shop.convenience.family.v2': [512, 512, 38, 27, 466, 512],
-  'shop.convenience.seven.v2': [512, 512, 36, 123, 476, 512],
+  'shop.convenience.lawson.v2': [512, 512, 36, 148, 478, 512],
+  'shop.convenience.family.v2': [512, 512, 63, 27, 443, 512],
+  'shop.convenience.seven.v2': [512, 512, 36, 149, 476, 512],
   'shop.convenience.seven.v1': [512, 512, 30, 84, 489, 512],
   'shop.convenience.family.v1': [512, 512, 36, 48, 476, 512],
   'shop.convenience.lawson.v1': [512, 512, 48, 27, 475, 512],
-  'shop.restaurant-r.v1': [512, 512, 63, 27, 449, 512],
-  'shop.duemani.v1': [512, 512, 36, 57, 476, 512],
-  'landmark.station.train.v1': [512, 512, 28, 39, 476, 512],
+  'shop.restaurant-r.v1': [512, 512, 34, 93, 483, 512],
+  'shop.duemani.v1': [512, 512, 32, 40, 476, 512],
+  'landmark.station.train.v1': [512, 512, 29, 126, 476, 511],
   'landmark.station.v1': [512, 512, 31, 117, 480, 512],
   'landmark.station.xmas.v1': [512, 512, 32, 105, 480, 512],
   'park.banana.curve.v1': [640, 480, 19, 24, 624, 480],
-  'park.banana.v1': [512, 512, 30, 163, 488, 512],
-  'park.dome.v1': [512, 512, 36, 218, 476, 512],
-  'park.ground.v1': [512, 512, 36, 78, 476, 512],
-  'park.hebi.v1': [616, 512, 13, 164, 609, 512],
+  'park.banana.v1': [512, 512, 28, 155, 487, 512],
+  'park.dome.v1': [512, 512, 36, 231, 476, 512],
+  'park.ground.v1': [512, 512, 36, 120, 476, 512],
+  'park.hebi.v1': [616, 512, 11, 130, 597, 512],
   'park.higashitaya.v1': [420, 660, 7, 163, 418, 660],
-  'park.higashitaya.v2': [512, 512, 15, 59, 501, 512],
+  'park.higashitaya.v2': [512, 512, 15, 58, 501, 512],
   'park.inaridani.v1': [680, 512, 16, 146, 665, 512],
-  'park.inaridani.v2': [720, 512, 21, 123, 708, 512],
-  'park.kitanoiri.v1': [430, 680, 9, 189, 427, 680],
+  'park.inaridani.v2': [720, 512, 21, 127, 708, 512],
+  'park.kitanoiri.v1': [430, 680, 10, 189, 426, 680],
   'park.kodomo.scene.v1': [870, 590, 23, 214, 844, 590],
   'park.kodomo.toride.v1': [820, 615, 23, 35, 801, 615],
-  'park.kodomo.wide.v1': [1200, 800, 19, 50, 1179, 800],
+  'park.kodomo.wide.v1': [1200, 800, 14, 50, 1182, 800],
   'park.play.v1': [512, 512, 30, 60, 484, 512],
   'park.play.xmas.v1': [512, 512, 29, 55, 484, 512],
-  'park.sugodai.tall.v1': [400, 692, 12, 292, 388, 692],
-  'park.tenjin.forest.v1': [620, 530, 18, 128, 605, 530],
+  'park.sugodai.tall.v1': [400, 692, 12, 196, 388, 692],
+  'park.tenjin.forest.v1': [620, 530, 18, 57, 601, 530],
   'public.facility.v3': [512, 512, 29, 27, 476, 512],
-  'public.facility.v4': [512, 512, 36, 110, 478, 512],
+  'public.facility.v4': [512, 512, 31, 41, 488, 512],
   'public.post.v3': [512, 512, 33, 27, 471, 512],
   'public.post.v4': [512, 512, 75, 27, 442, 512],
   'shop.bakery.v3': [512, 512, 48, 27, 468, 512],
-  'shop.bakery.v4': [512, 512, 36, 119, 489, 512],
+  'shop.bakery.v4': [512, 512, 29, 206, 488, 512],
   'shop.bakery.xmas.v1': [512, 512, 43, 27, 473, 512],
   'shop.bakery.xmas.v2': [512, 512, 29, 164, 476, 512],
-  'shop.beans.v1': [512, 512, 44, 46, 466, 512],
+  'shop.beans.v1': [512, 512, 42, 118, 466, 512],
   'shop.cafe.v3': [512, 512, 48, 27, 469, 512],
-  'shop.cafe.v4': [512, 512, 36, 119, 476, 512],
+  'shop.cafe.v4': [512, 512, 60, 27, 452, 512],
   'shop.cafe.xmas.v1': [512, 512, 55, 27, 462, 512],
   'shop.cafe.xmas.v2': [512, 512, 36, 67, 476, 512],
   'shop.cake.v3': [512, 512, 49, 27, 467, 512],
@@ -127,100 +127,100 @@ export const ICON_BOUNDS: Readonly<Record<string, IconBounds>> = {
   'shop.convenience.v3': [512, 512, 42, 27, 475, 512],
   'shop.convenience.v4': [512, 512, 35, 27, 478, 512],
   'shop.florist.v1': [512, 512, 30, 88, 476, 512],
-  'shop.florist.v2': [512, 512, 42, 27, 462, 512],
+  'shop.florist.v2': [512, 512, 37, 27, 474, 511],
   'shop.food.men.v3': [512, 512, 52, 27, 465, 512],
-  'shop.food.men.v4': [512, 512, 36, 87, 476, 512],
-  'shop.food.soba.v1': [512, 512, 36, 104, 485, 512],
-  'shop.food.bento.v1': [512, 512, 36, 100, 476, 512],
-  'shop.food.teishoku.v1': [512, 512, 29, 114, 476, 512],
-  'public.pikkoro.v1': [512, 512, 36, 122, 476, 512],
+  'shop.food.men.v4': [512, 512, 70, 27, 451, 512],
+  'shop.food.soba.v1': [512, 512, 36, 106, 476, 512],
+  'shop.food.bento.v1': [512, 512, 36, 139, 476, 512],
+  'shop.food.teishoku.v1': [512, 512, 32, 153, 476, 512],
+  'public.pikkoro.v1': [512, 512, 36, 160, 476, 512],
   'shop.food.wa.v3': [512, 512, 45, 27, 472, 512],
   'shop.food.wa.v4': [512, 512, 36, 129, 476, 512],
   'shop.food.yo.v3': [512, 512, 40, 27, 477, 512],
-  'shop.food.yo.v4': [512, 512, 36, 211, 476, 512],
+  'shop.food.yo.v4': [512, 512, 36, 135, 476, 512],
   'shop.grocery.v3': [512, 512, 29, 39, 476, 512],
-  'shop.grocery.v4': [512, 512, 36, 97, 476, 512],
+  'shop.grocery.v4': [512, 512, 36, 53, 476, 512],
   'shop.pharmacy.v3': [512, 512, 40, 27, 476, 512],
-  'shop.pharmacy.v4': [512, 512, 52, 27, 466, 512],
+  'shop.pharmacy.v4': [512, 512, 36, 70, 488, 512],
   'shop.snack.v3': [512, 512, 29, 35, 476, 512],
-  'shop.snack.v4': [512, 512, 36, 189, 476, 512],
+  'shop.snack.v4': [512, 512, 36, 199, 476, 512],
   'shop.wagashi.v1': [512, 512, 35, 27, 482, 512],
-  'shop.wagashi.v2': [512, 512, 36, 127, 476, 512],
+  'shop.wagashi.v2': [512, 512, 36, 162, 476, 512],
   'shop.zakka.v3': [512, 512, 37, 27, 477, 512],
   'shop.zakka.v4': [512, 512, 36, 51, 476, 512],
-  'walk.path.v1': [512, 512, 30, 115, 476, 512],
-  'public.toys.v1': [512, 512, 34, 38, 476, 512],
-  'shop.curry.v1': [512, 512, 36, 145, 476, 512],
-  'shop.cookie.v1': [512, 512, 39, 27, 478, 512],
-  'shop.food.chuka.v1': [512, 512, 36, 173, 476, 512],
-  'deco.playground.rail.v1': [512, 512, 29, 239, 486, 512],
+  'walk.path.v1': [512, 512, 34, 108, 476, 512],
+  'public.toys.v1': [512, 512, 29, 144, 476, 512],
+  'shop.curry.v1': [512, 512, 36, 163, 476, 512],
+  'shop.cookie.v1': [512, 512, 36, 171, 476, 512],
+  'shop.food.chuka.v1': [512, 512, 36, 111, 476, 512],
+  'deco.playground.rail.v1': [512, 512, 29, 158, 484, 512],
   'deco.playground.swing.v1': [512, 512, 30, 162, 488, 512],
-  'landmark.station.train.v1.christmas': [512, 512, 40, 31, 472, 499],
-  'shop.verdure.facade-cake.v1.christmas': [512, 512, 38, 121, 474, 498],
-  'walk.path.v1.christmas': [512, 512, 38, 110, 473, 498],
-  'park.kodomo.wide.v1.christmas': [1200, 800, 4, 186, 1196, 786],
-  'shop.duvert.roof-bread.v2.christmas': [512, 512, 40, 80, 473, 498],
-  'shop.cafe.v4.christmas': [512, 512, 56, 82, 457, 499],
+  'landmark.station.train.v1.christmas': [512, 512, 62, 77, 451, 498],
+  'shop.verdure.facade-cake.v1.christmas': [512, 512, 30, 107, 482, 498],
+  'walk.path.v1.christmas': [512, 512, 36, 107, 475, 498],
+  'park.kodomo.wide.v1.christmas': [1200, 800, 35, 218, 1165, 787],
+  'shop.duvert.roof-bread.v2.christmas': [512, 512, 34, 71, 478, 499],
+  'shop.cafe.v4.christmas': [512, 512, 46, 60, 467, 498],
   'shop.north-plain.soft-coffee.v1.christmas': [512, 512, 98, 4, 415, 498],
-  'shop.duemani.v1.christmas': [512, 512, 42, 45, 471, 499],
-  'shop.restaurant-r.v1.christmas': [512, 512, 65, 40, 446, 499],
-  'public.facility.v4.christmas': [512, 512, 34, 112, 476, 498],
-  'public.toys.v1.christmas': [512, 512, 41, 29, 471, 498],
-  'park.sugodai.tall.v1.christmas': [400, 692, 12, 291, 387, 678],
-  'shop.hearth.cafe.v1.christmas': [512, 512, 56, 100, 455, 498],
-  'park.banana.v1.christmas': [512, 512, 59, 124, 453, 498],
-  'shop.curry.v1.christmas': [512, 512, 42, 136, 471, 498],
-  'shop.cookie.v1.christmas': [512, 512, 38, 44, 472, 499],
-  'park.tenjin.forest.v1.christmas': [620, 530, 54, 74, 565, 516],
-  'shop.beans.v1.christmas': [512, 512, 38, 63, 475, 498],
-  'shop.snack.v4.christmas': [512, 512, 38, 186, 473, 498],
-  'shop.convenience.lawson.books.v2.christmas': [512, 512, 46, 86, 465, 498],
-  'shop.kongari.bread-coffee.v1.christmas': [512, 512, 38, 57, 474, 498],
-  'shop.food.chuka.v1.christmas': [512, 512, 66, 122, 446, 498],
+  'shop.duemani.v1.christmas': [512, 512, 38, 36, 474, 498],
+  'shop.restaurant-r.v1.christmas': [512, 512, 64, 35, 449, 498],
+  'public.facility.v4.christmas': [512, 512, 16, 79, 496, 498],
+  'public.toys.v1.christmas': [512, 512, 67, 86, 445, 498],
+  'park.sugodai.tall.v1.christmas': [400, 692, 25, 316, 375, 678],
+  'shop.hearth.cafe.v1.christmas': [512, 512, 64, 115, 448, 498],
+  'park.banana.v1.christmas': [512, 512, 48, 104, 464, 498],
+  'shop.curry.v1.christmas': [512, 512, 47, 145, 465, 498],
+  'shop.cookie.v1.christmas': [512, 512, 70, 110, 441, 498],
+  'park.tenjin.forest.v1.christmas': [620, 530, 32, 35, 588, 516],
+  'shop.beans.v1.christmas': [512, 512, 56, 99, 456, 498],
+  'shop.snack.v4.christmas': [512, 512, 61, 218, 451, 498],
+  'shop.convenience.lawson.books.v2.christmas': [512, 512, 52, 98, 460, 498],
+  'shop.kongari.bread-coffee.v1.christmas': [512, 512, 62, 104, 451, 498],
+  'shop.food.chuka.v1.christmas': [512, 512, 48, 88, 463, 498],
   'shop.anella.dog-coffee.v1.christmas': [512, 512, 37, 27, 475, 498],
-  'shop.food.men.v4.christmas': [512, 512, 42, 76, 470, 499],
-  'shop.food.yo.v4.christmas': [512, 512, 54, 186, 457, 498],
+  'shop.food.men.v4.christmas': [512, 512, 46, 82, 466, 498],
+  'shop.food.yo.v4.christmas': [512, 512, 29, 146, 483, 498],
   'shop.food.wa.v4.christmas': [512, 512, 38, 126, 474, 498],
-  'park.ground.v1.christmas': [512, 512, 26, 96, 486, 498],
-  'shop.wagashi.v2.christmas': [512, 512, 55, 94, 458, 499],
-  'shop.convenience.seven.v2.christmas': [512, 512, 38, 120, 473, 498],
-  'shop.kfc.chicken.v2.christmas': [512, 512, 43, 91, 469, 498],
-  'shop.convenience.lawson.v2.christmas': [512, 512, 39, 53, 473, 498],
-  'shop.florist.v2.christmas': [512, 512, 52, 22, 459, 498],
-  'shop.bakery.v4.christmas': [512, 512, 31, 127, 481, 498],
-  'shop.grocery.v4.christmas': [512, 512, 56, 58, 457, 498],
-  'shop.food.soba.v1.christmas': [512, 512, 28, 118, 484, 498],
-  'shop.food.bento.v1.christmas': [512, 512, 34, 103, 477, 498],
-  'shop.food.teishoku.v1.christmas': [512, 512, 37, 112, 475, 499],
-  'public.pikkoro.v1.christmas': [512, 512, 36, 122, 476, 498],
-  'shop.convenience.family.v2.christmas': [512, 512, 45, 28, 466, 498],
+  'park.ground.v1.christmas': [512, 512, 38, 117, 474, 498],
+  'shop.wagashi.v2.christmas': [512, 512, 64, 113, 448, 498],
+  'shop.convenience.seven.v2.christmas': [512, 512, 46, 133, 467, 498],
+  'shop.kfc.chicken.v2.christmas': [512, 512, 61, 126, 451, 498],
+  'shop.convenience.lawson.v2.christmas': [512, 512, 62, 100, 449, 498],
+  'shop.florist.v2.christmas': [512, 512, 46, 7, 466, 498],
+  'shop.bakery.v4.christmas': [512, 512, 58, 172, 453, 498],
+  'shop.grocery.v4.christmas': [512, 512, 44, 35, 467, 498],
+  'shop.food.soba.v1.christmas': [512, 512, 29, 119, 483, 498],
+  'shop.food.bento.v1.christmas': [512, 512, 46, 122, 467, 498],
+  'shop.food.teishoku.v1.christmas': [512, 512, 49, 132, 463, 498],
+  'public.pikkoro.v1.christmas': [512, 512, 48, 141, 465, 498],
+  'shop.convenience.family.v2.christmas': [512, 512, 46, 29, 466, 498],
   'shop.convenience.v4.christmas': [512, 512, 34, 45, 478, 498],
-  'park.higashitaya.v2.christmas': [512, 512, 10, 67, 500, 498],
-  'park.inaridani.v2.christmas': [720, 512, 18, 126, 701, 498],
-  'park.kitanoiri.v1.christmas': [430, 680, 30, 143, 399, 666],
-  'park.dome.v1.christmas': [512, 512, 76, 157, 437, 498],
-  'park.hebi.v1.christmas': [616, 512, 65, 99, 550, 498],
-  'shop.pharmacy.v4.christmas': [512, 512, 56, 33, 456, 499],
-  'deco.playground.rail.v1.christmas': [512, 512, 46, 226, 465, 498],
+  'park.higashitaya.v2.christmas': [512, 512, 5, 57, 506, 498],
+  'park.inaridani.v2.christmas': [720, 512, 28, 138, 691, 498],
+  'park.kitanoiri.v1.christmas': [430, 680, 66, 244, 363, 666],
+  'park.dome.v1.christmas': [512, 512, 80, 165, 432, 498],
+  'park.hebi.v1.christmas': [616, 512, 53, 80, 562, 498],
+  'shop.pharmacy.v4.christmas': [512, 512, 55, 29, 457, 498],
+  'deco.playground.rail.v1.christmas': [512, 512, 16, 186, 496, 498],
   'deco.playground.swing.v1.christmas': [512, 512, 36, 162, 476, 498],
   'shop.cake.v4.christmas': [512, 512, 29, 45, 483, 499],
   'park.play.v1.christmas': [512, 512, 28, 74, 483, 498],
-  'shop.anella.dog-cat-coffee.v2': [512, 512, 29, 126, 487, 512],
-  'shop.food.yakitori.v1': [512, 512, 36, 159, 476, 512],
-  'shop.anella.dog-cat-coffee.v2.christmas': [512, 512, 52, 97, 460, 498],
-  'shop.food.yakitori.v1.christmas': [512, 512, 63, 111, 448, 498],
-  'shop.hygge.soup-curry.v1': [512, 512, 36, 203, 487, 512],
-  'shop.hygge.soup-curry.v1.christmas': [512, 512, 60, 166, 451, 498],
-  'deco.playground.swing-rocker.v2': [512, 512, 31, 204, 485, 512],
-  'deco.playground.swing-rocker.v2.christmas': [512, 512, 26, 216, 485, 498],
-  'shop.augusta.soft-gelato.v1': [512, 512, 120, 27, 391, 512],
+  'shop.anella.dog-cat-coffee.v2': [512, 512, 36, 143, 486, 512],
+  'shop.food.yakitori.v1': [512, 512, 36, 165, 476, 512],
+  'shop.anella.dog-cat-coffee.v2.christmas': [512, 512, 57, 106, 455, 498],
+  'shop.food.yakitori.v1.christmas': [512, 512, 65, 114, 447, 498],
+  'shop.hygge.soup-curry.v1': [512, 512, 36, 120, 484, 512],
+  'shop.hygge.soup-curry.v1.christmas': [512, 512, 34, 122, 477, 498],
+  'deco.playground.swing-rocker.v2': [512, 512, 34, 155, 483, 512],
+  'deco.playground.swing-rocker.v2.christmas': [512, 512, 8, 193, 504, 498],
+  'shop.augusta.soft-gelato.v1': [512, 512, 78, 27, 433, 512],
   'shop.augusta.soft-gelato.v1.christmas': [512, 512, 128, 4, 382, 498],
-  'shop.kyuemontei.kominka-french.v1': [512, 512, 36, 149, 476, 512],
-  'shop.inohanatei.kominka-washoku.v1': [512, 512, 36, 86, 476, 512],
-  'shop.bosco.pasta.v1': [512, 512, 37, 58, 476, 512],
-  'shop.kyuemontei.kominka-french.v1.christmas': [512, 512, 42, 138, 469, 498],
-  'shop.inohanatei.kominka-washoku.v1.christmas': [512, 512, 42, 74, 469, 498],
-  'shop.bosco.pasta.v1.christmas': [512, 512, 12, 104, 501, 498],
+  'shop.kyuemontei.kominka-french.v1': [512, 512, 34, 77, 484, 512],
+  'shop.inohanatei.kominka-washoku.v1': [512, 512, 36, 75, 476, 512],
+  'shop.bosco.pasta.v1': [512, 512, 36, 186, 476, 512],
+  'shop.kyuemontei.kominka-french.v1.christmas': [512, 512, 22, 103, 491, 498],
+  'shop.inohanatei.kominka-washoku.v1.christmas': [512, 512, 40, 68, 473, 498],
+  'shop.bosco.pasta.v1.christmas': [512, 512, 50, 166, 463, 498],
   'park.train-lookout.v1': [512, 512, 36, 65, 476, 512],
   'park.train-lookout.v1.christmas': [512, 512, 34, 69, 477, 498],
 };
@@ -257,7 +257,7 @@ function winterScale(base: string, winter: string) {
 
 export function spriteAnchorY(id: string, assetId?: string) {
   if (id !== KODOMO_SPOT_ID) return 1;
-  const [, height, , top, , bottom] = iconBounds(assetId?.replace(/\.christmas$/, ''));
+  const [, height, , top, , bottom] = iconBounds(assetId);
   return (top + bottom) / (2 * height);
 }
 
@@ -296,29 +296,30 @@ export function spriteBounds(it: SpritePosition, spritePx: number): SpriteBounds
   };
 }
 
-// Keep standard artwork at a constant screen size throughout normal zoom.
+// Scale spot artwork smoothly with map zoom (2x per zoom level) up to a comfortable cap
+// so dense spots separate cleanly when zooming in.
 export const SPOT_SCALE_STOPS = [
-  [11.5, 0.26], [14.5, 0.33], [20, 0.33],
+  [11.5, 0.16], [15.4, 0.19], [16.65, 0.44], [20, 0.44],
 ] as const;
 export const WIDE_KODOMO_ZOOM_STOPS = [
   WIDE_KODOMO_MIN_ZOOM, WIDE_KODOMO_FULL_ZOOM,
   ...SPOT_SCALE_STOPS.map(([zoom]) => zoom).filter((zoom) => zoom > WIDE_KODOMO_FULL_ZOOM),
 ];
 
+const BASE_SPOT_ZOOM = 15.4;
+const BASE_SPOT_PX = 24;
+const MAX_SPOT_PX = 56;
+
 export function spriteCssPx(zoom: number, assetId?: string): number {
-  if (assetId === WIDE_KODOMO_ASSET) {
-    const parkZoom = Math.min(WIDE_KODOMO_FULL_ZOOM, Math.max(zoom, WIDE_KODOMO_MIN_ZOOM));
-    const fullSize = spriteCssPx(WIDE_KODOMO_FULL_ZOOM);
-    return fullSize * 2 ** (parkZoom - WIDE_KODOMO_FULL_ZOOM);
+  if (assetId === WIDE_KODOMO_ASSET && zoom < WIDE_KODOMO_FULL_ZOOM) {
+    const parkZoom = Math.max(zoom, WIDE_KODOMO_MIN_ZOOM);
+    return BASE_SPOT_PX * 2 ** (parkZoom - BASE_SPOT_ZOOM);
   }
-  const stops = SPOT_SCALE_STOPS;
-  let v: number = stops[0][1];
-  for (let i = 0; i < stops.length - 1; i++) {
-    const [z0, a] = stops[i], [z1, b] = stops[i + 1];
-    if (zoom >= z0 && zoom <= z1) { v = a + ((zoom - z0) / (z1 - z0)) * (b - a); break; }
-    if (zoom > z1) v = b;
+  if (zoom <= BASE_SPOT_ZOOM) {
+    const t = Math.max(0, Math.min(1, (zoom - 11.5) / (BASE_SPOT_ZOOM - 11.5)));
+    return 21 + t * (BASE_SPOT_PX - 21);
   }
-  return v * 128;
+  return Math.min(MAX_SPOT_PX, BASE_SPOT_PX * 2 ** (zoom - BASE_SPOT_ZOOM));
 }
 
 type FitPadding = { top: number; left: number; right: number; bottom: number };

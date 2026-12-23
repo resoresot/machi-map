@@ -1,7 +1,8 @@
+import { LANDMARK_BUILDING_FEATURES, landmarkBuildingIcon } from '../../apps/web/src/map/landmark-buildings';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
-import { hiddenSpotIds } from '../../apps/web/src/map/spot-collisions';
-import { facilityAt, facilityFootprints } from '../../apps/web/src/map/facility-tags';
+import { hiddenSpotIds, spotPriority, nearbyTitle, sunStageScale } from '../../apps/web/src/map/spot-collisions';
+import { facilityTagPoint, facilityTagY, facilityAt, facilityFootprints } from '../../apps/web/src/map/facility-tags';
 import { bindSpotInteractions } from '../../apps/web/src/map/spot-interactions';
 
 const art = (id: string, x: number, y = 0, w = 30, h = 30, building?: string) =>
@@ -74,10 +75,61 @@ describe('map spot collisions', () => {
       hidden: new Set(['rear', 'tenant']), onSelect, onSelectMany,
     }));
     pick(25, 10);
-    expect(onSelectMany).toHaveBeenLastCalledWith(['rear', 'front']);
+    expect(onSelectMany).toHaveBeenLastCalledWith(['front', 'rear']);
     pick(117, 10, 'shop');
-    expect(onSelectMany).toHaveBeenLastCalledWith(['tenant', 'shop']);
+    expect(onSelectMany).toHaveBeenLastCalledWith(['shop', 'tenant']);
     pick(0, 10);
     expect(onSelect).toHaveBeenLastCalledWith(null);
   });
+});
+
+it('prefers the top painted picture over a transparent button edge and retains both hits', () => {
+  const onSelect = vi.fn(), onSelectMany = vi.fn();
+  const pick = bindSpotInteractions({ on: vi.fn() } as never, () => ({
+    artwork: [art('shop', 0), art('station', 24)], onSelect, onSelectMany,
+  }));
+  pick(26, 8);
+  expect(onSelectMany).toHaveBeenLastCalledWith(['station', 'shop']);
+  pick(26, 8, 'shop');
+  expect(onSelectMany).toHaveBeenLastCalledWith(['shop', 'station']);
+  pick(33, 8, 'shop');
+  expect(onSelect).toHaveBeenCalledWith('station', { direct: true });
+  expect(onSelectMany).toHaveBeenCalledTimes(2);
+});
+
+it('keeps the train and animals ahead of nearby food and describes mixed lists accurately', () => {
+  expect(spotPriority('ryokuentoshi-station')).toBeGreaterThan(spotPriority('bakery'));
+  expect(spotPriority('anella-cafe-ryokuentoshi')).toBeGreaterThan(spotPriority('cafe'));
+  expect(nearbyTitle(['bakery', 'station'])).toBe('この場所のスポット');
+  expect(nearbyTitle(['public', 'food'])).toBe('この場所のスポット');
+  expect(nearbyTitle(['cafe', 'food'])).toBe('この場所のお店');
+});
+
+it('preserves full tower height from overview through close zoom', () => {
+  expect(sunStageScale(16.32)).toBe(1);
+  expect(sunStageScale(16.35)).toBe(1);
+  expect(sunStageScale(17.5)).toBe(1);
+  expect(sunStageScale(19)).toBe(1);
+  expect(LANDMARK_BUILDING_FEATURES.features.find(f => f.properties.name === '相鉄ライフ緑園都市')!.properties.w).toBeLessThanOrEqual(68);
+});
+
+it('clears the roof and falls below the picture near the top edge', () => {
+  expect(facilityTagY(350, 120, 600)).toBeLessThanOrEqual(230);
+  expect(facilityTagY(150, 120, 600)).toBeGreaterThanOrEqual(210);
+});
+
+it('follows the tapped location horizontally and falls back to it when the picture leaves the viewport', () => {
+  const viewport = { width: 390, height: 664 };
+  const picture = { x: 20, y: 350, height: 120 };
+  expect(facilityTagPoint({ x: 195, y: 332 }, viewport, picture)).toEqual({ x: 195, y: 230 });
+  expect(facilityTagPoint({ x: 170, y: 332 }, viewport, { ...picture, x: -5 })).toEqual({ x: 170, y: 332 });
+  expect(facilityTagPoint({ x: 195, y: 12 }, viewport, { ...picture, y: -5 })).toEqual({ x: 195, y: 68 });
+  expect(facilityTagPoint({ x: -5, y: 332 }, viewport, picture)).toEqual({ x: -300, y: -100 });
+});
+
+it('uses a filtered overview and the full illustration on approach', () => {
+  const icon = landmarkBuildingIcon({ hasImage: () => true } as never);
+  expect(icon[0]).toBe('step');
+  expect(icon[2]).toContain('building.sotetsu-life.v1:medium');
+  expect(icon[4]).toContain('building.sotetsu-life.v1');
 });

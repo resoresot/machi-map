@@ -39,7 +39,7 @@ describe('picture-book map', () => {
     for (const zoom of [14.5, 15.5, 15.75, 16, 16.5, 17, 19.4, 20]) {
       for (const v of [5, 6, 7, 9]) {
         const width = result.value.evaluate({ zoom }, { type: 1, properties: { w: 13, v, lod: 'coarse' } }) * 64;
-        expect(width).toBeCloseTo(houseSpritePx(13, zoom));
+        expect(width).toBeCloseTo(houseSpritePx(v === 5 ? 11.05 : v === 6 || v === 7 ? 14.56 : 13.000293333333333, zoom));
       }
     }
   });
@@ -73,14 +73,13 @@ describe('picture-book map', () => {
     expect(STATION_BUILDINGS.find(({ name }) => name === 'AMNIS')?.osmId).toBe(810480583);
   });
 
-  it('keeps standard artwork at about 42 CSS pixels throughout normal zoom', () => {
-    for (const zoom of [14.5, 15, 16, 17.4, 18, 19.4, 20]) {
-      expect(spriteCssPx(zoom)).toBeCloseTo(42.24);
+  it('scales artwork with ground distance between the overview and the legibility cap', () => {
+    for (const [z, px] of [[11.5,21], [14.5,23.30769], [15,23.69231], [15.4,24], [16,36.3772], [16.4,48], [16.65,56], [17.4,56], [18,56], [19.4,56], [20,56]]) {
+      expect(spriteCssPx(z)).toBeCloseTo(px);
     }
-    expect(spriteCssPx(11.5)).toBeCloseTo(33.28);
     const [, fullZoom] = WIDE_KODOMO_ZOOM_STOPS;
     expect(spriteCssPx(fullZoom - 1, WIDE_KODOMO_ASSET)).toBeCloseTo(spriteCssPx(fullZoom) / 2);
-    expect(spriteCssPx(20, WIDE_KODOMO_ASSET)).toBeCloseTo(spriteCssPx(fullZoom));
+    expect(spriteCssPx(20, WIDE_KODOMO_ASSET)).toBeCloseTo(spriteCssPx(20));
   });
 
   it('uses 55 percent of the previous playground width', () => {

@@ -1,6 +1,6 @@
 import type { FeatureCollection, Point, Polygon } from 'geojson';
 import { MercatorCoordinate } from 'maplibre-gl';
-import { METRES_PER_LAT, METRES_PER_LON, pointAlong, RETAIL_BUILDINGS, ringCentre, STATION_BUILDINGS, STATION_FLOOR_METRES, STATION_ROOFS, type StationBuilding } from './station-buildings';
+import { METRES_PER_LAT, METRES_PER_LON, pointAlong, ringCentre, STATION_FLOOR_METRES, STATION_ROOFS, type StationBuilding } from './station-buildings';
 import type { GroundHeight, Position } from './terrain';
 import { distanceM, samplesAlong, shikiTrackGround, STATION_HEIGHT, trackElevation, viaductGround, VIADUCT_DECK_OFFSET, type RailData } from './rail';
 import { SHIKI_RAIL_PORTAL } from './shiki-corridor';
@@ -31,6 +31,7 @@ export const Material = {
   Glass: 9,
   Paving: 10,
   Foliage: 11,
+  SunStageRoofEquipment: 12,
 } as const;
 
 type MaterialId = typeof Material[keyof typeof Material];
@@ -41,10 +42,10 @@ const ORIGIN = MercatorCoordinate.fromLngLat(SCENERY_ORIGIN);
 const SUNSTAGE_FLOOR_METRES = 4;
 // The 8-pixel height grid smooths dips that are present in the displayed DEM.
 const TERRAIN_FOOTING_MARGIN = 2.1;
-// Daylit render colours based on the warm-grey tile and pale coping in the site photo.
-const SUN_TILE: XYZ = [0.74, 0.57, 0.46];
-const SUN_TILE_EAST: XYZ = [0.67, 0.51, 0.41];
-const SUN_ROOF: XYZ = [0.85, 0.77, 0.70];
+// Clean hand-drawn white facade with pale cool shadow and crisp roof to match the reference style.
+const SUN_TILE: XYZ = [0.97, 0.97, 0.96];
+const SUN_TILE_EAST: XYZ = [0.92, 0.94, 0.96];
+const SUN_ROOF: XYZ = [0.98, 0.98, 0.97];
 
 export type BuildingMesh = { vertices: Float32Array; opaqueCount: number; translucentCount: number; railCount: number; stationCount: number; viaductGround: number };
 
@@ -231,8 +232,9 @@ function addSunStage(vertices: number[], block: Block, heightAt: GroundHeight) {
 
   for (const { east, north, width, depth, rise } of block.roofCores) {
     const base = heightAtEast(east);
-    building.box(rectangle(width, depth, east, north), base, base + rise,
-      [Material.Plain, tile], [Material.Plain, SUN_ROOF]);
+    const core = rectangle(width, depth, east, north);
+    building.walls(core, base, base + rise, [Material.Plain, tile]);
+    building.roof(core, base + rise, [Material.SunStageRoofEquipment, SUN_ROOF]);
   }
 }
 
@@ -492,8 +494,14 @@ function addGusto(vertices: number[], landmark: StationBuilding, heightAt: Groun
   [[0, 0], [9, 0], [9, 1], [0, 1]], 1);
 }
 
+const SUNSTAGE_CENTRE_IDS = new Set([
+  'sunstage-east-community-centre',
+  'sunstage-west-management-centre',
+]);
+
 function addSceneryLandmarks(vertices: number[], heightAt: GroundHeight) {
-  for (const { ring: coordinates, height, glassEdges, storefrontEdge, balconies, wallColour, roofColour, roofForms, facadePanels } of sceneryLandmarks) {
+  for (const { id, ring: coordinates, height, glassEdges, storefrontEdge, balconies, wallColour, roofColour, roofForms, facadePanels } of sceneryLandmarks) {
+    if (!SUNSTAGE_CENTRE_IDS.has(id)) continue;
     const ring = coordinates as Position[];
     const centre = ringCentre(ring);
     const local = ring.map((point) => localPoint(point, centre));
@@ -820,17 +828,12 @@ export function buildBuildingMesh(
   appendStructure(shikiBrickBridge());
   appendStructure(shikiPromenade3D());
   const opaqueCount = vertices.length / BUILDING_VERTEX_FLOATS;
-  for (const building of RETAIL_BUILDINGS) {
-    if (building.osmId === 543224507) {
-      addGusto(vertices, building, heightAt);
-      continue;
-    }
-    addShoppingBuilding(vertices, building, heightAt);
-  }
-  for (const feature of selectedCampusFootprints(campus)) addCampusBuilding(vertices, feature, heightAt);
+  // Non-SunStage buildings (station blocks, retail, schools/nurseries, and surrounding
+  // apartments/facilities) are rendered as hand-drawn 2D sprites rather than 3D meshes.
+  // Keep Sun Stage (17 blocks + east/west centres), railway viaduct/station, and Shiki structures in 3D.
+  void [campus, addStationBuilding, addShoppingBuilding, addGusto, addCampusBuilding];
   addSceneryLandmarks(vertices, heightAt);
   for (const block of SUNSTAGE_BLOCKS) addSunStage(vertices, block, heightAt);
-  for (const building of STATION_BUILDINGS) addStationBuilding(vertices, building, heightAt);
   const translucentCount = vertices.length / BUILDING_VERTEX_FLOATS - opaqueCount;
   const railGround = rail ? viaductGround(rail, heightAt) : 0;
   if (rail) {

@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import { mapState, overlap, waitMapSettled } from './helpers';
+import { expectInsideViewport, mapState, overlap, visibleImageBounds, waitMapSettled } from './helpers';
 
 async function expectFilterListButton(page: Page, count: number) {
   const button = page.getByRole('button', { name: '絞り込み結果を一覧で見る' });
@@ -158,65 +158,86 @@ test('390×844で4本の特集タイトルをスクロールせずに読める',
   for (const title of await titles.all()) await expect(title).toBeInViewport({ ratio: 1 });
 });
 
-test('同じ場所の詳細から元のお店一覧に戻れる', async ({ page }) => {
+test('同じ場所の詳細から店舗と施設が混在する一覧に戻れる', async ({ page }) => {
   await page.goto('/');
   await waitMapSettled(page);
-  const point = await page.evaluate(() => {
+  await page.evaluate(() => {
     const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
     const center: [number, number] = [139.524512, 35.449476];
     map.jumpTo({ center, zoom: 16, pitch: 0, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
-    const { x, y } = map.project(center);
-    return { x, y: y - 10 };
   });
   await waitMapSettled(page);
-  await page.locator('.maplibregl-canvas').click({ position: point });
-  const list = page.getByRole('dialog', { name: 'この場所のお店', exact: true });
+  const artwork = page.locator(
+    '[data-map-spot="ren-kongari-kobo"] img:visible, [data-map-spot="ren-omocha-bunko"] img:visible',
+  ).last();
+  await expectInsideViewport(artwork);
+  const box = (await artwork.boundingBox())!;
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  const list = page.getByRole('dialog', { name: 'この場所のスポット', exact: true });
   await expect(list).toBeVisible();
-  const shops = await list.locator('.spot-row-main').allTextContents();
-  expect(shops.length).toBe(2);
+  const candidates = await list.locator('.spot-row-main').allTextContents();
+  expect(candidates.length).toBe(2);
+  await expect(list.getByRole('button', { name: /おもちゃ文庫/ })).toBeVisible();
   await list.getByRole('button', { name: /こんがり工房/ }).click();
   await expect(page).toHaveURL(/\/s\/ren-kongari-kobo$/);
-  await page.getByRole('button', { name: `← この場所のお店（${shops.length}件）にもどる` }).click();
-  await expect(list.locator('.spot-row-main')).toHaveText(shops);
+  await page.getByRole('button', { name: `← この場所のスポット（${candidates.length}件）に戻る`, exact: true }).click();
+  await expect(list.locator('.spot-row-main')).toHaveText(candidates);
   await expect(page.locator('.sheet')).toHaveCount(0);
 });
 
-test('引いた地図で同じ位置のスポットも絵を保ち、絞り込み後は対象だけを選べる @core', async ({ page }) => {
-  const center: [number, number] = [139.524512, 35.449476];
-  const zoomOut = async () => {
+test('同じ施設の2つの絵を押し分け、絞り込み後は対象だけ選べる @core', async ({ page }) => {
+  const spots = [
+    { id: 'ren-kongari-kobo', name: 'こんがり工房' },
+    { id: 'ren-omocha-bunko', name: 'おもちゃ文庫' },
+  ];
+  const picture = (id: string) => page.locator(`[data-map-spot="${id}"] .shop-artwork img`);
+  const list = page.getByRole('dialog').filter({ has: page.locator('.spot-row-name') });
+  const openMap = async (path: string) => {
+    await page.goto(path);
     await waitMapSettled(page);
-    return page.evaluate((center) => {
+    await page.evaluate(() => {
       const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
-      map.jumpTo({ center, zoom: 14, pitch: 0, bearing: 0, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
-      const { x, y } = map.project(center);
-      return { x, y: y - 10 };
-    }, center);
+      map.jumpTo({ center: [139.52457, 35.44932], zoom: 14, pitch: 0, bearing: 0,
+        padding: { top: 0, left: 0, right: 0, bottom: 0 } });
+    });
+    await waitMapSettled(page);
   };
-  const shops = ['ren-kongari-kobo', 'ren-omocha-bunko'];
-  await page.goto('/');
-  const point = await zoomOut();
-  await expect.poll(async () => (await mapState(page)).renderedSpots.filter((id) => shops.includes(id)).sort()).toEqual(shops);
-  await page.locator('.maplibregl-canvas').click({ position: point });
-  const list = page.getByRole('dialog', { name: 'この場所のお店', exact: true });
-  await expect(list.locator('.spot-row-name')).toHaveCount(2);
-  await expect(list.getByRole('button', { name: /こんがり工房/ })).toBeVisible();
-  await expect(list.getByRole('button', { name: /おもちゃ文庫/ })).toBeVisible();
+  const center = ({ x, y, w, h }: Awaited<ReturnType<typeof visibleImageBounds>>) => ({ x: x + w / 2, y: y + h / 2 });
 
-  await page.goto('/?spots=ren-kongari-kobo');
-  const filteredPoint = await zoomOut();
-  await expect.poll(async () => (await mapState(page)).renderedSpots.filter((id) => shops.includes(id))).toEqual([shops[0]]);
-  await page.locator('.maplibregl-canvas').click({ position: filteredPoint });
-  await expect(page).toHaveURL(/\/s\/ren-kongari-kobo$/);
+  for (const spot of spots) {
+    await openMap('/');
+    const [first, second] = await Promise.all(spots.map(({ id }) => visibleImageBounds(picture(id))));
+    const a = center(first), b = center(second);
+    expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThan(20);
+    expect(overlap(first, second)).toBe(false);
+    const point = center(spot === spots[0] ? first : second);
+    await page.mouse.click(point.x, point.y);
+    await expect.poll(async () => {
+      if (new URL(page.url()).pathname === `/s/${spot.id}`) return spot.name;
+      if (await list.isVisible()) return await list.locator('.spot-row-name').first().textContent();
+      return null;
+    }).toBe(spot.name);
+  }
+
+  const [target, excluded] = spots;
+  await openMap(`/?spots=${target.id}`);
+  await expect(picture(excluded.id)).toHaveCount(0);
+  const point = center(await visibleImageBounds(picture(target.id)));
+  await page.mouse.click(point.x, point.y);
+  await expect(page).toHaveURL(new RegExp(`/s/${target.id}$`));
+  await expect(list).toHaveCount(0);
 });
 
 test('どの縮尺でも店アイコンの足元を避け、周辺には住宅が並ぶ', async ({ page }) => {
   await page.goto('/?season=normal');
   await waitMapSettled(page);
-  const center: [number, number] = [139.525459, 35.443695];
+  // ryokuentoshi-placements.json の cafe-curry-hygge の手動表示位置。
+  const center: [number, number] = [139.5254557, 35.4437891];
   for (const zoom of [15.5, 16, 17.4, 20]) {
-    await page.evaluate(({ center, zoom }) => {
+    await page.evaluate(async ({ center, zoom }) => {
       const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
       map.jumpTo({ center, zoom, pitch: 0, bearing: 0, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
+      await map.once('render');
     }, { center, zoom });
     await expect.poll(() => page.evaluate((center) => {
       const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
@@ -426,21 +447,28 @@ for (const viewport of [{ width: 360, height: 800 }, { width: 390, height: 844 }
   });
 }
 
-test('ボタン1つでクリスマスモードと通常モードを切り替えられ、詳細から親子の使い回し絵が外れている @core @layout', async ({ page }) => {
+test('季節表示のボタンでクリスマスモードと通常モードを切り替えられ、詳細から親子の使い回し絵が外れている @core @layout', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/?season=normal');
   await waitMapSettled(page);
   const app = page.locator('.app');
   await expect(app).toHaveAttribute('data-season', 'normal');
-  const toggle = page.getByRole('button', { name: 'クリスマスモードにする' });
+  const group = page.getByRole('group', { name: '季節表示の切替' });
+  const toggle = group.getByRole('button', { name: 'クリスマスモードにする' });
+  const normal = group.getByRole('button', { name: '通常モードに戻す', exact: true });
   await expect(toggle).toBeVisible();
+  await expect(normal).toHaveAttribute('aria-pressed', 'true');
   await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  await expect(normal).toHaveAttribute('aria-pressed', 'false');
   await expect(app).toHaveAttribute('data-season', 'christmas');
   await expect(page.locator('.brand-garland')).toBeVisible();
   await expect(page.locator('.snowfall')).toHaveCount(0);
   await page.goto('/');
   await expect(app).toHaveAttribute('data-season', 'christmas');
-  await page.getByRole('button', { name: '通常モードにもどす' }).click();
+  await normal.click();
+  await expect(normal).toHaveAttribute('aria-pressed', 'true');
+  await expect(toggle).toHaveAttribute('aria-pressed', 'false');
   await expect(app).toHaveAttribute('data-season', 'normal');
   await expect(page.locator('.brand-garland')).toHaveCount(0);
   await page.reload();
@@ -494,25 +522,39 @@ test('XYSTUSの表示中の店から、重なって隠れた別の階の店を�
 test('3D地図で重なったアイコンが回転や拡大で復帰する @core', async ({ page }) => {
   await page.goto('/?season=normal');
   await waitMapSettled(page);
-  const move = (bearing: number, zoom: number) => page.evaluate(({ bearing, zoom }) => {
-    const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
-    map.jumpTo({ center: [139.52349, 35.43938], zoom, bearing, pitch: 52,
-      padding: { top: 0, left: 0, right: 0, bottom: 0 } });
-  }, { bearing, zoom });
+  const move = (center: [number, number], bearing: number, zoom: number, pitch: number) =>
+    page.evaluate(({ center, bearing, zoom, pitch }) => {
+      const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
+      map.jumpTo({ center, zoom, bearing, pitch, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
+    }, { center, bearing, zoom, pitch });
 
-  const cafe = page.locator('[data-map-spot="anella-cafe-ryokuentoshi"]');
-  await move(0, 17.4);
+  // アネラは駅と同じ優先表示。通常の重なり判定は緑園大通りの2店で確認する。
+  const station: [number, number] = [139.52349, 35.43938];
+  const anella = page.locator('[data-map-spot="anella-cafe-ryokuentoshi"]');
+  for (const bearing of [0, 45]) {
+    await move(station, bearing, 17.4, 52);
+    await expect(anella.locator('.shop-artwork')).toBeVisible();
+    await expect(anella).not.toHaveAttribute('inert', '');
+  }
+  // HYGGEとrestaurant Rの手動位置を結ぶ軸は北から約25度。縮尺と傾きは固定。
+  const avenue: [number, number] = [139.5254557, 35.4437891];
+  const cafe = page.locator('[data-map-spot="cafe-curry-hygge"]');
+  await move(avenue, 25, 17.1, 60);
+  await expect(page.locator('[data-map-spot="restaurant-r"] .shop-artwork')).toBeVisible();
   await expect(cafe).toHaveAttribute('inert', '');
   await expect(cafe.locator('.shop-artwork')).toBeHidden();
-  await move(45, 17.4);
+  await move(avenue, 115, 17.1, 60);
   await expect(cafe.locator('.shop-artwork')).toBeVisible();
   await expect(cafe).not.toHaveAttribute('inert', '');
 
   const lawson = page.locator('[data-map-spot="lawson-izumi-ryokuen-4"]');
-  await move(0, 15.5);
+  // 現在のガストとローソンは約39m離れている。広域端で重ねてから拡大する。
+  await move(station, 0, 14.5, 52);
+  await expect(lawson).toHaveAttribute('inert', '');
   await expect(lawson.locator('.shop-artwork')).toBeHidden();
-  await move(0, 17.4);
+  await move(station, 0, 17.4, 52);
   await expect(lawson.locator('.shop-artwork')).toBeVisible();
+  await expect(lawson).not.toHaveAttribute('inert', '');
 });
 
 type ShopPosition = { id: string; position: [number, number] };
@@ -570,7 +612,13 @@ test('保育園は園庭の絵を残してスポットアイコンを表示し�
   await expect(page.locator('[data-map-spot$="-hoikuen"]')).toHaveCount(0);
   await expect.poll(() => page.evaluate(() => {
     const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
-    return !!map.getLayer('nursery-playgrounds');
+    const layer = 'nursery-school-sprites';
+    const id = 'deco.nursery.naeba.v1';
+    if (!map.getLayer(layer)) return false;
+    const drawn = map.queryRenderedFeatures({ layers: [layer] }).some(feature => feature.properties.id === id);
+    const zoom = map.getZoom();
+    const suffix = zoom < 17 ? ':small' : zoom < 18.75 ? ':medium' : '';
+    return drawn && map.hasImage(id + suffix);
   })).toBe(true);
 });
 
@@ -644,15 +692,16 @@ test('通常のアイコンと建物に固定したアイコンは、回転し�
   await page.goto('/?season=normal');
   await waitMapSettled(page);
   const ids = ['totaru-tei', 'cafe-curry-hygge', 'restaurant-r', 'patisserie-la-verdure'];
-  for (const bearing of [0, 180]) {
-    await page.evaluate((bearing) => {
+  // 2店の間は約43m。従来の倍率で順序を保ち、枠が重なる広域でも前後を実測する。
+  for (const zoom of [16.1, 14.8]) for (const bearing of [0, 180]) {
+    await page.evaluate(({bearing, zoom}) => {
       const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
-      map.jumpTo({ center: [139.52547, 35.4437], zoom: 16.1, pitch: 0, bearing });
-    }, bearing);
+      map.jumpTo({ center: [139.52547, 35.4437], zoom, pitch: 0, bearing });
+    }, {bearing, zoom});
     await expect.poll(() => page.locator('[data-map-spot]').evaluateAll((nodes, ids) =>
       nodes.map((node) => node.getAttribute('data-map-spot')!).filter((id) => ids.includes(id)), ids)).toEqual(ids);
-    if (bearing === 0) {
-      const top = await page.evaluate(() => {
+    if (zoom === 14.8) {
+      await expect.poll(() => page.evaluate(() => {
         const north = document.querySelector<HTMLElement>('[data-map-spot="restaurant-r"] .shop-artwork')!;
         const south = document.querySelector<HTMLElement>('[data-map-spot="patisserie-la-verdure"] .shop-artwork')!;
         const a = north.getBoundingClientRect();
@@ -665,8 +714,7 @@ test('通常のアイコンと建物に固定したアイコンは、回転し�
         north.style.removeProperty('pointer-events');
         south.style.removeProperty('pointer-events');
         return front?.closest('[data-map-spot]')?.getAttribute('data-map-spot');
-      });
-      expect(top).toBe('patisserie-la-verdure');
+      })).toBe('patisserie-la-verdure');
     }
   }
 });
@@ -735,7 +783,8 @@ test('こども自然公園の画像は中心より下も選択できて台座�
   const park = [139.5347981, 35.4507033] as [number, number];
   await page.evaluate((center) => {
     const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
-    map.jumpTo({ center, zoom: 15.6, bearing: 35, pitch: 40, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
+    // 下端はz15.6で中心から22.2px。+23pxの実タップ位置が絵に入る倍率で検査。
+    map.jumpTo({ center, zoom: 15.8, bearing: 35, pitch: 40, padding: { top: 0, left: 0, right: 0, bottom: 0 } });
   }, park);
   await expect.poll(() => page.evaluate((position) => {
     const map = (window as unknown as { __map: import('maplibre-gl').Map }).__map;
@@ -769,7 +818,7 @@ test('こども自然公園の画像は中心より下も選択できて台座�
 
 test('西の街の汽車と東の街のブランコはそれぞれ地図から開ける @core', async ({ page }) => {
   for (const place of [
-    { id: 'sunstage-west-train-playground', title: '汽車ぽっぽ公園（西の街）', center: [139.52323, 35.44142], art: /deco\.playground\.rail/ },
+    { id: 'sunstage-west-train-playground', title: '汽車ぽっぽ公園（西の街）', center: [139.5231317, 35.4415261], art: /deco\.playground\.rail/ },
     { id: 'sunstage-east-swing', title: 'ブランコ公園（東の街）', center: [139.525128, 35.44233], art: /deco\.playground\.swing/ },
   ]) {
     await page.goto('/?season=christmas');
@@ -781,10 +830,15 @@ test('西の街の汽車と東の街のブランコはそれぞれ地図から�
         padding: { top: 0, left: 0, right: 0, bottom: 0 },
       });
     }, place);
-    const target = page.locator(`[data-keyboard-spot="${place.id}"]`);
-    await expect(target).toBeAttached();
-    const box = (await target.boundingBox())!;
-    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    const pin = page.locator(`[data-map-spot="${place.id}"]`);
+    const target = pin.locator(`button[data-keyboard-spot="${place.id}"], button[data-close-spot="${place.id}"]`);
+    await expect(target).toHaveCount(1);
+    await expect.poll(() => target.evaluate((button: HTMLButtonElement) => button.tabIndex)).toBe(0);
+    const image = pin.locator('.shop-artwork img');
+    await expect(image).toHaveAttribute('src', place.art);
+    await expect(image).toHaveAttribute('src', /\.christmas\./);
+    const box = await visibleImageBounds(image);
+    await page.mouse.click(box.x + box.w / 2, box.y + box.h / 2);
     await expect(page).toHaveURL(new RegExp(`/s/${place.id}$`));
     await expect(page.locator('.sheet').getByRole('heading')).toHaveText(place.title);
     await expect(page.locator('.media-art img')).toHaveAttribute('src', place.art);

@@ -11,11 +11,11 @@ const vendor = JSON.parse(readFileSync(join(here, 'vendor/liberty.json'), 'utf8'
 const out = process.argv[2] ?? join(here, '../../apps/web/public/style/ryokuen.json');
 
 const C = {
-  ground: '#F7F4EC', residential: '#FCFBF7', school: '#F2ECE0', schoolEdge: '#80766A',
-  park: '#A3C986', parkEdge: '#527E53', wood: '#7EB182', grass: '#C0D9A4', pitch: '#B0CD93',
-  water: '#7DCDE6', waterEdge: '#426772',
-  road: '#E3E1DE', major: '#DCDAD7', roadEdge: '#645F59', path: '#D6D0C6',
-  rail: '#2E2C2A', railBed: '#FFFDFC',
+  ground: '#F7F4EC', residential: '#FBF8F0', school: '#F2ECDE', schoolEdge: '#4A4640',
+  park: '#B4DF92', parkEdge: '#3F6340', wood: '#8EC97B', grass: '#CCE7AF', pitch: '#E7D9BF',
+  water: '#78C7EC', waterEdge: '#3B6073',
+  road: '#DFDCD4', major: '#D5D1C8', roadWash: '#EAE7E0', roadEdge: '#4D4944', path: '#E7E3DA',
+  rail: '#262423', railBed: '#FCFBF7',
 };
 const z = (stops) => ['interpolate', ['exponential', 1.5], ['zoom'], ...stops.flat()];
 const notBT = ['match', ['get', 'brunnel'], ['bridge', 'tunnel'], false, true];
@@ -24,21 +24,25 @@ const cls = (...c) => ['match', ['get', 'class'], c, true, false];
 const S = 'openmaptiles';
 const roadPair = (id, classes, w, fill, edge, edgeExtra) => [
   { id: `${id}-casing`, type: 'line', source: S, 'source-layer': 'transportation', filter: ['all', isLine, cls(...classes), ['!=', ['get', 'brunnel'], 'tunnel']],
-    layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': edge, 'line-width': z(w.map(([zz, ww]) => [zz, ww + edgeExtra(zz)])) } },
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-color': edge, 'line-opacity': 0.72, 'line-dasharray': [12, 0.85, 6.5, 0.65], 'line-width': z(w.map(([zz, ww]) => [zz, ww + edgeExtra(zz)])) } },
   { id, type: 'line', source: S, 'source-layer': 'transportation', filter: ['all', isLine, cls(...classes), ['!=', ['get', 'brunnel'], 'tunnel']],
     layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': fill, 'line-width': z(w) } },
+  { id: `${id}-wash`, type: 'line', source: S, 'source-layer': 'transportation', minzoom: 14.5, filter: ['all', isLine, cls(...classes), ['!=', ['get', 'brunnel'], 'tunnel']],
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-color': C.roadWash, 'line-opacity': 0.42, 'line-dasharray': [4.5, 2.2, 2.0, 1.6], 'line-width': z(w.map(([zz, ww]) => [zz, Math.max(0.8, ww * 0.56)])) } },
 ];
-const edge = (zz) => (zz >= 17 ? 1.8 : zz >= 15 ? 1.3 : 0.8);
+const edge = (zz) => (zz >= 17 ? 1.9 : zz >= 15 ? 1.4 : 0.9);
 
 const layers = [
   { id: 'ground', type: 'background', paint: { 'background-color': C.ground } },
   { id: 'residential', type: 'fill', source: S, 'source-layer': 'landuse', filter: cls('residential', 'suburb', 'neighbourhood'), paint: { 'fill-color': ['step', ['zoom'], '#EFE9DB', 14.6, C.residential] } },
   { id: 'school', type: 'fill', source: S, 'source-layer': 'landuse', filter: cls('school', 'university', 'college', 'kindergarten', 'hospital'), paint: { 'fill-color': C.school } },
-  { id: 'school-edge', type: 'line', source: S, 'source-layer': 'landuse', filter: cls('school', 'university', 'college'), paint: { 'line-color': C.schoolEdge, 'line-width': z([[14, 0.6], [16, 0.8], [18, 1.2]]) } },
+  { id: 'school-edge', type: 'line', source: S, 'source-layer': 'landuse', filter: cls('school', 'university', 'college'), layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.schoolEdge, 'line-opacity': 0.7, 'line-dasharray': [7, 1.3, 4, 0.9], 'line-width': z([[14, 0.7], [16, 1.0], [18, 1.4]]) } },
   { id: 'grass', type: 'fill', source: S, 'source-layer': 'landcover', filter: cls('grass', 'farmland'), paint: { 'fill-color': C.grass } },
   { id: 'wood', type: 'fill', source: S, 'source-layer': 'landcover', filter: cls('wood', 'forest'), paint: { 'fill-color': C.wood } },
   { id: 'park', type: 'fill', source: S, 'source-layer': 'park', filter: ['match', ['geometry-type'], ['Polygon', 'MultiPolygon'], true, false], paint: { 'fill-color': C.park } },
-  { id: 'park-edge', type: 'line', source: S, 'source-layer': 'park', paint: { 'line-color': C.parkEdge, 'line-width': z([[14, 0.55], [18, 1.3]]) } },
+  { id: 'park-edge', type: 'line', source: S, 'source-layer': 'park', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': C.parkEdge, 'line-opacity': 0.72, 'line-dasharray': [8, 1.4, 4.5, 1.0], 'line-width': z([[14, 0.65], [18, 1.4]]) } },
   { id: 'pitch', type: 'fill', source: S, 'source-layer': 'landuse', filter: cls('pitch', 'stadium', 'playground'), paint: { 'fill-color': C.pitch } },
   { id: 'water', type: 'fill', source: S, 'source-layer': 'water', filter: ['!=', ['get', 'brunnel'], 'tunnel'], paint: { 'fill-color': C.water, 'fill-outline-color': C.waterEdge } },
   { id: 'waterway-edge', type: 'line', source: S, 'source-layer': 'waterway', filter: ['!=', ['get', 'brunnel'], 'tunnel'], paint: { 'line-color': C.waterEdge, 'line-width': z([[13, 1.8], [18, 7.6]]) } },

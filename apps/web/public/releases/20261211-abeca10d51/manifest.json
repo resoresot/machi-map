@@ -1,0 +1,13 @@
+{
+ "schemaVersion": 1,
+ "releaseId": "20261211-abeca10d51",
+ "regionId": "ryokuentoshi",
+ "publishedAt": "2026-12-11T01:14:26.012Z",
+ "snapshotPath": "releases/20261211-abeca10d51/release.json",
+ "snapshotSha256": "19ca05e065a203b0ff638247b76d3b9ab2f7a143eae49db95e275fc12672f667",
+ "counts": {
+  "spots": 73,
+  "features": 4,
+  "assets": 194
+ }
+}

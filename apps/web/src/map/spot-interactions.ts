@@ -24,6 +24,8 @@ export function bindSpotInteractions(map: Map, selection: () => SpotSelection) {
     const pin = displayed.find(({ id }) => id === pinId);
     // Sprite canvases have transparent edges. Match the bounds of the painted artwork.
     const exact = displayed.filter((bounds) => distanceFromArtwork(bounds, x, y) === 0);
+    // A 44px button can extend over a neighbour. A painted hit wins over its transparent margin.
+    const primary = pin && exact.includes(pin) ? pin : exact.at(-1) ?? pin;
     const buildings = new Set([...exact, ...(pin ? [pin] : [])].map(({ building }) => building).filter(Boolean));
     const candidates = artwork.filter((bounds) => exact.includes(bounds) ||
       (hidden?.has(bounds.id) && (
@@ -31,14 +33,14 @@ export function bindSpotInteractions(map: Map, selection: () => SpotSelection) {
         (bounds.building && buildings.has(bounds.building))
       )));
     if (pin && !exact.includes(pin) && candidates.some(({ id }) => hidden?.has(id))) candidates.push(pin);
-    if (candidates.length > 1 && onSelectMany) {
+    if (primary && candidates.length > 1 && onSelectMany) {
       onFacility?.(null);
-      onSelectMany(candidates.map(({ id }) => id));
+      onSelectMany([...new Set([primary.id, ...candidates.map(({ id }) => id)])]);
       return;
     }
-    if (exact[0]) {
+    if (primary) {
       onFacility?.(null);
-      onSelect(exact[0].id, pinId ? { direct: true } : undefined);
+      onSelect(primary.id, pinId ? { direct: true } : undefined);
       return;
     }
     if (pinId && !hidden?.has(pinId)) {

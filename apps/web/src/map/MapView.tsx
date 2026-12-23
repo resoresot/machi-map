@@ -17,9 +17,10 @@ import { type SeasonMode } from '../lib/season';
 import { addSceneryImage, availableScenery, availableTreeImage, LEGACY_SCENERY_IDS, HERO_TREE_ID, HERO_TREE_SCALE, RESIDENTIAL_TREE_SIZE, SCENERY_IDS, sceneryIconSize, STREET_TREE_ID, STREET_TREE_SCALE, TREE_IDS, TREE_SCALE, WINTER_TREE_IDS } from './scenery';
 import { buildBuildingMesh, type CampusFootprints } from './building-mesh';
 import { BUILDINGS_LAYER_ID, BuildingsLayer } from './buildings-layer';
-import { facilityAt, facilityFootprints, type FacilityTag } from './facility-tags';
+import { groundMetresToPixels } from './geographic-size';
+import { facilityTagPoint, facilityAt, facilityFootprints, type FacilityTag } from './facility-tags';
 import { bindSpotInteractions } from './spot-interactions';
-import { hiddenSpotIds, type SpotArtwork } from './spot-collisions';
+import { REN_IDS, renOffsets, spotPriority, hiddenSpotIds, type SpotArtwork } from './spot-collisions';
 import { loadSpotImages } from './spot-images';
 import { addTerrainStyle, loadHeightGrid, SHADE_LAYER, SHADE_SOURCE, TERRAIN_EXAGGERATION, TERRAIN_SOURCE, type Position } from './terrain';
 import { buildingSpotAnchors, FIXED_STREET_IDS, SEPARATE_SPOT_TOUCH_PX } from './spot-anchors';
@@ -28,11 +29,17 @@ import { addSunStageEntranceStyle } from './sunstage-entrance';
 import { addNurseryYards } from './nursery-yards';
 import { addFerrisCedarImages, FERRIS_CEDAR, LANDMARK_TREES, LANDMARK_TREE_SIZE } from './landmark-trees';
 import { STATION_EAST_ISLAND, STATION_TREES } from './station-trees';
-import { addHouseImage, detachedHouseFilter, HOUSE_ASSET_IDS, HOUSE_ICON_OPACITY, HOUSE_ICON_SIZE, houseIcon } from './houses';
+import { addHouseImage, HOUSE_ASSET_IDS, HOUSE_ICON_OPACITY, HOUSE_ICON_SIZE, houseIcon } from './houses';
+import { addResidentialHouseLayer, displayedWatercolorSeason, isWatercolorAsset, loadWatercolorImage, spriteAssetId, watercolorAssetIds, watercolorUrl } from './watercolor';
+import type { MansionPoint } from './mansion-points';
+import { CAR_ASSET_IDS, carIcon, mansionFeatures, NURSERY_SCHOOL_ASSET_IDS, NURSERY_SCHOOL_FEATURES, NURSERY_SCHOOL_SIZE, nurseryDisplayIcon, PARKING_CAR_SIZE, PARKING_CARS } from './parking-cars';
+import { LANDMARK_BUILDING_ASSET_IDS, LANDMARK_BUILDING_FEATURES, LANDMARK_BUILDING_SIZE, LANDMARK_OFFSET, landmarkBuildingIcon } from './landmark-buildings';
+import { applyHanddrawnMapTextures } from './map-textures';
 import { STATION_ICON_POSITION, VIADUCT_MIN_ZOOM, type RailData } from './rail';
 
 type ScreenPoint = { x: number; y: number };
 type SpotPin = ScreenPoint & { id: string; building?: string; centered: boolean; w: number; h: number; keyboard: boolean };
+declare const __MANSION_POINTS__: MansionPoint[];
 const STATION_ID = 'ryokuentoshi-station';
 const STREET_IDS = new Set<string>(FIXED_STREET_IDS);
 const layoutPosition = (id: string, x: number, y: number) => ({
@@ -80,13 +87,13 @@ type PaintProp = 'background-color' | 'fill-color' | 'line-color';
 const SEASON_PALETTE: Record<SeasonMode, Record<string, [PaintProp, string]>> = {
   normal: {
     ground: ['background-color', '#F7F4EC'],
-    school: ['fill-color', '#F2ECE0'],
-    'school-edge': ['line-color', '#80766A'],
+    school: ['fill-color', '#F6F4EE'],
+    'school-edge': ['line-color', '#3B3A38'],
   },
   christmas: {
-    ground: ['background-color', '#F7F1E7'],
-    school: ['fill-color', '#F2E7D7'],
-    'school-edge': ['line-color', '#92785C'],
+    ground: ['background-color', '#F8F4EC'],
+    school: ['fill-color', '#F4EEE4'],
+    'school-edge': ['line-color', '#3E3A36'],
   },
 };
 
@@ -161,20 +168,22 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
     const spotPosition = (spot: PublicSpot) => buildingAnchors.get(spot.id)?.position ??
       (spot.id === STATION_ID ? STATION_ICON_POSITION : spot.position);
     focusPositionRef.current = spotPosition;
-    // Later DOM siblings paint in front, so use geographic south even when the map rotates.
+    const zoom = Math.min(r.camera.zoom, 16.32);
+    const pitch = Math.min(r.camera.pitch, 32);
+    // Later siblings paint in front. Keep landmarks visible, then order geographically.
     const paintOrder = [...release.spots].sort((a, b) =>
-      spotPosition(b)[1] - spotPosition(a)[1] || a.id.localeCompare(b.id));
+      spotPriority(a.id) - spotPriority(b.id) || spotPosition(b)[1] - spotPosition(a)[1] || a.id.localeCompare(b.id));
     const animateIn = !is2D.current && !reduceMotion() && !live.current.parentingVenue && !live.current.selectedId && !live.current.categoryFiltered;
     const map = new maplibregl.Map({
       container: el.current!, style: withBase('/style/ryokuen.json'),
-      center: r.camera.home ?? r.center, zoom: animateIn ? r.camera.zoom - 0.6 : r.camera.zoom, pitch: is2D.current ? 0 : (animateIn ? 30 : r.camera.pitch), bearing: r.camera.bearing,
+      center: r.camera.home ?? r.center, zoom: animateIn ? zoom - 0.6 : zoom, pitch: is2D.current ? 0 : pitch, bearing: r.camera.bearing,
       minZoom: r.camera.minZoom, maxZoom: r.camera.maxZoom, maxPitch: 60, dragRotate: true, touchPitch: !is2D.current, pitchWithRotate: false, bearingSnap: 7,
       pixelRatio: Math.min(window.devicePixelRatio || 1, 2),
       attributionControl: false, fadeDuration: 150,
       canvasContextAttributes: { preserveDrawingBuffer: /[?&]capture=1/.test(location.search) },
     });
     // the station sits a little below the middle: the view looks north along 四季の径 rather than at the reservoir
-    map.setPadding({ top: Math.round((el.current?.clientHeight ?? 700) * 0.32), bottom: 0, left: 0, right: 0 });
+    map.setPadding({ top: Math.round((el.current?.clientHeight ?? 700) * 0.25), bottom: 0, left: 0, right: 0 });
     map.jumpTo({ center: r.camera.home ?? r.center });
     // MapLibre prepends controls in the bottom corners, so add the scale last.
     map.addControl(new maplibregl.AttributionControl({ compact: false, customAttribution: '' }), 'bottom-left');
@@ -271,7 +280,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       map.setLayoutProperty(SHADE_LAYER, 'visibility', enabled ? 'visible' : 'none');
     };
 
-    function anchorForSpot(spot: PublicSpot) {
+    function projectSpot(spot: PublicSpot) {
       const anchor = buildingAnchors.get(spot.id);
       if (anchor) {
         const altitude = anchor.height + (map.getTerrain() ? (terrainGrid?.heightAt(anchor.ground) ?? 0) * TERRAIN_EXAGGERATION : 0);
@@ -283,6 +292,21 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         if (roof) return roof;
       }
       return map.project(spotPosition(spot));
+    }
+
+    // Project on every camera update, including pinch, terrain changes and bearing.
+    function anchorForSpot(spot: PublicSpot): ScreenPoint {
+      const point = projectSpot(spot);
+      if (!REN_IDS.includes(spot.id)) return point;
+      const pair = REN_IDS.flatMap(id => {
+        const item = spotsById.current.get(id);
+        if (!item || !live.current.visibleIds.has(id)) return [];
+        const projected = item === spot ? point : projectSpot(item);
+        const { w, h, anchorY, offsetY } = spotMetrics(item, projected);
+        return [{ id, x: projected.x - w / 2, y: projected.y - h * anchorY + offsetY, w, h }];
+      });
+      const shift = renOffsets(pair).get(spot.id);
+      return shift ? { x: point.x + shift.x, y: point.y + shift.y } : point;
     }
 
     const usesClosePin = (spot: PublicSpot) => buildingAnchors.has(spot.id) || STREET_IDS.has(spot.id) ||
@@ -306,6 +330,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
     }
 
     let artworkSeason: SeasonMode | undefined;
+    let buildingArtworkSeason: SeasonMode | undefined;
     const applySeason = (mode: SeasonMode) => {
       if (!map.getLayer('trees')) return;
       if (artworkSeason && artworkSeason !== mode) {
@@ -314,12 +339,17 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         }
       }
       artworkSeason = mode;
+      buildingArtworkSeason = displayedWatercolorSeason(id => map.hasImage(id), mode, buildingArtworkSeason);
       const pal = SEASON_PALETTE[mode];
       for (const [layer, [prop, val]] of Object.entries(pal)) {
         if (map.getLayer(layer)) map.setPaintProperty(layer, prop, val);
       }
       const isXmas = mode === 'christmas';
-      if (map.getLayer('house-symbols')) map.setLayoutProperty('house-symbols', 'icon-image', houseIcon(map, mode));
+      if (map.getLayer('house-symbols')) map.setLayoutProperty('house-symbols', 'icon-image', houseIcon(map, buildingArtworkSeason));
+      if (map.getLayer('non-sunstage-mansions')) map.setLayoutProperty('non-sunstage-mansions', 'icon-image', houseIcon(map, buildingArtworkSeason));
+      if (map.getLayer('nursery-school-sprites')) map.setLayoutProperty('nursery-school-sprites', 'icon-image', nurseryDisplayIcon(map));
+      if (map.getLayer('landmark-building-sprites')) map.setLayoutProperty('landmark-building-sprites', 'icon-image', landmarkBuildingIcon(map, buildingArtworkSeason));
+      if (map.getLayer('parking-cars')) map.setLayoutProperty('parking-cars', 'icon-image', carIcon(map));
       setShikiTreeSeason(map, mode);
       buildings?.setSeason(mode);
       map.setLayoutProperty('trees', 'icon-image', treeIcon(map, mode));
@@ -404,13 +434,18 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
     const layoutFacility = () => {
       const tag = facilityRef.current;
       if (!tag) { setFacility(null); return; }
+      const distance = ([lng, lat]: number[]) => Math.hypot((lng - tag.position[0]) * 90700, (lat - tag.position[1]) * 110540);
+      const sprite = NURSERY_SCHOOL_FEATURES.features
+        .filter(f => f.properties.id.startsWith(tag.subtitle === '保育園' ? 'deco.nursery.' : 'deco.school.'))
+        .sort((a, b) => distance(a.geometry.coordinates) - distance(b.geometry.coordinates))[0];
       const point = rememberAnchor('facility-tag', () => {
-        const { x, y } = map.project(tag.position);
+        const tap = map.project(tag.position);
+        const picture = map.project(sprite.geometry.coordinates as Position);
+        const image = map.getImage(sprite.properties.id)?.data;
+        const pictureHeight = groundMetresToPixels(sprite.properties.w, map.getZoom()) * (image ? image.height / image.width : 1);
         const width = map.getCanvas().clientWidth - live.current.rightPadding;
         const height = map.getCanvas().clientHeight - live.current.bottomPadding;
-        if (x < 0 || y < 0 || x > width || y > height) return { x: -300, y: -100 };
-        const margin = Math.min(128, width / 2);
-        return { x: Math.max(margin, Math.min(width - margin, x)), y: Math.max(68, y) };
+        return facilityTagPoint(tap, { width, height }, { x: picture.x, y: picture.y, height: pictureHeight });
       });
       setFacility({ ...tag, ...point });
     };
@@ -445,31 +480,62 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
     let styleGeneration = 0;
     let images: ReturnType<typeof loadSpotImages> | undefined;
     let imageFrame = 0;
-    const currentHouseAssets = (mode: SeasonMode) =>
-      HOUSE_ASSET_IDS.filter((id) => id.endsWith('.christmas') === (mode === 'christmas'));
+    const currentHouseAssets = (mode: SeasonMode) => [
+      ...watercolorAssetIds(mode),
+      ...HOUSE_ASSET_IDS.filter(id => !isWatercolorAsset(id) && id.endsWith('.christmas') === (mode === 'christmas')),
+    ];
     const currentTreeAssets = (mode: SeasonMode) =>
       mode === 'christmas' ? [...WINTER_TREE_IDS, ...WINTER_SHIKI_IDS] : [...TREE_IDS, STREET_TREE_ID];
-    map.on('styleimagemissing', ({ id }) => images?.missing(id.replace(/:small$/, '')));
-    map.on('webglcontextlost', () => { styleGeneration++; images?.dispose(); });
+    map.on('styleimagemissing', ({ id }) => images?.missing(spriteAssetId(id)));
+    const cancelImageRefresh = () => {
+      cancelAnimationFrame(imageFrame);
+      imageFrame = 0;
+    };
+    map.on('webglcontextlost', () => {
+      styleGeneration++;
+      images?.dispose();
+      cancelImageRefresh();
+    });
     map.on('style.load', () => {
       const generation = ++styleGeneration;
       window.clearTimeout(failTimer);
       images?.dispose();
+      cancelImageRefresh();
+      artworkSeason = undefined;
+      buildingArtworkSeason = undefined;
       const isCurrentStyle = () => !abort.signal.aborted && styleGeneration === generation;
       const restoring = !!map.getLayer('trees');
       railIn3D = undefined;
-      const houseAssets = new Set<string>(HOUSE_ASSET_IDS);
+      void applyHanddrawnMapTextures(map, isCurrentStyle);
+      const houseAssets = new Set<string>([...HOUSE_ASSET_IDS, ...watercolorAssetIds('normal'), ...watercolorAssetIds('christmas'), ...CAR_ASSET_IDS, ...NURSERY_SCHOOL_ASSET_IDS, ...LANDMARK_BUILDING_ASSET_IDS]);
       const scenery = new Set([...SCENERY_IDS, ...WINTER_TREE_IDS, ...WINTER_SHIKI_IDS, ...Object.values(LEGACY_SCENERY_IDS), ...houseAssets]);
       const hasArtwork = (id: string) => map.hasImage(id);
-      const known = (ids: Iterable<string>) => [...ids].filter((id) => assetById(release, id));
+      const known = (ids: Iterable<string>) => [...ids].filter((id) => isWatercolorAsset(id) || assetById(release, id));
       const mode = live.current.season;
-      const startupScenery = [...currentTreeAssets(mode), ...currentHouseAssets(mode)];
-      images = loadSpotImages([], restoring ? known(startupScenery) : [], async (id) => {
+      const startupScenery = (season: SeasonMode) => [
+        ...currentTreeAssets(season), ...currentHouseAssets(season), ...CAR_ASSET_IDS, ...NURSERY_SCHOOL_ASSET_IDS,
+        ...LANDMARK_BUILDING_ASSET_IDS.filter(id => !isWatercolorAsset(id)),
+      ];
+      images = loadSpotImages([], restoring ? known(startupScenery(mode)) : [], async (id) => {
+        if (isWatercolorAsset(id)) {
+          const local = watercolorUrl(id);
+          if (!local) throw new Error(`Missing watercolor: ${id}`);
+          const img = await loadWatercolorImage(local);
+          if (isCurrentStyle() && !hasArtwork(id)) addHouseImage(map, id, img);
+          return;
+        }
         const a = assetById(release, id)!;
         const isHero = id === HERO_TREE_ID || id === `${HERO_TREE_ID}.christmas` || id === LEGACY_SCENERY_IDS[HERO_TREE_ID];
-        const img = await map.loadImage(!isHero && !houseAssets.has(id) ? a.url : a.url2x);
+        const detailed = LANDMARK_BUILDING_ASSET_IDS.includes(id) || NURSERY_SCHOOL_ASSET_IDS.some(asset => asset === id);
+        const url = !isHero && !houseAssets.has(id) ? a.url : a.url2x;
+        const [img, facade] = await Promise.all([
+          detailed && a.detailUrl ? map.loadImage(a.detailUrl).catch(() => map.loadImage(url)) : map.loadImage(url),
+          id === 'building.ryokuen-east-loggia-south.v1'
+            ? loadWatercolorImage(new URL('./watercolor/loggia-south-windows.svg', import.meta.url).href).catch(() => undefined)
+            : undefined,
+        ]);
         if (!isCurrentStyle() || hasArtwork(id)) return;
-        if (houseAssets.has(id)) addHouseImage(map, id, img.data);
+        if (houseAssets.has(id)) addHouseImage(map, id, img.data, facade);
         else if (WINTER_SHIKI_IDS.includes(id)) addShikiWinterImage(map, id, img.data);
         else addSceneryImage(map, id, img.data, isHero);
       }, (id) => isCurrentStyle() && hasArtwork(id), () => {
@@ -490,7 +556,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         return;
       }
       // Give the first interactive pictures a frame before terrain, building
-      // meshes and neighbourhood tiles compete for the same map workers.
+      // meshes and the remaining scenery compete for the same map workers.
       const foreground = new Promise<void>((resolve) => {
         const finish = () => {
           window.clearInterval(check);
@@ -507,8 +573,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       });
       void foreground.then(() => {
         if (!isCurrentStyle()) return;
-        for (const id of known(startupScenery)) images?.missing(id);
-        if (map.getLayer('house-symbols')) map.setLayoutProperty('house-symbols', 'visibility', 'visible');
+        for (const id of known(startupScenery(live.current.season))) images?.missing(id);
         for (const [id, name] of [['residential-trees', 'residential-trees'], ['greenery', 'greenery'], ['xmas-hero-trees', 'xmas_trees']]) {
           map.getSource<maplibregl.GeoJSONSource>(id)?.setData(withBase(`/data/scenery/${name}.geojson`));
         }
@@ -556,15 +621,25 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       map.addLayer({ id: 'shiki-lights', type: 'line', source: 'shiki', filter: ['all', ['!=', ['get', 'underpass'], true], ['!=', ['get', 'approach'], true]], layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: { 'line-color': '#FFE488', 'line-width': ['interpolate', ['linear'], ['zoom'], 14, 2.2, 16, 3.8, 18, 6.5], 'line-dasharray': [0.1, 2.2], 'line-opacity': 0 } });
       addShikiCorridorStyle(map, undefined, live.current.season);
-      map.addSource('houses', {
-        type: 'vector',
-        url: withBase('/data/scenery/house-tiles/tiles.json'),
-        tiles: [withBase('/data/scenery/house-tiles/{z}/{x}/{y}.pbf')],
-      });
-      map.addLayer({ id: 'house-symbols', type: 'symbol', source: 'houses', 'source-layer': 'houses',
-        filter: detachedHouseFilter(release.spots.map(spotPosition)),
-        layout: { ...SCENERY_LAYOUT, visibility: 'none', 'icon-image': houseIcon(map, live.current.season), 'icon-size': HOUSE_ICON_SIZE },
+      addResidentialHouseLayer(map, release.spots.map(spotPosition), mode, SCENERY_LAYOUT,
+        withBase('/data/scenery/house-tiles'), id => images?.missing(id),
+        __MANSION_POINTS__.map(([lon, lat]) => [lon, lat]));
+      map.addSource('non-sunstage-mansions', { type: 'geojson', data: mansionFeatures(__MANSION_POINTS__) });
+      map.addLayer({ id: 'non-sunstage-mansions', type: 'symbol', source: 'non-sunstage-mansions', minzoom: 13,
+        layout: { ...SCENERY_LAYOUT, 'icon-image': houseIcon(map, mode), 'icon-size': HOUSE_ICON_SIZE },
         paint: { 'icon-opacity': HOUSE_ICON_OPACITY } });
+      map.addSource('nursery-school-sprites', { type: 'geojson', data: NURSERY_SCHOOL_FEATURES });
+      map.addLayer({ id: 'nursery-school-sprites', type: 'symbol', source: 'nursery-school-sprites', minzoom: 14.4,
+        layout: { ...SCENERY_LAYOUT, 'icon-image': nurseryDisplayIcon(map), 'icon-size': NURSERY_SCHOOL_SIZE },
+        paint: { 'icon-opacity': ['case', ['==', ['get', 'id'], 'deco.nursery.shogakukan.v1'], 0.82, 0.9] } });
+      map.addSource('landmark-building-sprites', { type: 'geojson', data: LANDMARK_BUILDING_FEATURES });
+      map.addLayer({ id: 'landmark-building-sprites', type: 'symbol', source: 'landmark-building-sprites', minzoom: 14.2,
+        layout: { ...SCENERY_LAYOUT, 'icon-image': landmarkBuildingIcon(map, mode), 'icon-size': LANDMARK_BUILDING_SIZE, 'icon-offset': LANDMARK_OFFSET },
+        paint: { 'icon-opacity': 0.86 } });
+      map.addSource('parking-cars', { type: 'geojson', data: PARKING_CARS });
+      map.addLayer({ id: 'parking-cars', type: 'symbol', source: 'parking-cars', minzoom: 15.2,
+        layout: { ...SCENERY_LAYOUT, 'icon-image': carIcon(map), 'icon-size': PARKING_CAR_SIZE },
+        paint: { 'icon-opacity': 0.96 } });
       map.addSource('sunstage-grounds', { type: 'geojson', data: sunStageGrounds as FeatureCollection });
       map.addLayer({ id: 'sunstage-water', type: 'fill', source: 'sunstage-grounds', minzoom: 15,
         filter: ['==', ['get', 'kind'], 'pond'],
@@ -614,6 +689,10 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
           'icon-image': availableScenery(map, HERO_TREE_ID), 'icon-size': sceneryIconSize(HERO_TREE_SCALE) },
         paint: { 'icon-opacity': 0 } });
       addNurseryYards(map, 'landmark-trees');
+      // Bottom-anchored building illustrations must occlude trees behind their roofs.
+      for (const layer of ['non-sunstage-mansions', 'nursery-school-sprites', 'landmark-building-sprites', 'parking-cars']) {
+        map.moveLayer(layer);
+      }
       addBuildings();
       applySeason(live.current.season);
       pickSpotRef.current = bindSpotInteractions(map, () => ({
@@ -634,7 +713,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
       relayout();
       requestAnimationFrame(() => {
         if (!animateIn || live.current.parentingVenue || live.current.categoryFiltered || live.current.selectedId || fitView.current) return;
-        map.easeTo({ zoom: r.camera.zoom, pitch: r.camera.pitch, duration: 1500, easing: (t) => 1 - Math.pow(1 - t, 3) });
+        map.easeTo({ zoom, pitch, duration: 1500, easing: (t) => 1 - Math.pow(1 - t, 3) });
       });
     });
 
@@ -789,7 +868,7 @@ export const MapView = forwardRef<MapHandle, Props>(function MapView(props, ref)
         const map = mapRef.current; if (!map) return is2D.current;
         is2D.current = !is2D.current;
         syncTerrainRef.current();
-        map.easeTo({ pitch: is2D.current ? 0 : release.region.camera.pitch, duration: reduceMotion() ? 0 : 500 });
+        map.easeTo({ pitch: is2D.current ? 0 : Math.min(release.region.camera.pitch, 32), duration: reduceMotion() ? 0 : 500 });
         return is2D.current;
       },
       locate() {

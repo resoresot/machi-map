@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="580" height="380" viewBox="0 0 580 380">
+  <defs>
+    <!-- Slightly uneven ink edges and pigment density on the paper. -->
+    <filter id="paper" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".045 .09" numOctaves="3" seed="12" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3" xChannelSelector="R" yChannelSelector="G" result="ink"/>
+      <feColorMatrix in="grain" values="0.5 0 0 0 0.45  0.5 0 0 0 0.43  0.5 0 0 0 0.42  0 0 0 0 0.085"/>
+      <feComposite in2="ink" operator="atop"/>
+    </filter>
+    <linearGradient id="stucco" x2=".4" y2="1">
+      <stop stop-color="#fffdf4"/><stop offset=".53" stop-color="#f9edda"/><stop offset="1" stop-color="#fff5df"/>
+    </linearGradient>
+    <linearGradient id="tile" x2=".7" y2="1">
+      <stop stop-color="#fbf8f2"/><stop offset=".55" stop-color="#eae3dc"/><stop offset="1" stop-color="#fffdf6"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="1" y2=".35">
+      <stop stop-color="#ccc6cf"/><stop offset="1" stop-color="#f4eee8"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#87bada"/><stop offset=".6" stop-color="#afe1fc"/><stop offset="1" stop-color="#d0edff"/>
+    </linearGradient>
+    <g id="pane" stroke-width="2.3">
+      <path fill="url(#glass)" d="M0 1Q19 -.4 43 0L42.6 24Q23 23 1 24Z"/>
+      <path stroke="white" stroke-width="4" opacity=".85" d="M7 13l8-7m4 1 1-1"/>
+    </g>
+    <g id="pair">
+      <use xlink:href="#pane"/>
+      <use xlink:href="#pane" transform="translate(60 0) rotate(.8 22 12)"/>
+    </g>
+    <g id="light">
+      <path fill="url(#glass)" d="M0 74L15 0 173 1 181 74Z"/>
+      <path fill="none" stroke="#52758c" stroke-width="1.6" d="M46 2l-8 70M80 1l-3 72M112 1l2 72M144 2l5 71"/>
+      <path fill="none" d="M10 18l164 1M7 37l169-1M4 55q82 1 174 0"/>
+      <path stroke="white" opacity=".9" stroke-width="5" d="M22 30l12-7M18 50l13-8m6 0 3-2m87 28 12-8m14-30 8-5"/>
+    </g>
+    <path id="pier" d="M0 0l2 44 12 1L15 0Z"/>
+    <g id="wash" stroke="#fff" opacity=".58" fill="none">
+      <path stroke-width="8" d="M0 31L44 3M16 33L66 0M46 24l26-17"/>
+      <path stroke-width="4" d="M3 20L19 9m59-7 5-3"/>
+    </g>
+  </defs>
+  <g filter="url(#paper)" stroke="#302318" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="url(#stucco)">
+    <!-- Recessed arcade behind the three volumes -->
+    <path fill="url(#shade)" d="M23 215L520 174 509 333 319 331 302 314 22 302Z"/>
+    <path fill="#b0a7a3" stroke="none" opacity=".56" d="M21 272l479 9-8 44-178 4-20-20-273-20Z"/>
+    <use xlink:href="#pier" x="18" y="269"/>
+    <use xlink:href="#pier" x="120" y="271"/>
+    <use xlink:href="#pier" x="164" y="301"/>
+    <use xlink:href="#pier" x="306" y="309"/>
+    <use xlink:href="#pier" x="406" y="329"/>
+    <use xlink:href="#pier" x="520" y="332"/>
+    <!-- West wing, inset roof lantern -->
+    <path fill="url(#shade)" d="M140 178L175 74 178 167 140 273Z"/>
+    <path d="M3 179L142 178 140 274Q78 272 10 274Z"/>
+    <path fill="url(#tile)" d="M3 179L32 74 175 73 142 178Q85 180 3 179Z"/>
+    <use xlink:href="#light" transform="translate(19 75) scale(.64 .94)"/>
+    <path d="M114 159l28 1 1-33-28-1Z"/>
+    <path fill="url(#shade)" d="M142 160l19-57-1-31-17 55Z"/>
+    <path fill="url(#tile)" d="M114 126l18-54 28 0-17 55Z"/>
+    <path fill="url(#glass)" stroke-width="2" d="M119 136h18v15h-18Z"/>
+    <use xlink:href="#pair" x="21" y="194"/>
+    <use xlink:href="#pair" x="23" y="235"/>
+    <use xlink:href="#wash" transform="translate(39 151) scale(.55)"/>
+    <!-- Central glazed hall and stair under the projecting gallery -->
+    <path d="M350 86L358 33 408 32 416 109 350 117Z"/>
+    <use xlink:href="#pane" x="362" y="46"/>
+    <path fill="url(#tile)" d="M150 210L187 63 385 61 419 209Z"/>
+    <use xlink:href="#light" transform="translate(214 62) scale(.99 1.15)"/>
+    <path d="M162 170L224 171 225 127 161 127Z"/>
+    <path fill="url(#tile)" d="M161 127L180 61 238 60 225 127Z"/>
+    <use xlink:href="#pane" x="172" y="137"/>
+    <use xlink:href="#wash" x="229" y="162"/>
+    <path d="M151 209Q261 211 411 208L407 259 155 260Z"/>
+    <use xlink:href="#pair" x="163" y="222"/>
+    <use xlink:href="#pair" x="283" y="221"/>
+    <path d="M156 260L397 259 394 307 157 308Z"/>
+    <path fill="url(#glass)" d="M166 271L374 270 374 294 166 295Z"/>
+    <path fill="none" stroke-width="2" d="M208 272v22m41-23v22m42-22v22m42-22v22"/>
+    <path fill="#e6d9c9" d="M180 338l55-40 35 0-57 43Z"/>
+    <path stroke-width="2" d="M193 330l31 2m-20-10 31 2m-19-11 32 2m-21-10 31 1"/>
+    <!-- Stepped east return and taller corner bay -->
+    <path fill="url(#shade)" d="M536 188L577 28 565 150 536 337Z"/>
+    <path fill="url(#tile)" d="M398 187L431 76 480 75 477 4 551 3 577 28 536 188Z"/>
+    <path fill="url(#glass)" d="M476 4l75-1 8 24-80 2Z"/>
+    <path stroke-width="2" d="M501 5l2 22m22-22 3 20"/>
+    <path d="M399 188L538 187 536 337Q479 335 399 337Z"/>
+    <path d="M457 109L521 110 520 186 457 187Z"/>
+    <path fill="url(#shade)" d="M521 110L577 28 571 91 520 186Z"/>
+    <path fill="url(#tile)" d="M457 109L489 28 577 28 521 110Z"/>
+    <use xlink:href="#wash" transform="translate(482 49) rotate(-9) scale(.8)"/>
+    <use xlink:href="#pane" x="467" y="118"/>
+    <use xlink:href="#pane" x="467" y="153"/>
+    <use xlink:href="#pair" x="416" y="204"/>
+    <use xlink:href="#pair" x="417" y="250"/>
+    <use xlink:href="#pair" x="416" y="296"/>
+    <path fill="url(#tile)" d="M284 239L292 173 396 171 415 238Z"/>
+    <path d="M284 239Q354 237 415 238L413 331 286 330Z"/>
+    <use xlink:href="#wash" transform="translate(310 186) scale(.85)"/>
+    <use xlink:href="#pair" x="295" y="251"/>
+    <use xlink:href="#pair" x="296" y="292"/>
+  </g>
+</svg>

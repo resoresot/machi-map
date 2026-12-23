@@ -1,9 +1,11 @@
 import { readFileSync } from 'node:fs';
-import { MercatorCoordinate } from 'maplibre-gl';
+import { MercatorCoordinate, type CustomRenderMethodInput, type Map as MapLibreMap } from 'maplibre-gl';
 import { describe, expect, it } from 'vitest';
-import { BUILDING_VERTEX_FLOATS, buildBuildingMesh, SCENERY_ORIGIN, selectedCampusFootprints, SUNSTAGE_BLOCKS, type CampusFootprints, type HousePoints } from '../../apps/web/src/map/building-mesh';
+import { BUILDING_VERTEX_FLOATS, Material, buildBuildingMesh, SCENERY_ORIGIN, selectedCampusFootprints, SUNSTAGE_BLOCKS, type CampusFootprints, type HousePoints } from '../../apps/web/src/map/building-mesh';
 import { BUILDINGS_LAYER_ID, BuildingsLayer, LANDMARK_OPACITY } from '../../apps/web/src/map/buildings-layer';
+import { BUILDINGS_VERTEX_SHADER } from '../../apps/web/src/map/buildings-shaders';
 import { METRES_PER_LAT, METRES_PER_LON, RETAIL_BUILDINGS, STATION_BUILDINGS } from '../../apps/web/src/map/station-buildings';
+import { LANDMARK_BUILDING_ASSET_IDS, LANDMARK_BUILDING_FEATURES } from '../../apps/web/src/map/landmark-buildings';
 import { buildingClearance } from '../../apps/web/src/map/scenery';
 import type { RailData } from '../../apps/web/src/map/rail';
 
@@ -25,6 +27,64 @@ const distanceTo = ([x, y]: number[], [lon, lat]: number[]) => {
 };
 
 describe('background building meshes', () => {
+  it('uses the same terrain depth correction in both translucent draws, without lifting their projected height', () => {
+    const layer = new BuildingsLayer({
+      vertices: new Float32Array(0), opaqueCount: 3, translucentCount: 6, railCount: 9, stationCount: 3, viaductGround: 0,
+    }, true);
+    const uniforms = new Map<string, number>();
+    const draws: { start: number; count: number; depthOnly: number; heightScale: number; lift: number }[] = [];
+    let zoom = 16.32;
+    let terrain = true;
+    const context = {
+      isContextLost: () => false,
+      getParameter: () => [true, true, true, true],
+      getBufferParameter: () => 0,
+      createShader: () => ({}), createProgram: () => ({}), createBuffer: () => ({}), createVertexArray: () => ({}),
+      getShaderParameter: () => true, getProgramParameter: () => true,
+      getUniformLocation: (_program: unknown, name: string) => name,
+      uniform1f: (name: string, value: number) => uniforms.set(name, value),
+      uniform1i: (name: string, value: number) => uniforms.set(name, value),
+      drawArrays: (_mode: number, start: number, count: number) => draws.push({
+        start, count, depthOnly: uniforms.get('u_depthOnly')!,
+        heightScale: uniforms.get('u_heightScale')!, lift: uniforms.get('u_terrainDepthLift')!,
+      }),
+    };
+    const gl = new Proxy(context, {
+      get: (target, key) => Reflect.get(target, key) ?? (() => {}),
+    }) as unknown as WebGL2RenderingContext;
+    layer.onAdd({ getZoom: () => zoom, getPixelRatio: () => 1, getTerrain: () => terrain, triggerRepaint() {} } as unknown as MapLibreMap, gl);
+    const projection = { defaultProjectionData: { mainMatrix: new Float64Array(16) } } as CustomRenderMethodInput;
+    const draw = () => {
+      draws.length = 0;
+      layer.render(gl, projection);
+      return draws.filter(({ start, count }) => start === 3 && count === 6);
+    };
+
+    const overview = draw();
+    expect(overview.map(({ depthOnly, heightScale }) => [depthOnly, heightScale])).toEqual([[1, 1], [0, 1]]);
+    expect(overview[0].lift / metres).toBeGreaterThan(7);
+    expect(overview[0].lift / metres).toBeLessThanOrEqual(10);
+    expect(overview[1].lift).toBe(overview[0].lift);
+    expect(draws.filter(({ start }) => start !== 3).map(({ lift }) => lift)).toEqual([0, 0]);
+
+    zoom = 17.5;
+    expect(draw()[0].lift).toBeLessThan(overview[0].lift);
+    zoom = 18.5;
+    expect(draw().map(({ lift, heightScale }) => [lift, heightScale])).toEqual([[0, 1], [0, 1]]);
+    zoom = 16.32;
+    layer.setFlat(true);
+    expect(draw().map(({ lift }) => lift)).toEqual([0, 0]);
+    layer.setFlat(false);
+    terrain = false;
+    expect(draw().map(({ lift }) => lift)).toEqual([0, 0]);
+  });
+
+  it('changes only clip-space z using depth from the lifted projection', () => {
+    expect(BUILDINGS_VERTEX_SHADER).toContain('u_matrix[2].zw * u_terrainDepthLift');
+    expect(BUILDINGS_VERTEX_SHADER.match(/gl_Position\.\w+\s*=/g)).toEqual(['gl_Position.z =']);
+    expect(BUILDINGS_VERTEX_SHADER).toContain('liftedDepth.x / liftedDepth.y * gl_Position.w');
+  });
+
   it('excludes ornamental tree points inside rendered building lots', () => {
     const clears = buildingClearance(houses);
     expect(clears([139.5218134, 35.4386365], 8)).toBe(false);
@@ -50,37 +110,37 @@ describe('background building meshes', () => {
     expect(clears([139.5229092, 35.4408755], 0)).toBe(false);
   });
 
-  it('draws the building meshes in a single translucent pass', () => {
+  it('draws the Sun Stage building meshes in a single translucent pass and keeps non-SunStage landmarks as 2D sprites', () => {
     const mesh = buildBuildingMesh(campus, rail);
     expect(new BuildingsLayer(mesh)).toMatchObject({ id: BUILDINGS_LAYER_ID, type: 'custom', renderingMode: '3d' });
     expect(LANDMARK_OPACITY).toBeGreaterThan(0.5);
-    expect(LANDMARK_OPACITY).toBeLessThan(0.8);
+    expect(LANDMARK_OPACITY).toBeLessThan(0.96);
     expect(mesh.vertices.every(Number.isFinite)).toBe(true);
     expect(mesh.opaqueCount).toBeGreaterThan(0);
-    expect(mesh.opaqueCount).toBeLessThan(mesh.translucentCount);
-    const opaque = vertexPositions(mesh, 0, mesh.opaqueCount);
+    expect(mesh.translucentCount).toBeGreaterThan(0);
+    expect(LANDMARK_BUILDING_ASSET_IDS).toHaveLength(19);
+    expect(LANDMARK_BUILDING_FEATURES.features).toHaveLength(19);
     const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
+    // Station retail/Yamamoto buildings are no longer extruded in 3D (rendered as hand-drawn sprites instead).
     for (const { parts } of STATION_BUILDINGS) {
-      for (const { ring } of parts) {
-        const corner = ring[0];
-        expect(translucent.some((point) => point[2] > 0 && distanceTo(point, corner) < 0.03)).toBe(true);
-        expect(opaque.some((point) => distanceTo(point, corner) < 0.03)).toBe(false);
-      }
+      const corner = parts[0].ring[0];
+      expect(translucent.some((point) => point[2] > 0 && distanceTo(point, corner) < 0.03)).toBe(false);
     }
   });
 
-  it('uses the seven Yamamoto geometries, reviewed campuses and nurseries, and the station footprint', () => {
+  it('keeps the seven Yamamoto metadata entries, campus footprints metadata, and the 3D rail/station mesh', () => {
     expect(STATION_BUILDINGS.map(({ name, osmId }) => [name, osmId])).toEqual([
       ['XYSTUS', 11162344], ['PRADO', 11162345], ['AMNIS', 810480583], ['ARCUS', 810480576],
       ['OBERISK', 543224510], ['LOGGIA', 543224512], ['G・F', 810480581],
     ]);
+    expect(RETAIL_BUILDINGS.map(({ osmId }) => osmId)).toEqual([543224505, 543224509, 543224507]);
     expect(new Set(selectedCampusFootprints(campus).map(({ properties }) => properties.campus)))
       .toEqual(new Set(['ferris', 'ryokuen-gakuen', 'nursery']));
     expect(rail.features.filter(({ properties }) => properties.kind === 'station').map(({ properties }) => properties.osm))
       .toEqual([810204724]);
     const meshes = [buildBuildingMesh(), buildBuildingMesh(campus), buildBuildingMesh(campus, rail)];
     expect(meshes[1].opaqueCount).toBe(meshes[0].opaqueCount);
-    expect(meshes[1].translucentCount).toBeGreaterThan(meshes[0].translucentCount);
+    expect(meshes[1].translucentCount).toBe(meshes[0].translucentCount);
     expect(meshes[2].opaqueCount).toBe(meshes[1].opaqueCount);
     expect(meshes[2].translucentCount).toBe(meshes[1].translucentCount);
     expect(meshes[2].railCount).toBeGreaterThan(0);
@@ -88,17 +148,12 @@ describe('background building meshes', () => {
     expect(meshes[2].vertices.length - meshes[1].vertices.length).toBe(meshes[2].railCount * BUILDING_VERTEX_FLOATS);
   });
 
-  it('draws each independent nursery at its real footprint and removes the generic house there', () => {
+  it('removes generic detached house markers at independent nursery footprints', () => {
     const selected = selectedCampusFootprints(campus);
-    const mesh = buildBuildingMesh(campus);
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
     for (const id of [810204681, 909080239, 902248882, 810162034, 823020310]) {
       const feature = selected.find(({ properties }) => properties.osm === id);
       expect(feature?.properties.campus, String(id)).toBe('nursery');
       expect(houses.features.some(({ properties }) => properties.osm === id)).toBe(false);
-      for (const point of feature!.geometry.coordinates[0]) {
-        expect(translucent.some((vertex) => vertex[2] > 3 * metres && distanceTo(vertex, point) < 0.03)).toBe(true);
-      }
     }
   });
 
@@ -110,127 +165,9 @@ describe('background building meshes', () => {
     expect(selected.some(({ properties }) => [543223862, 543224004, 810204699].includes(properties.osm))).toBe(false);
   });
 
-  it('keeps the XYSTUS roof divided into raised wings and lower open terraces', () => {
-    const mesh = buildBuildingMesh();
-    const main = STATION_BUILDINGS.find(({ name }) => name === 'XYSTUS')!.parts[1];
-    const bounds = [139.523435, 35.43932, 139.523751, 35.43957];
-    const terrace = new Set<string>();
-    const roofHeights = new Set<number>();
-    for (let i = mesh.opaqueCount * BUILDING_VERTEX_FLOATS; i < mesh.vertices.length; i += BUILDING_VERTEX_FLOATS) {
-      const [x, y, z, , , flatRoof] = mesh.vertices.subarray(i, i + 6);
-      const { lng, lat } = new MercatorCoordinate(origin.x + x, origin.y + y).toLngLat();
-      if (lng > bounds[0] && lng < bounds[2] && lat > bounds[1] && lat < bounds[3]) {
-        if (flatRoof >= 0) roofHeights.add(Math.round(z / metres));
-        if (flatRoof < 0 && Math.abs(z / metres - 10.65) < 0.05) terrace.add(`${lng},${lat}`);
-      }
-    }
-    expect(main.ring).toHaveLength(4);
-    expect(terrace.size).toBeGreaterThan(2);
-    expect(roofHeights.has(18)).toBe(true);
-    expect(roofHeights.has(19)).toBe(true);
-  });
-
-  it('draws the east community centre and the grocery building at their OSM roof corners', () => {
-    const mesh = buildBuildingMesh();
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    for (const [id, minHeight] of [[292511766, 5], [810162046, 12]]) {
-      const ring = osm.find((element) => element.id === id)!.geometry!.slice(0, -1);
-      for (const { lon, lat } of ring) {
-        expect(translucent.some((point) => point[2] / metres > minHeight && distanceTo(point, [lon, lat]) < 0.03)).toBe(true);
-      }
-    }
-  });
-
-  it('uses the Central Fitness footprint once and gives its roof a raised teal section', () => {
-    const osmWay = 810204690;
-    const ring = osm.find(({ id }) => id === osmWay)!.geometry!.slice(0, -1);
-    const mesh = buildBuildingMesh();
-    const opaque = vertexPositions(mesh, 0, mesh.opaqueCount);
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    const landmarks: { osmWay: number }[] = read('packages/map-style/scenery-landmarks.json');
-    expect(landmarks.filter((landmark) => landmark.osmWay === osmWay)).toHaveLength(1);
-    expect(houses.features.some(({ properties }) => properties.osm === osmWay)).toBe(false);
-    for (const { lon, lat } of ring) {
-      expect(translucent.some((point, index) => point[2] / metres > 8 &&
-        mesh.vertices[(mesh.opaqueCount + index) * BUILDING_VERTEX_FLOATS + 5] < 0 && distanceTo(point, [lon, lat]) < 0.03)).toBe(true);
-      expect(opaque.some((point) => distanceTo(point, [lon, lat]) < 0.03)).toBe(false);
-    }
-    const roof = translucent.flatMap((point, i) => {
-      if (distanceTo(point, [139.522746, 35.4403777]) > 27 || point[2] / metres < 12) return [];
-      const [r, g, b] = mesh.vertices.subarray((mesh.opaqueCount + i) * BUILDING_VERTEX_FLOATS + 11, (mesh.opaqueCount + i) * BUILDING_VERTEX_FLOATS + 14);
-      return g > r + 0.1 && b > r + 0.1 ? [point[2]] : [];
-    });
-    expect((Math.max(...roof) - Math.min(...roof)) / metres).toBeCloseTo(1.55, 1);
-  });
-
-  it('draws the buildings between the east rotary and LOGGIA with their surveyed outlines', () => {
-    const mesh = buildBuildingMesh();
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    for (const id of [810204711, 543224511, 543224513, 289965008, 289964948]) {
-      const ring = osm.find((element) => element.id === id)!.geometry!.slice(0, -1);
-      expect(houses.features.some(({ properties }) => properties.osm === id)).toBe(false);
-      for (const { lon, lat } of ring) {
-        expect(translucent.some((point) => point[2] / metres > 4 && distanceTo(point, [lon, lat]) < 0.03)).toBe(true);
-      }
-    }
-  });
-
-  it('uses the surveyed apartment wings across from Du Vert and next to the station west exit', () => {
-    const mesh = buildBuildingMesh();
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    for (const [id, minHeight, maxHeight] of [[342225541, 19, 22], [177575789, 22, 26]]) {
-      const ring = osm.find((element) => element.id === id)!.geometry!.slice(0, -1);
-      for (const { lon, lat } of ring) {
-        expect(translucent.some((point) => point[2] / metres >= minHeight &&
-          point[2] / metres <= maxHeight && distanceTo(point, [lon, lat]) < 0.03), String(id)).toBe(true);
-      }
+  it('keeps non-SunStage landmarks out of generic detached house markers', () => {
+    for (const id of [810204690, 810204711, 543224511, 543224513, 289965008, 289964948, 342225541, 177575789]) {
       expect(houses.features.some(({ properties }) => properties.osm === id), String(id)).toBe(false);
-    }
-  });
-
-  it('aligns the grocery floor to its street-facing side on sloping ground', () => {
-    const mesh = buildBuildingMesh(undefined, undefined, ([lon]) => lon > 139.52582 ? 9 : 2);
-    const corner = [139.5255367, 35.4468993];
-    const eave = Array.from({ length: mesh.translucentCount }, (_, i) => (mesh.opaqueCount + i) * BUILDING_VERTEX_FLOATS).find((i) => {
-      const point = Array.from(mesh.vertices.subarray(i, i + 3));
-      return point[2] / metres > 12 && distanceTo(point, corner) < 0.03;
-    })!;
-    expect(mesh.vertices[eave + 14] / metres).toBeGreaterThan(8.9);
-  });
-
-  it('extrudes the verified footprints for the three separate retail buildings', () => {
-    expect(RETAIL_BUILDINGS.map(({ osmId }) => osmId)).toEqual([543224505, 543224509, 543224507]);
-    const mesh = buildBuildingMesh();
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    for (const { osmId } of RETAIL_BUILDINGS) {
-      const ring = osm.find((element) => element.id === osmId)!.geometry!.slice(0, -1);
-      for (const { lon, lat } of ring) {
-        expect(translucent.some((point) => point[2] / metres > 5 && distanceTo(point, [lon, lat]) < 0.03)).toBe(true);
-      }
-    }
-  });
-
-  it('renders an upper floor above the open parking level at Gusto', () => {
-    const mesh = buildBuildingMesh();
-    const translucent = vertexPositions(mesh, mesh.opaqueCount, mesh.opaqueCount + mesh.translucentCount);
-    const streetCorner = [139.5237721, 35.4394441];
-    const atCorner = translucent.filter((point) => distanceTo(point, streetCorner) < 0.03);
-    expect(atCorner.some((point) => point[2] / metres > 3 && point[2] / metres < 4)).toBe(true);
-    expect(atCorner.every((point) => point[2] / metres > 3)).toBe(true);
-  });
-
-  it('uses only the main Gusto roof for the georeferenced 2D footprint', () => {
-    const mesh = buildBuildingMesh();
-    const ring = osm.find((element) => element.id === 543224507)!.geometry!.slice(0, -1);
-    for (const { lon, lat } of ring) {
-      const flatRoofHeights = [];
-      for (let i = mesh.opaqueCount * BUILDING_VERTEX_FLOATS; i < mesh.vertices.length; i += BUILDING_VERTEX_FLOATS) {
-        const point = mesh.vertices.subarray(i, i + 6);
-        // The flat-roof flag shares the surface detail attribute.
-        if (point[5] < 0 && distanceTo(Array.from(point), [lon, lat]) < 0.03) flatRoofHeights.push(point[2] / metres);
-      }
-      expect(flatRoofHeights.length).toBeGreaterThan(0);
-      expect(flatRoofHeights.every((height) => height > 7)).toBe(true);
     }
   });
 
@@ -240,7 +177,11 @@ describe('background building meshes', () => {
     expect(new Set(SUNSTAGE_BLOCKS.map((block) => block.id)).size).toBe(17);
     const roofs: number[][][] = [];
     for (let i = mesh.opaqueCount; i < mesh.opaqueCount + mesh.translucentCount; i += 3) {
-      if (mesh.vertices[i * BUILDING_VERTEX_FLOATS + 5] < 0) roofs.push(vertexPositions(mesh, i, i + 3));
+      const offset = i * BUILDING_VERTEX_FLOATS;
+      // Equipment has its own footprint on top of the surveyed main roof.
+      if (mesh.vertices[offset + 5] < 0 && mesh.vertices[offset + 10] !== Material.SunStageRoofEquipment) {
+        roofs.push(vertexPositions(mesh, i, i + 3));
+      }
     }
     const area = (a: number[], b: number[], c: number[]) => ((b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])) / 2;
     for (const block of SUNSTAGE_BLOCKS) {
@@ -285,4 +226,26 @@ it('maps the north frontage with its published storey counts and raised roof sec
     expect(positions.some((point) => distanceTo(point, corner) < 0.08 &&
       point[2] / metres > level * 4 + 1.5), block.id).toBe(true);
   }
+});
+
+it('keeps every surveyed rooftop equipment cap visible in the flat winter projection', () => {
+  const mesh = buildBuildingMesh();
+  const roofCores = new Map<number, number>();
+  for (let i = mesh.opaqueCount; i < mesh.opaqueCount + mesh.translucentCount; i++) {
+    const offset = i * BUILDING_VERTEX_FLOATS;
+    const material = mesh.vertices[offset + 10];
+    if (material !== Material.SunStageRoofEquipment) continue;
+    expect(mesh.vertices[offset + 5]).toBeLessThan(0);
+    const z = mesh.vertices[offset + 2];
+    roofCores.set(z, (roofCores.get(z) ?? 0) + 1);
+  }
+  expect([...roofCores.values()].reduce((sum, n) => sum + n, 0)).toBe(
+    SUNSTAGE_BLOCKS.reduce((sum, block) => sum + block.roofCores.length * 6, 0),
+  );
+  expect(roofCores.size).toBeGreaterThan(1);
+});
+
+it('keeps Sun Stage walls sufficiently opaque for blue windows over trees', () => {
+  expect(LANDMARK_OPACITY).toBeGreaterThanOrEqual(0.87);
+  expect(LANDMARK_OPACITY).toBeLessThan(0.96);
 });

@@ -12,6 +12,8 @@ import { GROUPS } from '../apps/web/src/lib/catalog.ts';
 import { XMAS_ASSET_MAP } from '../apps/web/src/lib/season.ts';
 import { HIGASHITAYA_VIEWPOINT, SCENIC_FEATURE_ID } from '../apps/web/src/lib/scenic-viewpoint.ts';
 import { HOUSE_ASSET_IDS } from '../apps/web/src/map/houses.ts';
+import { CAR_ASSET_IDS, EXTRA_MANSION_ASSET_IDS, NURSERY_SCHOOL_ASSET_IDS } from '../apps/web/src/map/parking-cars.ts';
+import { LANDMARK_BUILDING_ASSET_IDS } from '../apps/web/src/map/landmark-buildings.ts';
 import { WINTER_SHIKI_IDS } from '../apps/web/src/map/shiki-corridor.ts';
 import { SCENERY_IDS, WINTER_TREE_IDS } from '../apps/web/src/map/scenery.ts';
 
@@ -146,7 +148,7 @@ for (const f of readdirSync(join(ROOT, 'data/features')).filter((x) => x.endsWit
 
 // ---------- assets actually referenced ----------
 const used = new Set<string>([...published.map((s) => s.mapAssetId), ...features.map((f) => f.assetId).filter(Boolean),
-  ...SCENERY_IDS, ...WINTER_TREE_IDS, ...WINTER_SHIKI_IDS, ...HOUSE_ASSET_IDS, ...Object.values(XMAS_ASSET_MAP), ...GROUPS.flatMap(({ icon }) => icon ? [icon] : []),
+  ...SCENERY_IDS, ...WINTER_TREE_IDS, ...WINTER_SHIKI_IDS, ...HOUSE_ASSET_IDS, ...CAR_ASSET_IDS, ...EXTRA_MANSION_ASSET_IDS, ...NURSERY_SCHOOL_ASSET_IDS, ...LANDMARK_BUILDING_ASSET_IDS, ...Object.values(XMAS_ASSET_MAP), ...GROUPS.flatMap(({ icon }) => icon ? [icon] : []),
   'deco.tree.xmas.pine.v1', 'deco.tree.xmas.shrub.v1', 'deco.train.v1',
   'ui.header.town.v1', 'ui.header.town.christmas.v1', 'ui.empty.favorites.v1', 'ui.icon.v1']);
 if (features.some((f) => f.id === SCENIC_FEATURE_ID && f.spotIds.includes(HIGASHITAYA_VIEWPOINT.spotId))) {

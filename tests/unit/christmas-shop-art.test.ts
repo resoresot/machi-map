@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { seasonalAssetId } from '../../apps/web/src/lib/season';
 import { HIGASHITAYA_VIEWPOINT } from '../../apps/web/src/lib/scenic-viewpoint';
-import { ICON_BOUNDS } from '../../apps/web/src/map/bubbles';
+import { spriteBounds } from '../../apps/web/src/map/bubbles';
 import winterSpots from '../../assets/source/winter-spots.json';
 
 const read = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
@@ -29,11 +29,13 @@ describe('Christmas illustrations', () => {
 
   it('keeps the painted footprint of seasonal spot artwork close to its ordinary size', () => {
     for (const id of winterSpots) {
-      const [, , left, top, right, bottom] = ICON_BOUNDS[id];
-      const [, , winterLeft, winterTop, winterRight, winterBottom] = ICON_BOUNDS[seasonalAssetId(id, 'christmas')];
-      const ordinaryArea = (right - left) * (bottom - top);
-      const winterArea = (winterRight - winterLeft) * (winterBottom - winterTop);
-      expect(Math.sqrt(winterArea / ordinaryArea), id).toBeGreaterThanOrEqual(0.90);
+      const area = (assetId: string) => {
+        const { w, h } = spriteBounds({ id, category: id.startsWith('park.') ? 'park' : 'food', assetId, x: 0, y: 0 }, 48);
+        return w * h;
+      };
+      const ratio = Math.sqrt(area(seasonalAssetId(id, 'christmas')) / area(id));
+      expect(ratio, id).toBeGreaterThanOrEqual(0.90);
+      if (id.startsWith('park.')) expect(ratio, id).toBeLessThanOrEqual(1.1);
     }
   });
 

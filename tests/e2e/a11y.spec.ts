@@ -15,7 +15,7 @@ test('T18 reduced motion: 初期表示ですぐ既定の傾き', async ({ page }
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await page.waitForFunction(() => !!document.querySelector('[data-map-spot]'), null, { timeout: 45_000 });
-  expect(await page.evaluate(() => (window as unknown as { __map: { getPitch(): number } }).__map.getPitch())).toBeGreaterThan(40);
+  expect(await page.evaluate(() => (window as unknown as { __map: { getPitch(): number } }).__map.getPitch())).toBeCloseTo(32, 1);
 });
 test('T18 キーボード: アイコンにフォーカスして Enter で詳細', async ({ page }) => {
   await page.goto('/');

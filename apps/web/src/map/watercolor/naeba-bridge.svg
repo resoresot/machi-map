@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 200 110" stroke-linejoin="round" stroke-linecap="round" stroke="#653d29" stroke-width="3">
+  <title>苗場本園の木製遊具</title>
+  <defs>
+    <linearGradient id="roof" x2=".3" y2="1">
+      <stop stop-color="#ba3542"/><stop offset=".58" stop-color="#fb6550"/><stop offset="1" stop-color="#d6322a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="102" cy="94" rx="96" ry="10" fill="#a78c51" opacity=".38" stroke="none"/>
+  <path d="M7 50Q48 71 100 53L112 59Q53 87 7 58Z" fill="#ca873d"/>
+  <path d="M11 25Q52 55 98 28M22 34V58M36 39V63M50 42V65M64 41V65M78 38V62M89 34V59" fill="none" stroke="#aa642d"/>
+  <path d="M8 86V8L91 23V91M109 92V35M160 95V33M189 89V35" fill="none" stroke-width="8"/>
+  <path d="M7 85V7L90 22V90M108 91V34M159 94V32M188 88V34" fill="none" stroke="#d89951" stroke-width="4"/>
+  <path d="M94 38L168 28L192 38V69L157 77L94 71Z" fill="#a65d2b"/>
+  <path d="M103 42V64M116 39V66M129 39V66M142 36V67M155 36V67M169 34V65M181 36V62" stroke="#f1b758" stroke-width="6"/>
+  <path d="M86 42L108 13L174 4L196 38L155 35Z" fill="url(#roof)"/>
+  <path d="M154 35L174 4L196 38Z" fill="#80402a"/>
+  <path d="M104 33L118 12L139 30Z" fill="#873e28"/>
+  <path d="M102 34L118 11L140 30M111 15L170 6" stroke="#ff9b77" fill="none"/>
+  <path d="M164 78l24 -4m-21 12l24 -4m-22 12l24 -4" stroke="#a96a3e" stroke-width="5"/>
+</svg>

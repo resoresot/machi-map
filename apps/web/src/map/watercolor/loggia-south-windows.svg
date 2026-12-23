@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="400" height="400" viewBox="0 0 400 400">
+  <!-- Interior of the two cream facades, aligned to the original square sprite. -->
+  <defs>
+    <linearGradient id="wall" x2=".17" y2="1">
+      <stop stop-color="#faebcd"/><stop offset=".45" stop-color="#fff5df"/><stop offset="1" stop-color="#fceccf"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".22" y2="1">
+      <stop stop-color="#86b9d9"/><stop offset="1" stop-color="#c1e6fc"/>
+    </linearGradient>
+    <g id="pane">
+      <path fill="url(#glass)" stroke="#51463a" stroke-width="1.05" stroke-linejoin="round" d="M.3 .6L35 0 34.6 15.5 0 16Z"/>
+      <path fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity=".87" d="M4 8l6-4m1.5 1.4 1.5-1.2"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#pane"/><use xlink:href="#pane" x="52"/>
+      <use xlink:href="#pane" x="103"/><use xlink:href="#pane" x="154"/>
+    </g>
+    <g id="rear-row">
+      <use xlink:href="#pane" transform="scale(.91 .88)"/>
+      <use xlink:href="#pane" transform="translate(36 0) scale(.91 .88)"/>
+      <use xlink:href="#pane" transform="translate(72 0) scale(.91 .88)"/>
+      <use xlink:href="#pane" transform="translate(108 0) scale(.91 .88)"/>
+    </g>
+    <filter id="grain" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".12 .19" numOctaves="2" seed="9" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.15" xChannelSelector="R" yChannelSelector="G" result="paint"/>
+      <feColorMatrix in="noise" values="0.5 0 0 0 0.44  0.5 0 0 0 0.42  0.5 0 0 0 0.4  0 0 0 0 .09"/>
+      <feComposite in2="paint" operator="atop"/>
+    </filter>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#wall)" d="M43 156L188 143 190 189 135 197 135 201 43 209Z"/>
+    <g transform="matrix(1 -.091 0 1 46 160)">
+      <use xlink:href="#rear-row"/><use xlink:href="#rear-row" y="24"/>
+    </g>
+    <path fill="url(#wall)" d="M159 258L367 237 361 347 161 370Z"/>
+    <g transform="matrix(1 -.103 0 1 167 263)">
+      <use xlink:href="#row"/>
+      <use xlink:href="#row" transform="translate(1 27) scale(.99 1)"/>
+      <use xlink:href="#row" transform="translate(2 54) scale(.98 1)"/>
+      <use xlink:href="#row" transform="translate(3 81) scale(.97 1)"/>
+    </g>
+  </g>
+</svg>

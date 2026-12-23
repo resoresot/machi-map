@@ -17,10 +17,11 @@
       </div>
       <div class="header-tools">
         <div class="mode-tabs" role="tablist" aria-label="編集モード">
-          <button type="button" id="tab-icons" role="tab" aria-selected="true" class="mode-tab is-active">アイコン配置</button>
+          <button type="button" id="tab-icons" role="tab" aria-selected="false" class="mode-tab">アイコン配置</button>
           <button type="button" id="tab-trees" role="tab" aria-selected="false" class="mode-tab">街路樹調整</button>
+          <button type="button" id="tab-generated" role="tab" aria-selected="true" class="mode-tab is-active">使用画像一覧</button>
         </div>
-        <div class="aerial-bar" aria-label="航空写真オーバーレイ">
+        <div class="aerial-bar" aria-label="航空写真オーバーレイ" hidden>
           <label class="aerial-toggle">
             <input type="checkbox" id="aerial-toggle">
             <span>航空写真を重ねる</span>
@@ -30,7 +31,7 @@
         </div>
       </div>
     </header>
-    <div class="workspace">
+    <div class="workspace" hidden>
       <section id="panel-icons" class="search" aria-labelledby="search-label">
         <label id="search-label" for="search">公開中のスポット</label>
         <input id="search" type="search" placeholder="名前・よみがなで検索" autocomplete="off" disabled>
@@ -98,6 +99,40 @@
         </div>
       </section>
     </div>
+
+    <section id="panel-generated" class="generated-view" aria-label="生成画像一覧">
+      <div class="generated-toolbar">
+        <div class="generated-filters" role="group" aria-label="カテゴリ絞り込み">
+          <button type="button" class="gen-filter is-active" data-cat="all">すべて</button>
+          <button type="button" class="gen-filter" data-cat="house">家・マンション</button>
+          <button type="button" class="gen-filter" data-cat="tree">木</button>
+          <button type="button" class="gen-filter" data-cat="car">車</button>
+          <button type="button" class="gen-filter" data-cat="shop">お店</button>
+          <button type="button" class="gen-filter" data-cat="spot">公園・施設</button>
+          <button type="button" class="gen-filter" data-cat="new">途切れ線済</button>
+          <button type="button" class="gen-filter" data-cat="old">未生成</button>
+        </div>
+        <div class="generated-controls">
+          <label class="gen-cut-toggle">
+            <input type="checkbox" id="gen-show-cut" checked>
+            <span>透過切り抜きで表示</span>
+          </label>
+          <button type="button" id="gen-reload" class="secondary gen-reload">更新</button>
+        </div>
+      </div>
+      <p id="gen-summary" class="hint" aria-live="polite">生成画像を読み込み中…</p>
+      <div id="gen-grid" class="gen-grid"></div>
+      <dialog id="gen-lightbox" class="gen-lightbox">
+        <div class="gen-lightbox-body">
+          <img id="gen-lightbox-img" alt="">
+          <div class="gen-lightbox-meta">
+            <strong id="gen-lightbox-title"></strong>
+            <span id="gen-lightbox-id"></span>
+          </div>
+          <button type="button" id="gen-lightbox-close" class="secondary">閉じる</button>
+        </div>
+      </dialog>
+    </section>
   </main>
 </body>
 </html>
