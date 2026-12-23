@@ -2,7 +2,7 @@
  {"id":"shop.cafe.v3","subject":"GIANT object: a huge white coffee cup with latte and three big glossy roasted coffee beans beside it. Building: small dark-green wooden cafe with a green-white awning."},
  {"id":"shop.cake.v3","subject":"GIANT object: a huge strawberry shortcake slice with a big strawberry on top. Building: small pink patisserie with pink-white striped awning."},
  {"id":"shop.bakery.v3","subject":"GIANT object: a huge golden croissant and a baguette crossed. Building: small mustard-yellow bakery with a brick chimney."},
- {"id":"shop.food.yo.v3","subject":"GIANT object: a huge plate with a hamburger steak and a fork and knife. Building: small terracotta-red family restaurant."},
+ {"id":"shop.food.yo.v3","subject":"Object only: a plate with a demi-glace hamburger steak, mashed potato, broccoli and carrots, with a fork and knife. No building.","fullIcon":true},
  {"id":"shop.food.wa.v3","subject":"GIANT object: a huge bowl of white rice with chopsticks and an onigiri. Building: small Japanese restaurant with dark tiled roof and an indigo noren WITHOUT letters."},
  {"id":"shop.food.men.v3","subject":"GIANT object: a huge steaming noodle bowl with chopsticks lifting noodles. Building: small orange-red noodle shop."},
  {"id":"shop.snack.v3","subject":"GIANT object: a huge hamburger and french fries carton (no logo). Building: small cream takeout shop with a red awning."},

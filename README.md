@@ -103,6 +103,12 @@ Cloudflare Workers への公開・ロールバックは、本人の承認なし�
   - Cloudflare に新しい Worker `ryokuen-machi-map` と D1 データベース `ryokuen-machi-map-reports` を作ります。
   - `wrangler d1 create`、`wrangler.jsonc` の `database_id` の書き換え、`wrangler d1 migrations apply --remote`、`npm run build && wrangler deploy` の順です。
   - 既存の Worker・ドメイン・設定は変更しません。
+- **2回目以降の公開:** `npm run publish:release -- "<公開リポジトリ用の英語の要約>"`(データ更新なしは `publish:fast`)。
+  - コミットしていない変更があると止まります。作業途中のものはブランチに置き、master は本番に出せる状態に保ちます。
+  - 公開スナップショット・共有カード・フォントは自動でコミットし、公開後に `deploy-<日時>` のタグを付けます。
+  - `.publish.local`(コミットしない)に `PUBLISH_ORIGIN` を書くと、公開後に本番の版とプログラムが今回のビルドと同じかを確かめます。
+  - `PUBLIC_REPO` を書くと、`scripts/export-public.sh` が `.publicignore` に書いたもの以外を公開リポジトリへ写し、`database_id` を仮の値にしてプッシュします。公開リポジトリは手で直さず、本番も公開リポジトリからは出しません。
+  - 中身の確認だけなら `bash scripts/publish.sh --dry-run fast` です(コミット・公開・プッシュはしません)。
 - **ロールバック:**
   - 公開済み: `wrangler versions list` → `wrangler rollback <version-id>` で、Worker と公開版のデータを同時に戻します。
   - ローカル: 管理ツールの「公開履歴」から、既存の完全な版に戻せます。

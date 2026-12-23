@@ -1,0 +1,38 @@
+# Files kept out of the public repository (gitignore syntax).
+# scripts/export-public.sh copies every other tracked file of the committed HEAD.
+
+# Working records and unpublished data
+/docs/
+/data/releases/
+/data/staging/
+
+# Source art: keep only the catalogs, approvals, style prompts and a few references
+/assets/source/*
+!/assets/source/approved.json
+!/assets/source/landmarks.json
+!/assets/source/sprites.json
+!/assets/source/sprites_v3.json
+!/assets/source/ui.json
+!/assets/source/winter-scenery.json
+!/assets/source/winter-spots.json
+!/assets/source/style_block.txt
+!/assets/source/style_block_v3.txt
+!/assets/source/style_block_handdrawn.txt
+!/assets/source/gen_rejected/
+!/assets/source/refs/
+/assets/source/refs/*
+!/assets/source/refs/base_cake.png
+!/assets/source/refs/mock_left_map.png
+!/assets/source/refs/mock_right_top_shops.png
+
+# One-off image generation and review helpers tied to a local machine
+/scripts/gen_sprites.sh
+/scripts/gen_sprites_checked.sh
+/scripts/neon_review.sh
+/scripts/gen_loose_batch.py
+/scripts/gen_loose_fixes.py
+/scripts/gen_parks_schools.py
+/scripts/gen_3d_to_handdrawn.py
+/scripts/regen_feedback_7.py
+/scripts/capture_3d_buildings.mjs
+/scripts/register_3d_sprites.py

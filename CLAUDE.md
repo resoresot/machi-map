@@ -31,3 +31,6 @@ npm run verify:dist      # 公開前ゲート（機密・パス漏れ・破損�
 - テキストやスポットを追加・変更したら `npm run build:fonts` を実行してフォントサブセットを更新する。
 - 公開前には `npm run typecheck && npm test && npm run build && npm run verify:dist` をすべて通す。
 - 外部公開（`wrangler deploy` 等）はユーザーの明示的な指示・承認を得てから実行する。
+- 公開は `npm run publish:release -- "<英語の要約>"`（または `publish:fast`）だけで行い、`wrangler deploy` を直接打たない。コミット済みの状態からしか公開できず、本番の確認と公開リポジトリの更新まで続けて行う。
+- 作業途中の変更はブランチに置き、master に未コミットのまま残さない。本番の版は手元の `current.json` ではなく本番 URL で確かめる。
+- 公開リポジトリに入れないものは `.publicignore` で管理する。公開リポジトリは手で編集しない。
